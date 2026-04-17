@@ -32,10 +32,8 @@ return;
 
 // ── Local helpers ───────────────────────────────────────────────────────────────
 
-/// <summary>
-/// Validates that required API credentials are configured.
-/// Provider selection happens per-tool-call via runtime parameters.
-/// </summary>
+// Validates that required API credentials are configured.
+// Provider selection happens per-tool-call via runtime parameters.
 static void ValidateConfiguration()
 {
     var hasStabilityKey = !string.IsNullOrWhiteSpace(Environment.GetEnvironmentVariable("STABILITY_API_KEY"));

@@ -24,8 +24,10 @@ The server validates that a valid key is available for the provider being used.
 ## Example — PowerShell
 
 ```powershell
+dotnet pack ImageGen.McpHost/ImageGen.McpHost.csproj -c Release
+dotnet tool install --global ImageGen.McpHost --add-source "C:\Projects\Mcp.Server.ImageGen\ImageGen.McpHost\nupkg" --version 0.1.0
 $env:STABILITY_API_KEY = "sk-..."
-dotnet run --project ImageGen.McpHost
+imagegen-mcp
 ```
 
 ## Example — Claude Desktop `claude_desktop_config.json`
@@ -34,14 +36,22 @@ dotnet run --project ImageGen.McpHost
 {
   "mcpServers": {
     "image-gen": {
-      "command": "dotnet",
-      "args": ["run", "--project", "C:\\path\\to\\ImageGen.McpHost", "--no-build"],
+      "command": "imagegen-mcp",
+      "args": [],
       "env": {
         "STABILITY_API_KEY": "sk-..."
       }
     }
   }
 }
+```
+
+## Example — MCP Inspector
+
+```powershell
+$env:STABILITY_API_KEY = "sk-..."
+$env:GEMINI_API_KEY = "AIza..."
+npx @modelcontextprotocol/inspector imagegen-mcp
 ```
 
 ## Example — Docker

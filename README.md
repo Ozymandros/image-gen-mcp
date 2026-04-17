@@ -35,21 +35,41 @@ cd Mcp.Server.ImageGen
 dotnet build ImageGen.slnx
 ```
 
-### 3. Configure & Run
+### 3. Install CLI Tool
+
+Build and pack the tool:
+
+```powershell
+dotnet pack ImageGen.McpHost/ImageGen.McpHost.csproj -c Release
+```
+
+Install globally from local package output:
+
+```powershell
+dotnet tool install --global ImageGen.McpHost --add-source "C:\Projects\Mcp.Server.ImageGen\ImageGen.McpHost\nupkg" --version 0.1.0
+```
+
+If already installed, update instead:
+
+```powershell
+dotnet tool update --global ImageGen.McpHost --add-source "C:\Projects\Mcp.Server.ImageGen\ImageGen.McpHost\nupkg" --version 0.1.0
+```
+
+### 4. Configure & Run
 
 **Stability AI:**
 ```powershell
 $env:STABILITY_API_KEY = "sk-..."
-dotnet run --project ImageGen.McpHost
+imagegen-mcp
 ```
 
 **Google Gemini:**
 ```powershell
 $env:GEMINI_API_KEY = "AIza..."
-dotnet run --project ImageGen.McpHost
+imagegen-mcp
 ```
 
-### 4. Connect to Claude Desktop
+### 5. Connect to Claude Desktop
 
 Add to `%APPDATA%\Claude\claude_desktop_config.json`:
 
@@ -57,14 +77,22 @@ Add to `%APPDATA%\Claude\claude_desktop_config.json`:
 {
   "mcpServers": {
     "image-gen": {
-      "command": "dotnet",
-      "args": ["run", "--project", "C:\\path\\to\\ImageGen.McpHost", "--no-build"],
+      "command": "imagegen-mcp",
+      "args": [],
       "env": {
         "STABILITY_API_KEY": "sk-..."
       }
     }
   }
 }
+```
+
+### 6. Test with MCP Inspector
+
+```powershell
+$env:STABILITY_API_KEY = "sk-..."
+$env:GEMINI_API_KEY = "AIza..."
+npx @modelcontextprotocol/inspector imagegen-mcp
 ```
 
 ---

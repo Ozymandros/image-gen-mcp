@@ -9,11 +9,15 @@ Switch between **Stability AI** and **Google Gemini Imagen** using runtime tool 
 # 1. Build
 dotnet build ImageGen.slnx
 
-# 2. Configure API key
+# 2. Pack + install CLI tool
+dotnet pack ImageGen.McpHost/ImageGen.McpHost.csproj -c Release
+dotnet tool install --global ImageGen.McpHost --add-source "C:\Projects\Mcp.Server.ImageGen\ImageGen.McpHost\nupkg" --version 0.1.0
+
+# 3. Configure API key
 $env:STABILITY_API_KEY = "sk-..."      # or $env:GEMINI_API_KEY for Gemini
 
-# 3. Run
-dotnet run --project ImageGen.McpHost
+# 4. Run
+imagegen-mcp
 ```
 
 ## Available Tools
