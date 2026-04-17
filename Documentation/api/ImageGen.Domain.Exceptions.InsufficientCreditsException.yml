@@ -1,0 +1,532 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Domain.Exceptions.InsufficientCreditsException
+  commentId: T:ImageGen.Domain.Exceptions.InsufficientCreditsException
+  id: InsufficientCreditsException
+  parent: ImageGen.Domain.Exceptions
+  children:
+  - ImageGen.Domain.Exceptions.InsufficientCreditsException.#ctor(System.String,System.String)
+  - ImageGen.Domain.Exceptions.InsufficientCreditsException.ProviderId
+  langs:
+  - csharp
+  - vb
+  name: InsufficientCreditsException
+  nameWithType: InsufficientCreditsException
+  fullName: ImageGen.Domain.Exceptions.InsufficientCreditsException
+  type: Class
+  source:
+    remote:
+      path: ImageGen.Domain/Exceptions/InsufficientCreditsException.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: InsufficientCreditsException
+    path: ../ImageGen.Domain/Exceptions/InsufficientCreditsException.cs
+    startLine: 6
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Exceptions
+  summary: >-
+    Thrown when the provider rejects a request because the account has insufficient credits/quota.
+
+    Maps to HTTP 402 / provider-specific credit errors.
+  example: []
+  syntax:
+    content: 'public sealed class InsufficientCreditsException : DomainException, ISerializable'
+    content.vb: Public NotInheritable Class InsufficientCreditsException Inherits DomainException Implements ISerializable
+  inheritance:
+  - System.Object
+  - System.Exception
+  - ImageGen.Domain.Exceptions.DomainException
+  implements:
+  - System.Runtime.Serialization.ISerializable
+  inheritedMembers:
+  - System.Exception.GetBaseException
+  - System.Exception.GetType
+  - System.Exception.ToString
+  - System.Exception.Data
+  - System.Exception.HelpLink
+  - System.Exception.HResult
+  - System.Exception.InnerException
+  - System.Exception.Message
+  - System.Exception.Source
+  - System.Exception.StackTrace
+  - System.Exception.TargetSite
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: ImageGen.Domain.Exceptions.InsufficientCreditsException.ProviderId
+  commentId: P:ImageGen.Domain.Exceptions.InsufficientCreditsException.ProviderId
+  id: ProviderId
+  parent: ImageGen.Domain.Exceptions.InsufficientCreditsException
+  langs:
+  - csharp
+  - vb
+  name: ProviderId
+  nameWithType: InsufficientCreditsException.ProviderId
+  fullName: ImageGen.Domain.Exceptions.InsufficientCreditsException.ProviderId
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Domain/Exceptions/InsufficientCreditsException.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: ProviderId
+    path: ../ImageGen.Domain/Exceptions/InsufficientCreditsException.cs
+    startLine: 8
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Exceptions
+  syntax:
+    content: public string ProviderId { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property ProviderId As String
+  overload: ImageGen.Domain.Exceptions.InsufficientCreditsException.ProviderId*
+- uid: ImageGen.Domain.Exceptions.InsufficientCreditsException.#ctor(System.String,System.String)
+  commentId: M:ImageGen.Domain.Exceptions.InsufficientCreditsException.#ctor(System.String,System.String)
+  id: '#ctor(System.String,System.String)'
+  parent: ImageGen.Domain.Exceptions.InsufficientCreditsException
+  langs:
+  - csharp
+  - vb
+  name: InsufficientCreditsException(string, string?)
+  nameWithType: InsufficientCreditsException.InsufficientCreditsException(string, string?)
+  fullName: ImageGen.Domain.Exceptions.InsufficientCreditsException.InsufficientCreditsException(string, string?)
+  type: Constructor
+  source:
+    remote:
+      path: ImageGen.Domain/Exceptions/InsufficientCreditsException.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: .ctor
+    path: ../ImageGen.Domain/Exceptions/InsufficientCreditsException.cs
+    startLine: 10
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Exceptions
+  syntax:
+    content: public InsufficientCreditsException(string providerId, string? detail = null)
+    parameters:
+    - id: providerId
+      type: System.String
+    - id: detail
+      type: System.String
+    content.vb: Public Sub New(providerId As String, detail As String = Nothing)
+  overload: ImageGen.Domain.Exceptions.InsufficientCreditsException.#ctor*
+  nameWithType.vb: InsufficientCreditsException.New(String, String)
+  fullName.vb: ImageGen.Domain.Exceptions.InsufficientCreditsException.New(String, String)
+  name.vb: New(String, String)
+references:
+- uid: ImageGen.Domain.Exceptions
+  commentId: N:ImageGen.Domain.Exceptions
+  href: ImageGen.html
+  name: ImageGen.Domain.Exceptions
+  nameWithType: ImageGen.Domain.Exceptions
+  fullName: ImageGen.Domain.Exceptions
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Exceptions
+    name: Exceptions
+    href: ImageGen.Domain.Exceptions.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Exceptions
+    name: Exceptions
+    href: ImageGen.Domain.Exceptions.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Exception
+  commentId: T:System.Exception
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception
+  name: Exception
+  nameWithType: Exception
+  fullName: System.Exception
+- uid: ImageGen.Domain.Exceptions.DomainException
+  commentId: T:ImageGen.Domain.Exceptions.DomainException
+  parent: ImageGen.Domain.Exceptions
+  href: ImageGen.Domain.Exceptions.DomainException.html
+  name: DomainException
+  nameWithType: DomainException
+  fullName: ImageGen.Domain.Exceptions.DomainException
+- uid: System.Runtime.Serialization.ISerializable
+  commentId: T:System.Runtime.Serialization.ISerializable
+  parent: System.Runtime.Serialization
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable
+  name: ISerializable
+  nameWithType: ISerializable
+  fullName: System.Runtime.Serialization.ISerializable
+- uid: System.Exception.GetBaseException
+  commentId: M:System.Exception.GetBaseException
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception
+  name: GetBaseException()
+  nameWithType: Exception.GetBaseException()
+  fullName: System.Exception.GetBaseException()
+  spec.csharp:
+  - uid: System.Exception.GetBaseException
+    name: GetBaseException
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Exception.GetBaseException
+    name: GetBaseException
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception
+  - name: (
+  - name: )
+- uid: System.Exception.GetType
+  commentId: M:System.Exception.GetType
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.gettype
+  name: GetType()
+  nameWithType: Exception.GetType()
+  fullName: System.Exception.GetType()
+  spec.csharp:
+  - uid: System.Exception.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.exception.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Exception.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.exception.gettype
+  - name: (
+  - name: )
+- uid: System.Exception.ToString
+  commentId: M:System.Exception.ToString
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.tostring
+  name: ToString()
+  nameWithType: Exception.ToString()
+  fullName: System.Exception.ToString()
+  spec.csharp:
+  - uid: System.Exception.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.exception.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Exception.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.exception.tostring
+  - name: (
+  - name: )
+- uid: System.Exception.Data
+  commentId: P:System.Exception.Data
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.data
+  name: Data
+  nameWithType: Exception.Data
+  fullName: System.Exception.Data
+- uid: System.Exception.HelpLink
+  commentId: P:System.Exception.HelpLink
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.helplink
+  name: HelpLink
+  nameWithType: Exception.HelpLink
+  fullName: System.Exception.HelpLink
+- uid: System.Exception.HResult
+  commentId: P:System.Exception.HResult
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.hresult
+  name: HResult
+  nameWithType: Exception.HResult
+  fullName: System.Exception.HResult
+- uid: System.Exception.InnerException
+  commentId: P:System.Exception.InnerException
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.innerexception
+  name: InnerException
+  nameWithType: Exception.InnerException
+  fullName: System.Exception.InnerException
+- uid: System.Exception.Message
+  commentId: P:System.Exception.Message
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.message
+  name: Message
+  nameWithType: Exception.Message
+  fullName: System.Exception.Message
+- uid: System.Exception.Source
+  commentId: P:System.Exception.Source
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.source
+  name: Source
+  nameWithType: Exception.Source
+  fullName: System.Exception.Source
+- uid: System.Exception.StackTrace
+  commentId: P:System.Exception.StackTrace
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.stacktrace
+  name: StackTrace
+  nameWithType: Exception.StackTrace
+  fullName: System.Exception.StackTrace
+- uid: System.Exception.TargetSite
+  commentId: P:System.Exception.TargetSite
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.targetsite
+  name: TargetSite
+  nameWithType: Exception.TargetSite
+  fullName: System.Exception.TargetSite
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Runtime.Serialization
+  commentId: N:System.Runtime.Serialization
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Runtime.Serialization
+  nameWithType: System.Runtime.Serialization
+  fullName: System.Runtime.Serialization
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Runtime
+    name: Runtime
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.runtime
+  - name: .
+  - uid: System.Runtime.Serialization
+    name: Serialization
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.runtime.serialization
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Runtime
+    name: Runtime
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.runtime
+  - name: .
+  - uid: System.Runtime.Serialization
+    name: Serialization
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.runtime.serialization
+- uid: ImageGen.Domain.Exceptions.InsufficientCreditsException.ProviderId*
+  commentId: Overload:ImageGen.Domain.Exceptions.InsufficientCreditsException.ProviderId
+  href: ImageGen.Domain.Exceptions.InsufficientCreditsException.html#ImageGen_Domain_Exceptions_InsufficientCreditsException_ProviderId
+  name: ProviderId
+  nameWithType: InsufficientCreditsException.ProviderId
+  fullName: ImageGen.Domain.Exceptions.InsufficientCreditsException.ProviderId
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: ImageGen.Domain.Exceptions.InsufficientCreditsException.#ctor*
+  commentId: Overload:ImageGen.Domain.Exceptions.InsufficientCreditsException.#ctor
+  href: ImageGen.Domain.Exceptions.InsufficientCreditsException.html#ImageGen_Domain_Exceptions_InsufficientCreditsException__ctor_System_String_System_String_
+  name: InsufficientCreditsException
+  nameWithType: InsufficientCreditsException.InsufficientCreditsException
+  fullName: ImageGen.Domain.Exceptions.InsufficientCreditsException.InsufficientCreditsException
+  nameWithType.vb: InsufficientCreditsException.New
+  fullName.vb: ImageGen.Domain.Exceptions.InsufficientCreditsException.New
+  name.vb: New

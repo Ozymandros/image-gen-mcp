@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Infrastructure.Common
+  commentId: N:ImageGen.Infrastructure.Common
+  id: ImageGen.Infrastructure.Common
+  children:
+  - ImageGen.Infrastructure.Common.ImageFileHelper
+  langs:
+  - csharp
+  - vb
+  name: ImageGen.Infrastructure.Common
+  nameWithType: ImageGen.Infrastructure.Common
+  fullName: ImageGen.Infrastructure.Common
+  type: Namespace
+  assemblies:
+  - ImageGen.Infrastructure
+references:
+- uid: ImageGen.Infrastructure.Common.ImageFileHelper
+  commentId: T:ImageGen.Infrastructure.Common.ImageFileHelper
+  href: ImageGen.Infrastructure.Common.ImageFileHelper.html
+  name: ImageFileHelper
+  nameWithType: ImageFileHelper
+  fullName: ImageGen.Infrastructure.Common.ImageFileHelper

@@ -1,0 +1,68 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Domain.Exceptions
+  commentId: N:ImageGen.Domain.Exceptions
+  id: ImageGen.Domain.Exceptions
+  children:
+  - ImageGen.Domain.Exceptions.DomainException
+  - ImageGen.Domain.Exceptions.InsufficientCreditsException
+  - ImageGen.Domain.Exceptions.RateLimitExceededException
+  langs:
+  - csharp
+  - vb
+  name: ImageGen.Domain.Exceptions
+  nameWithType: ImageGen.Domain.Exceptions
+  fullName: ImageGen.Domain.Exceptions
+  type: Namespace
+  assemblies:
+  - ImageGen.Domain
+references:
+- uid: ImageGen.Domain.Exceptions.DomainException
+  commentId: T:ImageGen.Domain.Exceptions.DomainException
+  parent: ImageGen.Domain.Exceptions
+  href: ImageGen.Domain.Exceptions.DomainException.html
+  name: DomainException
+  nameWithType: DomainException
+  fullName: ImageGen.Domain.Exceptions.DomainException
+- uid: ImageGen.Domain.Exceptions.InsufficientCreditsException
+  commentId: T:ImageGen.Domain.Exceptions.InsufficientCreditsException
+  href: ImageGen.Domain.Exceptions.InsufficientCreditsException.html
+  name: InsufficientCreditsException
+  nameWithType: InsufficientCreditsException
+  fullName: ImageGen.Domain.Exceptions.InsufficientCreditsException
+- uid: ImageGen.Domain.Exceptions.RateLimitExceededException
+  commentId: T:ImageGen.Domain.Exceptions.RateLimitExceededException
+  href: ImageGen.Domain.Exceptions.RateLimitExceededException.html
+  name: RateLimitExceededException
+  nameWithType: RateLimitExceededException
+  fullName: ImageGen.Domain.Exceptions.RateLimitExceededException
+- uid: ImageGen.Domain.Exceptions
+  commentId: N:ImageGen.Domain.Exceptions
+  href: ImageGen.html
+  name: ImageGen.Domain.Exceptions
+  nameWithType: ImageGen.Domain.Exceptions
+  fullName: ImageGen.Domain.Exceptions
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Exceptions
+    name: Exceptions
+    href: ImageGen.Domain.Exceptions.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Exceptions
+    name: Exceptions
+    href: ImageGen.Domain.Exceptions.html

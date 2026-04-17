@@ -1,0 +1,3037 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Application.Validation.GenerationRequestValidator
+  commentId: T:ImageGen.Application.Validation.GenerationRequestValidator
+  id: GenerationRequestValidator
+  parent: ImageGen.Application.Validation
+  children:
+  - ImageGen.Application.Validation.GenerationRequestValidator.#ctor
+  langs:
+  - csharp
+  - vb
+  name: GenerationRequestValidator
+  nameWithType: GenerationRequestValidator
+  fullName: ImageGen.Application.Validation.GenerationRequestValidator
+  type: Class
+  source:
+    remote:
+      path: ImageGen.Application/Validation/GenerationRequestValidator.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerationRequestValidator
+    path: ../ImageGen.Application/Validation/GenerationRequestValidator.cs
+    startLine: 9
+  assemblies:
+  - ImageGen.Application
+  namespace: ImageGen.Application.Validation
+  summary: >-
+    FluentValidation validator for <xref href="ImageGen.Domain.Models.GenerationRequest" data-throw-if-not-resolved="false"></xref>.
+
+    Runs before any HTTP call is made to avoid wasting API credits.
+  example: []
+  syntax:
+    content: 'public sealed class GenerationRequestValidator : AbstractValidator<GenerationRequest>, IValidator<GenerationRequest>, IValidator, IEnumerable<IValidationRule>, IEnumerable'
+    content.vb: Public NotInheritable Class GenerationRequestValidator Inherits AbstractValidator(Of GenerationRequest) Implements IValidator(Of GenerationRequest), IValidator, IEnumerable(Of IValidationRule), IEnumerable
+  inheritance:
+  - System.Object
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  implements:
+  - FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest}
+  - FluentValidation.IValidator
+  - System.Collections.Generic.IEnumerable{FluentValidation.IValidationRule}
+  - System.Collections.IEnumerable
+  inheritedMembers:
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Validate(ImageGen.Domain.Models.GenerationRequest)
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ValidateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Validate(FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest})
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ValidateAsync(FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken)
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.CreateDescriptor
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleFor``1(System.Linq.Expressions.Expression{System.Func{ImageGen.Domain.Models.GenerationRequest,{TProperty}}})
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleForEach``1(System.Linq.Expressions.Expression{System.Func{ImageGen.Domain.Models.GenerationRequest,System.Collections.Generic.IEnumerable{{TElement}}}})
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleSet(System.String,System.Action)
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.When(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Boolean},System.Action)
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.When(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Boolean},System.Action)
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Unless(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Boolean},System.Action)
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Unless(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Boolean},System.Action)
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.WhenAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.WhenAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.UnlessAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.UnlessAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Include(FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest})
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Include``1(System.Func{ImageGen.Domain.Models.GenerationRequest,{TValidator}})
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.GetEnumerator
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ClassLevelCascadeMode
+  - FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleLevelCascadeMode
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: ImageGen.Application.Validation.GenerationRequestValidator.#ctor
+  commentId: M:ImageGen.Application.Validation.GenerationRequestValidator.#ctor
+  id: '#ctor'
+  parent: ImageGen.Application.Validation.GenerationRequestValidator
+  langs:
+  - csharp
+  - vb
+  name: GenerationRequestValidator()
+  nameWithType: GenerationRequestValidator.GenerationRequestValidator()
+  fullName: ImageGen.Application.Validation.GenerationRequestValidator.GenerationRequestValidator()
+  type: Constructor
+  source:
+    remote:
+      path: ImageGen.Application/Validation/GenerationRequestValidator.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: .ctor
+    path: ../ImageGen.Application/Validation/GenerationRequestValidator.cs
+    startLine: 17
+  assemblies:
+  - ImageGen.Application
+  namespace: ImageGen.Application.Validation
+  syntax:
+    content: public GenerationRequestValidator()
+    content.vb: Public Sub New()
+  overload: ImageGen.Application.Validation.GenerationRequestValidator.#ctor*
+  nameWithType.vb: GenerationRequestValidator.New()
+  fullName.vb: ImageGen.Application.Validation.GenerationRequestValidator.New()
+  name.vb: New()
+references:
+- uid: ImageGen.Domain.Models.GenerationRequest
+  commentId: T:ImageGen.Domain.Models.GenerationRequest
+  parent: ImageGen.Domain.Models
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: GenerationRequest
+  nameWithType: GenerationRequest
+  fullName: ImageGen.Domain.Models.GenerationRequest
+- uid: ImageGen.Application.Validation
+  commentId: N:ImageGen.Application.Validation
+  href: ImageGen.html
+  name: ImageGen.Application.Validation
+  nameWithType: ImageGen.Application.Validation
+  fullName: ImageGen.Application.Validation
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.Validation
+    name: Validation
+    href: ImageGen.Application.Validation.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.Validation
+    name: Validation
+    href: ImageGen.Application.Validation.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  commentId: T:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  parent: FluentValidation
+  definition: FluentValidation.AbstractValidator`1
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: AbstractValidator<GenerationRequest>
+  nameWithType: AbstractValidator<GenerationRequest>
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>
+  nameWithType.vb: AbstractValidator(Of GenerationRequest)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest)
+  name.vb: AbstractValidator(Of GenerationRequest)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1
+    name: AbstractValidator
+    isExternal: true
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: '>'
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1
+    name: AbstractValidator
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+- uid: FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest}
+  commentId: T:FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest}
+  parent: FluentValidation
+  definition: FluentValidation.IValidator`1
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: IValidator<GenerationRequest>
+  nameWithType: IValidator<GenerationRequest>
+  fullName: FluentValidation.IValidator<ImageGen.Domain.Models.GenerationRequest>
+  nameWithType.vb: IValidator(Of GenerationRequest)
+  fullName.vb: FluentValidation.IValidator(Of ImageGen.Domain.Models.GenerationRequest)
+  name.vb: IValidator(Of GenerationRequest)
+  spec.csharp:
+  - uid: FluentValidation.IValidator`1
+    name: IValidator
+    isExternal: true
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: '>'
+  spec.vb:
+  - uid: FluentValidation.IValidator`1
+    name: IValidator
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+- uid: FluentValidation.IValidator
+  commentId: T:FluentValidation.IValidator
+  parent: FluentValidation
+  isExternal: true
+  name: IValidator
+  nameWithType: IValidator
+  fullName: FluentValidation.IValidator
+- uid: System.Collections.Generic.IEnumerable{FluentValidation.IValidationRule}
+  commentId: T:System.Collections.Generic.IEnumerable{FluentValidation.IValidationRule}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<IValidationRule>
+  nameWithType: IEnumerable<IValidationRule>
+  fullName: System.Collections.Generic.IEnumerable<FluentValidation.IValidationRule>
+  nameWithType.vb: IEnumerable(Of IValidationRule)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of FluentValidation.IValidationRule)
+  name.vb: IEnumerable(Of IValidationRule)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: FluentValidation.IValidationRule
+    name: IValidationRule
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: FluentValidation.IValidationRule
+    name: IValidationRule
+    isExternal: true
+  - name: )
+- uid: System.Collections.IEnumerable
+  commentId: T:System.Collections.IEnumerable
+  parent: System.Collections
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.ienumerable
+  name: IEnumerable
+  nameWithType: IEnumerable
+  fullName: System.Collections.IEnumerable
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Validate(ImageGen.Domain.Models.GenerationRequest)
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Validate(ImageGen.Domain.Models.GenerationRequest)
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.Validate(`0)
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: Validate(GenerationRequest)
+  nameWithType: AbstractValidator<GenerationRequest>.Validate(GenerationRequest)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.Validate(ImageGen.Domain.Models.GenerationRequest)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).Validate(GenerationRequest)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).Validate(ImageGen.Domain.Models.GenerationRequest)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Validate(ImageGen.Domain.Models.GenerationRequest)
+    name: Validate
+    isExternal: true
+  - name: (
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Validate(ImageGen.Domain.Models.GenerationRequest)
+    name: Validate
+    isExternal: true
+  - name: (
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ValidateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ValidateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.ValidateAsync(`0,System.Threading.CancellationToken)
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: ValidateAsync(GenerationRequest, CancellationToken)
+  nameWithType: AbstractValidator<GenerationRequest>.ValidateAsync(GenerationRequest, CancellationToken)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.ValidateAsync(ImageGen.Domain.Models.GenerationRequest, System.Threading.CancellationToken)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).ValidateAsync(GenerationRequest, CancellationToken)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).ValidateAsync(ImageGen.Domain.Models.GenerationRequest, System.Threading.CancellationToken)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ValidateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+    name: ValidateAsync
+    isExternal: true
+  - name: (
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ValidateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+    name: ValidateAsync
+    isExternal: true
+  - name: (
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Validate(FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest})
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Validate(FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest})
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.Validate(FluentValidation.ValidationContext{`0})
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: Validate(ValidationContext<GenerationRequest>)
+  nameWithType: AbstractValidator<GenerationRequest>.Validate(ValidationContext<GenerationRequest>)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.Validate(FluentValidation.ValidationContext<ImageGen.Domain.Models.GenerationRequest>)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).Validate(ValidationContext(Of GenerationRequest))
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).Validate(FluentValidation.ValidationContext(Of ImageGen.Domain.Models.GenerationRequest))
+  name.vb: Validate(ValidationContext(Of GenerationRequest))
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Validate(FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest})
+    name: Validate
+    isExternal: true
+  - name: (
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Validate(FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest})
+    name: Validate
+    isExternal: true
+  - name: (
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ValidateAsync(FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken)
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ValidateAsync(FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken)
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.ValidateAsync(FluentValidation.ValidationContext{`0},System.Threading.CancellationToken)
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: ValidateAsync(ValidationContext<GenerationRequest>, CancellationToken)
+  nameWithType: AbstractValidator<GenerationRequest>.ValidateAsync(ValidationContext<GenerationRequest>, CancellationToken)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.ValidateAsync(FluentValidation.ValidationContext<ImageGen.Domain.Models.GenerationRequest>, System.Threading.CancellationToken)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).ValidateAsync(ValidationContext(Of GenerationRequest), CancellationToken)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).ValidateAsync(FluentValidation.ValidationContext(Of ImageGen.Domain.Models.GenerationRequest), System.Threading.CancellationToken)
+  name.vb: ValidateAsync(ValidationContext(Of GenerationRequest), CancellationToken)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ValidateAsync(FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken)
+    name: ValidateAsync
+    isExternal: true
+  - name: (
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ValidateAsync(FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken)
+    name: ValidateAsync
+    isExternal: true
+  - name: (
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.CreateDescriptor
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.CreateDescriptor
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.CreateDescriptor
+  name: CreateDescriptor()
+  nameWithType: AbstractValidator<GenerationRequest>.CreateDescriptor()
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.CreateDescriptor()
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).CreateDescriptor()
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).CreateDescriptor()
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.CreateDescriptor
+    name: CreateDescriptor
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.CreateDescriptor
+    name: CreateDescriptor
+    isExternal: true
+  - name: (
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleFor``1(System.Linq.Expressions.Expression{System.Func{ImageGen.Domain.Models.GenerationRequest,{TProperty}}})
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleFor``1(System.Linq.Expressions.Expression{System.Func{ImageGen.Domain.Models.GenerationRequest,``0}})
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.RuleFor``1(System.Linq.Expressions.Expression{System.Func{`0,``0}})
+  href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  name: RuleFor<TProperty>(Expression<Func<GenerationRequest, TProperty>>)
+  nameWithType: AbstractValidator<GenerationRequest>.RuleFor<TProperty>(Expression<Func<GenerationRequest, TProperty>>)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.RuleFor<TProperty>(System.Linq.Expressions.Expression<System.Func<ImageGen.Domain.Models.GenerationRequest, TProperty>>)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).RuleFor(Of TProperty)(Expression(Of Func(Of GenerationRequest, TProperty)))
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).RuleFor(Of TProperty)(System.Linq.Expressions.Expression(Of System.Func(Of ImageGen.Domain.Models.GenerationRequest, TProperty)))
+  name.vb: RuleFor(Of TProperty)(Expression(Of Func(Of GenerationRequest, TProperty)))
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleFor``1(System.Linq.Expressions.Expression{System.Func{ImageGen.Domain.Models.GenerationRequest,``0}})
+    name: RuleFor
+    isExternal: true
+  - name: <
+  - name: TProperty
+  - name: '>'
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: <
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - name: TProperty
+  - name: '>'
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleFor``1(System.Linq.Expressions.Expression{System.Func{ImageGen.Domain.Models.GenerationRequest,``0}})
+    name: RuleFor
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TProperty
+  - name: )
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - name: TProperty
+  - name: )
+  - name: )
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleForEach``1(System.Linq.Expressions.Expression{System.Func{ImageGen.Domain.Models.GenerationRequest,System.Collections.Generic.IEnumerable{{TElement}}}})
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleForEach``1(System.Linq.Expressions.Expression{System.Func{ImageGen.Domain.Models.GenerationRequest,System.Collections.Generic.IEnumerable{``0}}})
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.RuleForEach``1(System.Linq.Expressions.Expression{System.Func{`0,System.Collections.Generic.IEnumerable{``0}}})
+  href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  name: RuleForEach<TElement>(Expression<Func<GenerationRequest, IEnumerable<TElement>>>)
+  nameWithType: AbstractValidator<GenerationRequest>.RuleForEach<TElement>(Expression<Func<GenerationRequest, IEnumerable<TElement>>>)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.RuleForEach<TElement>(System.Linq.Expressions.Expression<System.Func<ImageGen.Domain.Models.GenerationRequest, System.Collections.Generic.IEnumerable<TElement>>>)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).RuleForEach(Of TElement)(Expression(Of Func(Of GenerationRequest, IEnumerable(Of TElement))))
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).RuleForEach(Of TElement)(System.Linq.Expressions.Expression(Of System.Func(Of ImageGen.Domain.Models.GenerationRequest, System.Collections.Generic.IEnumerable(Of TElement))))
+  name.vb: RuleForEach(Of TElement)(Expression(Of Func(Of GenerationRequest, IEnumerable(Of TElement))))
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleForEach``1(System.Linq.Expressions.Expression{System.Func{ImageGen.Domain.Models.GenerationRequest,System.Collections.Generic.IEnumerable{``0}}})
+    name: RuleForEach
+    isExternal: true
+  - name: <
+  - name: TElement
+  - name: '>'
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: <
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: TElement
+  - name: '>'
+  - name: '>'
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleForEach``1(System.Linq.Expressions.Expression{System.Func{ImageGen.Domain.Models.GenerationRequest,System.Collections.Generic.IEnumerable{``0}}})
+    name: RuleForEach
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TElement
+  - name: )
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TElement
+  - name: )
+  - name: )
+  - name: )
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleSet(System.String,System.Action)
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleSet(System.String,System.Action)
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.RuleSet(System.String,System.Action)
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: RuleSet(string, Action)
+  nameWithType: AbstractValidator<GenerationRequest>.RuleSet(string, Action)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.RuleSet(string, System.Action)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).RuleSet(String, Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).RuleSet(String, System.Action)
+  name.vb: RuleSet(String, Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleSet(System.String,System.Action)
+    name: RuleSet
+    isExternal: true
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleSet(System.String,System.Action)
+    name: RuleSet
+    isExternal: true
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.When(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Boolean},System.Action)
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.When(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Boolean},System.Action)
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.When(System.Func{`0,System.Boolean},System.Action)
+  href: https://learn.microsoft.com/dotnet/api/system.func-2
+  name: When(Func<GenerationRequest, bool>, Action)
+  nameWithType: AbstractValidator<GenerationRequest>.When(Func<GenerationRequest, bool>, Action)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.When(System.Func<ImageGen.Domain.Models.GenerationRequest, bool>, System.Action)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).When(Func(Of GenerationRequest, Boolean), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).When(System.Func(Of ImageGen.Domain.Models.GenerationRequest, Boolean), System.Action)
+  name.vb: When(Func(Of GenerationRequest, Boolean), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.When(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Boolean},System.Action)
+    name: When
+    isExternal: true
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.When(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Boolean},System.Action)
+    name: When
+    isExternal: true
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.When(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Boolean},System.Action)
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.When(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Boolean},System.Action)
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.When(System.Func{`0,FluentValidation.ValidationContext{`0},System.Boolean},System.Action)
+  href: https://learn.microsoft.com/dotnet/api/system.func-3
+  name: When(Func<GenerationRequest, ValidationContext<GenerationRequest>, bool>, Action)
+  nameWithType: AbstractValidator<GenerationRequest>.When(Func<GenerationRequest, ValidationContext<GenerationRequest>, bool>, Action)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.When(System.Func<ImageGen.Domain.Models.GenerationRequest, FluentValidation.ValidationContext<ImageGen.Domain.Models.GenerationRequest>, bool>, System.Action)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).When(Func(Of GenerationRequest, ValidationContext(Of GenerationRequest), Boolean), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).When(System.Func(Of ImageGen.Domain.Models.GenerationRequest, FluentValidation.ValidationContext(Of ImageGen.Domain.Models.GenerationRequest), Boolean), System.Action)
+  name.vb: When(Func(Of GenerationRequest, ValidationContext(Of GenerationRequest), Boolean), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.When(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Boolean},System.Action)
+    name: When
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.When(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Boolean},System.Action)
+    name: When
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Unless(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Boolean},System.Action)
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Unless(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Boolean},System.Action)
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.Unless(System.Func{`0,System.Boolean},System.Action)
+  href: https://learn.microsoft.com/dotnet/api/system.func-2
+  name: Unless(Func<GenerationRequest, bool>, Action)
+  nameWithType: AbstractValidator<GenerationRequest>.Unless(Func<GenerationRequest, bool>, Action)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.Unless(System.Func<ImageGen.Domain.Models.GenerationRequest, bool>, System.Action)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).Unless(Func(Of GenerationRequest, Boolean), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).Unless(System.Func(Of ImageGen.Domain.Models.GenerationRequest, Boolean), System.Action)
+  name.vb: Unless(Func(Of GenerationRequest, Boolean), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Unless(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Boolean},System.Action)
+    name: Unless
+    isExternal: true
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Unless(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Boolean},System.Action)
+    name: Unless
+    isExternal: true
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Unless(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Boolean},System.Action)
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Unless(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Boolean},System.Action)
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.Unless(System.Func{`0,FluentValidation.ValidationContext{`0},System.Boolean},System.Action)
+  href: https://learn.microsoft.com/dotnet/api/system.func-3
+  name: Unless(Func<GenerationRequest, ValidationContext<GenerationRequest>, bool>, Action)
+  nameWithType: AbstractValidator<GenerationRequest>.Unless(Func<GenerationRequest, ValidationContext<GenerationRequest>, bool>, Action)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.Unless(System.Func<ImageGen.Domain.Models.GenerationRequest, FluentValidation.ValidationContext<ImageGen.Domain.Models.GenerationRequest>, bool>, System.Action)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).Unless(Func(Of GenerationRequest, ValidationContext(Of GenerationRequest), Boolean), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).Unless(System.Func(Of ImageGen.Domain.Models.GenerationRequest, FluentValidation.ValidationContext(Of ImageGen.Domain.Models.GenerationRequest), Boolean), System.Action)
+  name.vb: Unless(Func(Of GenerationRequest, ValidationContext(Of GenerationRequest), Boolean), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Unless(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Boolean},System.Action)
+    name: Unless
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Unless(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Boolean},System.Action)
+    name: Unless
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.WhenAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.WhenAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.WhenAsync(System.Func{`0,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  href: https://learn.microsoft.com/dotnet/api/system.func-3
+  name: WhenAsync(Func<GenerationRequest, CancellationToken, Task<bool>>, Action)
+  nameWithType: AbstractValidator<GenerationRequest>.WhenAsync(Func<GenerationRequest, CancellationToken, Task<bool>>, Action)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.WhenAsync(System.Func<ImageGen.Domain.Models.GenerationRequest, System.Threading.CancellationToken, System.Threading.Tasks.Task<bool>>, System.Action)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).WhenAsync(Func(Of GenerationRequest, CancellationToken, Task(Of Boolean)), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).WhenAsync(System.Func(Of ImageGen.Domain.Models.GenerationRequest, System.Threading.CancellationToken, System.Threading.Tasks.Task(Of Boolean)), System.Action)
+  name.vb: WhenAsync(Func(Of GenerationRequest, CancellationToken, Task(Of Boolean)), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.WhenAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: WhenAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.WhenAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: WhenAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.WhenAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.WhenAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.WhenAsync(System.Func{`0,FluentValidation.ValidationContext{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  href: https://learn.microsoft.com/dotnet/api/system.func-4
+  name: WhenAsync(Func<GenerationRequest, ValidationContext<GenerationRequest>, CancellationToken, Task<bool>>, Action)
+  nameWithType: AbstractValidator<GenerationRequest>.WhenAsync(Func<GenerationRequest, ValidationContext<GenerationRequest>, CancellationToken, Task<bool>>, Action)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.WhenAsync(System.Func<ImageGen.Domain.Models.GenerationRequest, FluentValidation.ValidationContext<ImageGen.Domain.Models.GenerationRequest>, System.Threading.CancellationToken, System.Threading.Tasks.Task<bool>>, System.Action)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).WhenAsync(Func(Of GenerationRequest, ValidationContext(Of GenerationRequest), CancellationToken, Task(Of Boolean)), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).WhenAsync(System.Func(Of ImageGen.Domain.Models.GenerationRequest, FluentValidation.ValidationContext(Of ImageGen.Domain.Models.GenerationRequest), System.Threading.CancellationToken, System.Threading.Tasks.Task(Of Boolean)), System.Action)
+  name.vb: WhenAsync(Func(Of GenerationRequest, ValidationContext(Of GenerationRequest), CancellationToken, Task(Of Boolean)), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.WhenAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: WhenAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`4
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-4
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.WhenAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: WhenAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`4
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-4
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.UnlessAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.UnlessAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.UnlessAsync(System.Func{`0,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  href: https://learn.microsoft.com/dotnet/api/system.func-3
+  name: UnlessAsync(Func<GenerationRequest, CancellationToken, Task<bool>>, Action)
+  nameWithType: AbstractValidator<GenerationRequest>.UnlessAsync(Func<GenerationRequest, CancellationToken, Task<bool>>, Action)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.UnlessAsync(System.Func<ImageGen.Domain.Models.GenerationRequest, System.Threading.CancellationToken, System.Threading.Tasks.Task<bool>>, System.Action)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).UnlessAsync(Func(Of GenerationRequest, CancellationToken, Task(Of Boolean)), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).UnlessAsync(System.Func(Of ImageGen.Domain.Models.GenerationRequest, System.Threading.CancellationToken, System.Threading.Tasks.Task(Of Boolean)), System.Action)
+  name.vb: UnlessAsync(Func(Of GenerationRequest, CancellationToken, Task(Of Boolean)), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.UnlessAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: UnlessAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.UnlessAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: UnlessAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.UnlessAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.UnlessAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.UnlessAsync(System.Func{`0,FluentValidation.ValidationContext{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  href: https://learn.microsoft.com/dotnet/api/system.func-4
+  name: UnlessAsync(Func<GenerationRequest, ValidationContext<GenerationRequest>, CancellationToken, Task<bool>>, Action)
+  nameWithType: AbstractValidator<GenerationRequest>.UnlessAsync(Func<GenerationRequest, ValidationContext<GenerationRequest>, CancellationToken, Task<bool>>, Action)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.UnlessAsync(System.Func<ImageGen.Domain.Models.GenerationRequest, FluentValidation.ValidationContext<ImageGen.Domain.Models.GenerationRequest>, System.Threading.CancellationToken, System.Threading.Tasks.Task<bool>>, System.Action)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).UnlessAsync(Func(Of GenerationRequest, ValidationContext(Of GenerationRequest), CancellationToken, Task(Of Boolean)), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).UnlessAsync(System.Func(Of ImageGen.Domain.Models.GenerationRequest, FluentValidation.ValidationContext(Of ImageGen.Domain.Models.GenerationRequest), System.Threading.CancellationToken, System.Threading.Tasks.Task(Of Boolean)), System.Action)
+  name.vb: UnlessAsync(Func(Of GenerationRequest, ValidationContext(Of GenerationRequest), CancellationToken, Task(Of Boolean)), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.UnlessAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: UnlessAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`4
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-4
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.UnlessAsync(System.Func{ImageGen.Domain.Models.GenerationRequest,FluentValidation.ValidationContext{ImageGen.Domain.Models.GenerationRequest},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: UnlessAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`4
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-4
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Include(FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest})
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Include(FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest})
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.Include(FluentValidation.IValidator{`0})
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: Include(IValidator<GenerationRequest>)
+  nameWithType: AbstractValidator<GenerationRequest>.Include(IValidator<GenerationRequest>)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.Include(FluentValidation.IValidator<ImageGen.Domain.Models.GenerationRequest>)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).Include(IValidator(Of GenerationRequest))
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).Include(FluentValidation.IValidator(Of ImageGen.Domain.Models.GenerationRequest))
+  name.vb: Include(IValidator(Of GenerationRequest))
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Include(FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest})
+    name: Include
+    isExternal: true
+  - name: (
+  - uid: FluentValidation.IValidator`1
+    name: IValidator
+    isExternal: true
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Include(FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest})
+    name: Include
+    isExternal: true
+  - name: (
+  - uid: FluentValidation.IValidator`1
+    name: IValidator
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Include``1(System.Func{ImageGen.Domain.Models.GenerationRequest,{TValidator}})
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Include``1(System.Func{ImageGen.Domain.Models.GenerationRequest,``0})
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.Include``1(System.Func{`0,``0})
+  href: https://learn.microsoft.com/dotnet/api/system.func-2
+  name: Include<TValidator>(Func<GenerationRequest, TValidator>)
+  nameWithType: AbstractValidator<GenerationRequest>.Include<TValidator>(Func<GenerationRequest, TValidator>)
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.Include<TValidator>(System.Func<ImageGen.Domain.Models.GenerationRequest, TValidator>)
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).Include(Of TValidator)(Func(Of GenerationRequest, TValidator))
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).Include(Of TValidator)(System.Func(Of ImageGen.Domain.Models.GenerationRequest, TValidator))
+  name.vb: Include(Of TValidator)(Func(Of GenerationRequest, TValidator))
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Include``1(System.Func{ImageGen.Domain.Models.GenerationRequest,``0})
+    name: Include
+    isExternal: true
+  - name: <
+  - name: TValidator
+  - name: '>'
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - name: TValidator
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.Include``1(System.Func{ImageGen.Domain.Models.GenerationRequest,``0})
+    name: Include
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TValidator
+  - name: )
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - name: TValidator
+  - name: )
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.GetEnumerator
+  commentId: M:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.GetEnumerator
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.GetEnumerator
+  name: GetEnumerator()
+  nameWithType: AbstractValidator<GenerationRequest>.GetEnumerator()
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.GetEnumerator()
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).GetEnumerator()
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).GetEnumerator()
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.GetEnumerator
+    name: GetEnumerator
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.GetEnumerator
+    name: GetEnumerator
+    isExternal: true
+  - name: (
+  - name: )
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ClassLevelCascadeMode
+  commentId: P:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.ClassLevelCascadeMode
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.ClassLevelCascadeMode
+  name: ClassLevelCascadeMode
+  nameWithType: AbstractValidator<GenerationRequest>.ClassLevelCascadeMode
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.ClassLevelCascadeMode
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).ClassLevelCascadeMode
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).ClassLevelCascadeMode
+- uid: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleLevelCascadeMode
+  commentId: P:FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}.RuleLevelCascadeMode
+  parent: FluentValidation.AbstractValidator{ImageGen.Domain.Models.GenerationRequest}
+  definition: FluentValidation.AbstractValidator`1.RuleLevelCascadeMode
+  name: RuleLevelCascadeMode
+  nameWithType: AbstractValidator<GenerationRequest>.RuleLevelCascadeMode
+  fullName: FluentValidation.AbstractValidator<ImageGen.Domain.Models.GenerationRequest>.RuleLevelCascadeMode
+  nameWithType.vb: AbstractValidator(Of GenerationRequest).RuleLevelCascadeMode
+  fullName.vb: FluentValidation.AbstractValidator(Of ImageGen.Domain.Models.GenerationRequest).RuleLevelCascadeMode
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: ImageGen.Domain.Models
+  commentId: N:ImageGen.Domain.Models
+  href: ImageGen.html
+  name: ImageGen.Domain.Models
+  nameWithType: ImageGen.Domain.Models
+  fullName: ImageGen.Domain.Models
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Models
+    name: Models
+    href: ImageGen.Domain.Models.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Models
+    name: Models
+    href: ImageGen.Domain.Models.html
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: FluentValidation.AbstractValidator`1
+  commentId: T:FluentValidation.AbstractValidator`1
+  isExternal: true
+  name: AbstractValidator<T>
+  nameWithType: AbstractValidator<T>
+  fullName: FluentValidation.AbstractValidator<T>
+  nameWithType.vb: AbstractValidator(Of T)
+  fullName.vb: FluentValidation.AbstractValidator(Of T)
+  name.vb: AbstractValidator(Of T)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1
+    name: AbstractValidator
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1
+    name: AbstractValidator
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: FluentValidation
+  commentId: N:FluentValidation
+  isExternal: true
+  name: FluentValidation
+  nameWithType: FluentValidation
+  fullName: FluentValidation
+- uid: FluentValidation.IValidator`1
+  commentId: T:FluentValidation.IValidator`1
+  isExternal: true
+  name: IValidator<T>
+  nameWithType: IValidator<T>
+  fullName: FluentValidation.IValidator<T>
+  nameWithType.vb: IValidator(Of T)
+  fullName.vb: FluentValidation.IValidator(Of T)
+  name.vb: IValidator(Of T)
+  spec.csharp:
+  - uid: FluentValidation.IValidator`1
+    name: IValidator
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: FluentValidation.IValidator`1
+    name: IValidator
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Collections
+  commentId: N:System.Collections
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections
+  nameWithType: System.Collections
+  fullName: System.Collections
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+- uid: FluentValidation.AbstractValidator`1.Validate(`0)
+  commentId: M:FluentValidation.AbstractValidator`1.Validate(`0)
+  isExternal: true
+  name: Validate(T)
+  nameWithType: AbstractValidator<T>.Validate(T)
+  fullName: FluentValidation.AbstractValidator<T>.Validate(T)
+  nameWithType.vb: AbstractValidator(Of T).Validate(T)
+  fullName.vb: FluentValidation.AbstractValidator(Of T).Validate(T)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.Validate(`0)
+    name: Validate
+    isExternal: true
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.Validate(`0)
+    name: Validate
+    isExternal: true
+  - name: (
+  - name: T
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.ValidateAsync(`0,System.Threading.CancellationToken)
+  commentId: M:FluentValidation.AbstractValidator`1.ValidateAsync(`0,System.Threading.CancellationToken)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: ValidateAsync(T, CancellationToken)
+  nameWithType: AbstractValidator<T>.ValidateAsync(T, CancellationToken)
+  fullName: FluentValidation.AbstractValidator<T>.ValidateAsync(T, System.Threading.CancellationToken)
+  nameWithType.vb: AbstractValidator(Of T).ValidateAsync(T, CancellationToken)
+  fullName.vb: FluentValidation.AbstractValidator(Of T).ValidateAsync(T, System.Threading.CancellationToken)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.ValidateAsync(`0,System.Threading.CancellationToken)
+    name: ValidateAsync
+    isExternal: true
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.ValidateAsync(`0,System.Threading.CancellationToken)
+    name: ValidateAsync
+    isExternal: true
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.Validate(FluentValidation.ValidationContext{`0})
+  commentId: M:FluentValidation.AbstractValidator`1.Validate(FluentValidation.ValidationContext{`0})
+  isExternal: true
+  name: Validate(ValidationContext<T>)
+  nameWithType: AbstractValidator<T>.Validate(ValidationContext<T>)
+  fullName: FluentValidation.AbstractValidator<T>.Validate(FluentValidation.ValidationContext<T>)
+  nameWithType.vb: AbstractValidator(Of T).Validate(ValidationContext(Of T))
+  fullName.vb: FluentValidation.AbstractValidator(Of T).Validate(FluentValidation.ValidationContext(Of T))
+  name.vb: Validate(ValidationContext(Of T))
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.Validate(FluentValidation.ValidationContext{`0})
+    name: Validate
+    isExternal: true
+  - name: (
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.Validate(FluentValidation.ValidationContext{`0})
+    name: Validate
+    isExternal: true
+  - name: (
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.ValidateAsync(FluentValidation.ValidationContext{`0},System.Threading.CancellationToken)
+  commentId: M:FluentValidation.AbstractValidator`1.ValidateAsync(FluentValidation.ValidationContext{`0},System.Threading.CancellationToken)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: ValidateAsync(ValidationContext<T>, CancellationToken)
+  nameWithType: AbstractValidator<T>.ValidateAsync(ValidationContext<T>, CancellationToken)
+  fullName: FluentValidation.AbstractValidator<T>.ValidateAsync(FluentValidation.ValidationContext<T>, System.Threading.CancellationToken)
+  nameWithType.vb: AbstractValidator(Of T).ValidateAsync(ValidationContext(Of T), CancellationToken)
+  fullName.vb: FluentValidation.AbstractValidator(Of T).ValidateAsync(FluentValidation.ValidationContext(Of T), System.Threading.CancellationToken)
+  name.vb: ValidateAsync(ValidationContext(Of T), CancellationToken)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.ValidateAsync(FluentValidation.ValidationContext{`0},System.Threading.CancellationToken)
+    name: ValidateAsync
+    isExternal: true
+  - name: (
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.ValidateAsync(FluentValidation.ValidationContext{`0},System.Threading.CancellationToken)
+    name: ValidateAsync
+    isExternal: true
+  - name: (
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.CreateDescriptor
+  commentId: M:FluentValidation.AbstractValidator`1.CreateDescriptor
+  isExternal: true
+  name: CreateDescriptor()
+  nameWithType: AbstractValidator<T>.CreateDescriptor()
+  fullName: FluentValidation.AbstractValidator<T>.CreateDescriptor()
+  nameWithType.vb: AbstractValidator(Of T).CreateDescriptor()
+  fullName.vb: FluentValidation.AbstractValidator(Of T).CreateDescriptor()
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.CreateDescriptor
+    name: CreateDescriptor
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.CreateDescriptor
+    name: CreateDescriptor
+    isExternal: true
+  - name: (
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.RuleFor``1(System.Linq.Expressions.Expression{System.Func{`0,``0}})
+  commentId: M:FluentValidation.AbstractValidator`1.RuleFor``1(System.Linq.Expressions.Expression{System.Func{`0,``0}})
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  name: RuleFor<TProperty>(Expression<Func<T, TProperty>>)
+  nameWithType: AbstractValidator<T>.RuleFor<TProperty>(Expression<Func<T, TProperty>>)
+  fullName: FluentValidation.AbstractValidator<T>.RuleFor<TProperty>(System.Linq.Expressions.Expression<System.Func<T, TProperty>>)
+  nameWithType.vb: AbstractValidator(Of T).RuleFor(Of TProperty)(Expression(Of Func(Of T, TProperty)))
+  fullName.vb: FluentValidation.AbstractValidator(Of T).RuleFor(Of TProperty)(System.Linq.Expressions.Expression(Of System.Func(Of T, TProperty)))
+  name.vb: RuleFor(Of TProperty)(Expression(Of Func(Of T, TProperty)))
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.RuleFor``1(System.Linq.Expressions.Expression{System.Func{`0,``0}})
+    name: RuleFor
+    isExternal: true
+  - name: <
+  - name: TProperty
+  - name: '>'
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: <
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TProperty
+  - name: '>'
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.RuleFor``1(System.Linq.Expressions.Expression{System.Func{`0,``0}})
+    name: RuleFor
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TProperty
+  - name: )
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TProperty
+  - name: )
+  - name: )
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.RuleForEach``1(System.Linq.Expressions.Expression{System.Func{`0,System.Collections.Generic.IEnumerable{``0}}})
+  commentId: M:FluentValidation.AbstractValidator`1.RuleForEach``1(System.Linq.Expressions.Expression{System.Func{`0,System.Collections.Generic.IEnumerable{``0}}})
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  name: RuleForEach<TElement>(Expression<Func<T, IEnumerable<TElement>>>)
+  nameWithType: AbstractValidator<T>.RuleForEach<TElement>(Expression<Func<T, IEnumerable<TElement>>>)
+  fullName: FluentValidation.AbstractValidator<T>.RuleForEach<TElement>(System.Linq.Expressions.Expression<System.Func<T, System.Collections.Generic.IEnumerable<TElement>>>)
+  nameWithType.vb: AbstractValidator(Of T).RuleForEach(Of TElement)(Expression(Of Func(Of T, IEnumerable(Of TElement))))
+  fullName.vb: FluentValidation.AbstractValidator(Of T).RuleForEach(Of TElement)(System.Linq.Expressions.Expression(Of System.Func(Of T, System.Collections.Generic.IEnumerable(Of TElement))))
+  name.vb: RuleForEach(Of TElement)(Expression(Of Func(Of T, IEnumerable(Of TElement))))
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.RuleForEach``1(System.Linq.Expressions.Expression{System.Func{`0,System.Collections.Generic.IEnumerable{``0}}})
+    name: RuleForEach
+    isExternal: true
+  - name: <
+  - name: TElement
+  - name: '>'
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: <
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: TElement
+  - name: '>'
+  - name: '>'
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.RuleForEach``1(System.Linq.Expressions.Expression{System.Func{`0,System.Collections.Generic.IEnumerable{``0}}})
+    name: RuleForEach
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TElement
+  - name: )
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TElement
+  - name: )
+  - name: )
+  - name: )
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.RuleSet(System.String,System.Action)
+  commentId: M:FluentValidation.AbstractValidator`1.RuleSet(System.String,System.Action)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: RuleSet(string, Action)
+  nameWithType: AbstractValidator<T>.RuleSet(string, Action)
+  fullName: FluentValidation.AbstractValidator<T>.RuleSet(string, System.Action)
+  nameWithType.vb: AbstractValidator(Of T).RuleSet(String, Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of T).RuleSet(String, System.Action)
+  name.vb: RuleSet(String, Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.RuleSet(System.String,System.Action)
+    name: RuleSet
+    isExternal: true
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.RuleSet(System.String,System.Action)
+    name: RuleSet
+    isExternal: true
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.When(System.Func{`0,System.Boolean},System.Action)
+  commentId: M:FluentValidation.AbstractValidator`1.When(System.Func{`0,System.Boolean},System.Action)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-2
+  name: When(Func<T, bool>, Action)
+  nameWithType: AbstractValidator<T>.When(Func<T, bool>, Action)
+  fullName: FluentValidation.AbstractValidator<T>.When(System.Func<T, bool>, System.Action)
+  nameWithType.vb: AbstractValidator(Of T).When(Func(Of T, Boolean), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of T).When(System.Func(Of T, Boolean), System.Action)
+  name.vb: When(Func(Of T, Boolean), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.When(System.Func{`0,System.Boolean},System.Action)
+    name: When
+    isExternal: true
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.When(System.Func{`0,System.Boolean},System.Action)
+    name: When
+    isExternal: true
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.When(System.Func{`0,FluentValidation.ValidationContext{`0},System.Boolean},System.Action)
+  commentId: M:FluentValidation.AbstractValidator`1.When(System.Func{`0,FluentValidation.ValidationContext{`0},System.Boolean},System.Action)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-3
+  name: When(Func<T, ValidationContext<T>, bool>, Action)
+  nameWithType: AbstractValidator<T>.When(Func<T, ValidationContext<T>, bool>, Action)
+  fullName: FluentValidation.AbstractValidator<T>.When(System.Func<T, FluentValidation.ValidationContext<T>, bool>, System.Action)
+  nameWithType.vb: AbstractValidator(Of T).When(Func(Of T, ValidationContext(Of T), Boolean), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of T).When(System.Func(Of T, FluentValidation.ValidationContext(Of T), Boolean), System.Action)
+  name.vb: When(Func(Of T, ValidationContext(Of T), Boolean), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.When(System.Func{`0,FluentValidation.ValidationContext{`0},System.Boolean},System.Action)
+    name: When
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.When(System.Func{`0,FluentValidation.ValidationContext{`0},System.Boolean},System.Action)
+    name: When
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.Unless(System.Func{`0,System.Boolean},System.Action)
+  commentId: M:FluentValidation.AbstractValidator`1.Unless(System.Func{`0,System.Boolean},System.Action)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-2
+  name: Unless(Func<T, bool>, Action)
+  nameWithType: AbstractValidator<T>.Unless(Func<T, bool>, Action)
+  fullName: FluentValidation.AbstractValidator<T>.Unless(System.Func<T, bool>, System.Action)
+  nameWithType.vb: AbstractValidator(Of T).Unless(Func(Of T, Boolean), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of T).Unless(System.Func(Of T, Boolean), System.Action)
+  name.vb: Unless(Func(Of T, Boolean), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.Unless(System.Func{`0,System.Boolean},System.Action)
+    name: Unless
+    isExternal: true
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.Unless(System.Func{`0,System.Boolean},System.Action)
+    name: Unless
+    isExternal: true
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.Unless(System.Func{`0,FluentValidation.ValidationContext{`0},System.Boolean},System.Action)
+  commentId: M:FluentValidation.AbstractValidator`1.Unless(System.Func{`0,FluentValidation.ValidationContext{`0},System.Boolean},System.Action)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-3
+  name: Unless(Func<T, ValidationContext<T>, bool>, Action)
+  nameWithType: AbstractValidator<T>.Unless(Func<T, ValidationContext<T>, bool>, Action)
+  fullName: FluentValidation.AbstractValidator<T>.Unless(System.Func<T, FluentValidation.ValidationContext<T>, bool>, System.Action)
+  nameWithType.vb: AbstractValidator(Of T).Unless(Func(Of T, ValidationContext(Of T), Boolean), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of T).Unless(System.Func(Of T, FluentValidation.ValidationContext(Of T), Boolean), System.Action)
+  name.vb: Unless(Func(Of T, ValidationContext(Of T), Boolean), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.Unless(System.Func{`0,FluentValidation.ValidationContext{`0},System.Boolean},System.Action)
+    name: Unless
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.Unless(System.Func{`0,FluentValidation.ValidationContext{`0},System.Boolean},System.Action)
+    name: Unless
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.WhenAsync(System.Func{`0,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  commentId: M:FluentValidation.AbstractValidator`1.WhenAsync(System.Func{`0,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-3
+  name: WhenAsync(Func<T, CancellationToken, Task<bool>>, Action)
+  nameWithType: AbstractValidator<T>.WhenAsync(Func<T, CancellationToken, Task<bool>>, Action)
+  fullName: FluentValidation.AbstractValidator<T>.WhenAsync(System.Func<T, System.Threading.CancellationToken, System.Threading.Tasks.Task<bool>>, System.Action)
+  nameWithType.vb: AbstractValidator(Of T).WhenAsync(Func(Of T, CancellationToken, Task(Of Boolean)), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of T).WhenAsync(System.Func(Of T, System.Threading.CancellationToken, System.Threading.Tasks.Task(Of Boolean)), System.Action)
+  name.vb: WhenAsync(Func(Of T, CancellationToken, Task(Of Boolean)), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.WhenAsync(System.Func{`0,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: WhenAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.WhenAsync(System.Func{`0,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: WhenAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.WhenAsync(System.Func{`0,FluentValidation.ValidationContext{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  commentId: M:FluentValidation.AbstractValidator`1.WhenAsync(System.Func{`0,FluentValidation.ValidationContext{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-4
+  name: WhenAsync(Func<T, ValidationContext<T>, CancellationToken, Task<bool>>, Action)
+  nameWithType: AbstractValidator<T>.WhenAsync(Func<T, ValidationContext<T>, CancellationToken, Task<bool>>, Action)
+  fullName: FluentValidation.AbstractValidator<T>.WhenAsync(System.Func<T, FluentValidation.ValidationContext<T>, System.Threading.CancellationToken, System.Threading.Tasks.Task<bool>>, System.Action)
+  nameWithType.vb: AbstractValidator(Of T).WhenAsync(Func(Of T, ValidationContext(Of T), CancellationToken, Task(Of Boolean)), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of T).WhenAsync(System.Func(Of T, FluentValidation.ValidationContext(Of T), System.Threading.CancellationToken, System.Threading.Tasks.Task(Of Boolean)), System.Action)
+  name.vb: WhenAsync(Func(Of T, ValidationContext(Of T), CancellationToken, Task(Of Boolean)), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.WhenAsync(System.Func{`0,FluentValidation.ValidationContext{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: WhenAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`4
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-4
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.WhenAsync(System.Func{`0,FluentValidation.ValidationContext{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: WhenAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`4
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-4
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.UnlessAsync(System.Func{`0,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  commentId: M:FluentValidation.AbstractValidator`1.UnlessAsync(System.Func{`0,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-3
+  name: UnlessAsync(Func<T, CancellationToken, Task<bool>>, Action)
+  nameWithType: AbstractValidator<T>.UnlessAsync(Func<T, CancellationToken, Task<bool>>, Action)
+  fullName: FluentValidation.AbstractValidator<T>.UnlessAsync(System.Func<T, System.Threading.CancellationToken, System.Threading.Tasks.Task<bool>>, System.Action)
+  nameWithType.vb: AbstractValidator(Of T).UnlessAsync(Func(Of T, CancellationToken, Task(Of Boolean)), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of T).UnlessAsync(System.Func(Of T, System.Threading.CancellationToken, System.Threading.Tasks.Task(Of Boolean)), System.Action)
+  name.vb: UnlessAsync(Func(Of T, CancellationToken, Task(Of Boolean)), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.UnlessAsync(System.Func{`0,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: UnlessAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.UnlessAsync(System.Func{`0,System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: UnlessAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.UnlessAsync(System.Func{`0,FluentValidation.ValidationContext{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  commentId: M:FluentValidation.AbstractValidator`1.UnlessAsync(System.Func{`0,FluentValidation.ValidationContext{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-4
+  name: UnlessAsync(Func<T, ValidationContext<T>, CancellationToken, Task<bool>>, Action)
+  nameWithType: AbstractValidator<T>.UnlessAsync(Func<T, ValidationContext<T>, CancellationToken, Task<bool>>, Action)
+  fullName: FluentValidation.AbstractValidator<T>.UnlessAsync(System.Func<T, FluentValidation.ValidationContext<T>, System.Threading.CancellationToken, System.Threading.Tasks.Task<bool>>, System.Action)
+  nameWithType.vb: AbstractValidator(Of T).UnlessAsync(Func(Of T, ValidationContext(Of T), CancellationToken, Task(Of Boolean)), Action)
+  fullName.vb: FluentValidation.AbstractValidator(Of T).UnlessAsync(System.Func(Of T, FluentValidation.ValidationContext(Of T), System.Threading.CancellationToken, System.Threading.Tasks.Task(Of Boolean)), System.Action)
+  name.vb: UnlessAsync(Func(Of T, ValidationContext(Of T), CancellationToken, Task(Of Boolean)), Action)
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.UnlessAsync(System.Func{`0,FluentValidation.ValidationContext{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: UnlessAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`4
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-4
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.UnlessAsync(System.Func{`0,FluentValidation.ValidationContext{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Boolean}},System.Action)
+    name: UnlessAsync
+    isExternal: true
+  - name: (
+  - uid: System.Func`4
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-4
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - uid: FluentValidation.ValidationContext`1
+    name: ValidationContext
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: ','
+  - name: " "
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Action
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.Include(FluentValidation.IValidator{`0})
+  commentId: M:FluentValidation.AbstractValidator`1.Include(FluentValidation.IValidator{`0})
+  isExternal: true
+  name: Include(IValidator<T>)
+  nameWithType: AbstractValidator<T>.Include(IValidator<T>)
+  fullName: FluentValidation.AbstractValidator<T>.Include(FluentValidation.IValidator<T>)
+  nameWithType.vb: AbstractValidator(Of T).Include(IValidator(Of T))
+  fullName.vb: FluentValidation.AbstractValidator(Of T).Include(FluentValidation.IValidator(Of T))
+  name.vb: Include(IValidator(Of T))
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.Include(FluentValidation.IValidator{`0})
+    name: Include
+    isExternal: true
+  - name: (
+  - uid: FluentValidation.IValidator`1
+    name: IValidator
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.Include(FluentValidation.IValidator{`0})
+    name: Include
+    isExternal: true
+  - name: (
+  - uid: FluentValidation.IValidator`1
+    name: IValidator
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.Include``1(System.Func{`0,``0})
+  commentId: M:FluentValidation.AbstractValidator`1.Include``1(System.Func{`0,``0})
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-2
+  name: Include<TValidator>(Func<T, TValidator>)
+  nameWithType: AbstractValidator<T>.Include<TValidator>(Func<T, TValidator>)
+  fullName: FluentValidation.AbstractValidator<T>.Include<TValidator>(System.Func<T, TValidator>)
+  nameWithType.vb: AbstractValidator(Of T).Include(Of TValidator)(Func(Of T, TValidator))
+  fullName.vb: FluentValidation.AbstractValidator(Of T).Include(Of TValidator)(System.Func(Of T, TValidator))
+  name.vb: Include(Of TValidator)(Func(Of T, TValidator))
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.Include``1(System.Func{`0,``0})
+    name: Include
+    isExternal: true
+  - name: <
+  - name: TValidator
+  - name: '>'
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TValidator
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.Include``1(System.Func{`0,``0})
+    name: Include
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TValidator
+  - name: )
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TValidator
+  - name: )
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.GetEnumerator
+  commentId: M:FluentValidation.AbstractValidator`1.GetEnumerator
+  isExternal: true
+  name: GetEnumerator()
+  nameWithType: AbstractValidator<T>.GetEnumerator()
+  fullName: FluentValidation.AbstractValidator<T>.GetEnumerator()
+  nameWithType.vb: AbstractValidator(Of T).GetEnumerator()
+  fullName.vb: FluentValidation.AbstractValidator(Of T).GetEnumerator()
+  spec.csharp:
+  - uid: FluentValidation.AbstractValidator`1.GetEnumerator
+    name: GetEnumerator
+    isExternal: true
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: FluentValidation.AbstractValidator`1.GetEnumerator
+    name: GetEnumerator
+    isExternal: true
+  - name: (
+  - name: )
+- uid: FluentValidation.AbstractValidator`1.ClassLevelCascadeMode
+  commentId: P:FluentValidation.AbstractValidator`1.ClassLevelCascadeMode
+  isExternal: true
+  name: ClassLevelCascadeMode
+  nameWithType: AbstractValidator<T>.ClassLevelCascadeMode
+  fullName: FluentValidation.AbstractValidator<T>.ClassLevelCascadeMode
+  nameWithType.vb: AbstractValidator(Of T).ClassLevelCascadeMode
+  fullName.vb: FluentValidation.AbstractValidator(Of T).ClassLevelCascadeMode
+- uid: FluentValidation.AbstractValidator`1.RuleLevelCascadeMode
+  commentId: P:FluentValidation.AbstractValidator`1.RuleLevelCascadeMode
+  isExternal: true
+  name: RuleLevelCascadeMode
+  nameWithType: AbstractValidator<T>.RuleLevelCascadeMode
+  fullName: FluentValidation.AbstractValidator<T>.RuleLevelCascadeMode
+  nameWithType.vb: AbstractValidator(Of T).RuleLevelCascadeMode
+  fullName.vb: FluentValidation.AbstractValidator(Of T).RuleLevelCascadeMode
+- uid: ImageGen.Application.Validation.GenerationRequestValidator.#ctor*
+  commentId: Overload:ImageGen.Application.Validation.GenerationRequestValidator.#ctor
+  href: ImageGen.Application.Validation.GenerationRequestValidator.html#ImageGen_Application_Validation_GenerationRequestValidator__ctor
+  name: GenerationRequestValidator
+  nameWithType: GenerationRequestValidator.GenerationRequestValidator
+  fullName: ImageGen.Application.Validation.GenerationRequestValidator.GenerationRequestValidator
+  nameWithType.vb: GenerationRequestValidator.New
+  fullName.vb: ImageGen.Application.Validation.GenerationRequestValidator.New
+  name.vb: New

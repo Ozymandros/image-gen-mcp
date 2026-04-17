@@ -1,0 +1,586 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Domain.Interfaces.IImageProvider
+  commentId: T:ImageGen.Domain.Interfaces.IImageProvider
+  id: IImageProvider
+  parent: ImageGen.Domain.Interfaces
+  children:
+  - ImageGen.Domain.Interfaces.IImageProvider.DisplayName
+  - ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  - ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync(System.Threading.CancellationToken)
+  - ImageGen.Domain.Interfaces.IImageProvider.ProviderId
+  - ImageGen.Domain.Interfaces.IImageProvider.SupportedModels
+  langs:
+  - csharp
+  - vb
+  name: IImageProvider
+  nameWithType: IImageProvider
+  fullName: ImageGen.Domain.Interfaces.IImageProvider
+  type: Interface
+  source:
+    remote:
+      path: ImageGen.Domain/Interfaces/IImageProvider.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: IImageProvider
+    path: ../ImageGen.Domain/Interfaces/IImageProvider.cs
+    startLine: 8
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Interfaces
+  summary: >-
+    Port that every image-generation backend must implement.
+
+    Infrastructure adapters (Stability, Gemini, …) are the only
+
+    types that depend on this interface.
+  example: []
+  syntax:
+    content: public interface IImageProvider
+    content.vb: Public Interface IImageProvider
+  derivedClasses:
+  - ImageGen.Infrastructure.Adapters.GeminiAdapter
+  - ImageGen.Infrastructure.Adapters.StabilityAdapter
+- uid: ImageGen.Domain.Interfaces.IImageProvider.ProviderId
+  commentId: P:ImageGen.Domain.Interfaces.IImageProvider.ProviderId
+  id: ProviderId
+  parent: ImageGen.Domain.Interfaces.IImageProvider
+  langs:
+  - csharp
+  - vb
+  name: ProviderId
+  nameWithType: IImageProvider.ProviderId
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.ProviderId
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Domain/Interfaces/IImageProvider.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: ProviderId
+    path: ../ImageGen.Domain/Interfaces/IImageProvider.cs
+    startLine: 11
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Interfaces
+  summary: Unique, lowercase key used in the IMAGE_PROVIDER env-var (e.g. "stability", "gemini").
+  example: []
+  syntax:
+    content: string ProviderId { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: ReadOnly Property ProviderId As String
+  overload: ImageGen.Domain.Interfaces.IImageProvider.ProviderId*
+- uid: ImageGen.Domain.Interfaces.IImageProvider.DisplayName
+  commentId: P:ImageGen.Domain.Interfaces.IImageProvider.DisplayName
+  id: DisplayName
+  parent: ImageGen.Domain.Interfaces.IImageProvider
+  langs:
+  - csharp
+  - vb
+  name: DisplayName
+  nameWithType: IImageProvider.DisplayName
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.DisplayName
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Domain/Interfaces/IImageProvider.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: DisplayName
+    path: ../ImageGen.Domain/Interfaces/IImageProvider.cs
+    startLine: 14
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Interfaces
+  summary: Display name shown in tool responses.
+  example: []
+  syntax:
+    content: string DisplayName { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: ReadOnly Property DisplayName As String
+  overload: ImageGen.Domain.Interfaces.IImageProvider.DisplayName*
+- uid: ImageGen.Domain.Interfaces.IImageProvider.SupportedModels
+  commentId: P:ImageGen.Domain.Interfaces.IImageProvider.SupportedModels
+  id: SupportedModels
+  parent: ImageGen.Domain.Interfaces.IImageProvider
+  langs:
+  - csharp
+  - vb
+  name: SupportedModels
+  nameWithType: IImageProvider.SupportedModels
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.SupportedModels
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Domain/Interfaces/IImageProvider.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: SupportedModels
+    path: ../ImageGen.Domain/Interfaces/IImageProvider.cs
+    startLine: 17
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Interfaces
+  summary: Models exposed by this provider. Used by <code>image_gen_info</code>.
+  example: []
+  syntax:
+    content: IReadOnlyList<string> SupportedModels { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    content.vb: ReadOnly Property SupportedModels As IReadOnlyList(Of String)
+  overload: ImageGen.Domain.Interfaces.IImageProvider.SupportedModels*
+- uid: ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  commentId: M:ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  id: GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  parent: ImageGen.Domain.Interfaces.IImageProvider
+  langs:
+  - csharp
+  - vb
+  name: GenerateAsync(GenerationRequest, CancellationToken)
+  nameWithType: IImageProvider.GenerateAsync(GenerationRequest, CancellationToken)
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync(ImageGen.Domain.Models.GenerationRequest, System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Domain/Interfaces/IImageProvider.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerateAsync
+    path: ../ImageGen.Domain/Interfaces/IImageProvider.cs
+    startLine: 20
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Interfaces
+  summary: Generate an image and persist it to disk. Returns metadata about the saved file.
+  example: []
+  syntax:
+    content: Task<GeneratedImage> GenerateAsync(GenerationRequest request, CancellationToken ct = default)
+    parameters:
+    - id: request
+      type: ImageGen.Domain.Models.GenerationRequest
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{ImageGen.Domain.Models.GeneratedImage}
+    content.vb: Function GenerateAsync(request As GenerationRequest, ct As CancellationToken = Nothing) As Task(Of GeneratedImage)
+  overload: ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync*
+- uid: ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync(System.Threading.CancellationToken)
+  commentId: M:ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync(System.Threading.CancellationToken)
+  id: GetUsageAsync(System.Threading.CancellationToken)
+  parent: ImageGen.Domain.Interfaces.IImageProvider
+  langs:
+  - csharp
+  - vb
+  name: GetUsageAsync(CancellationToken)
+  nameWithType: IImageProvider.GetUsageAsync(CancellationToken)
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync(System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Domain/Interfaces/IImageProvider.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GetUsageAsync
+    path: ../ImageGen.Domain/Interfaces/IImageProvider.cs
+    startLine: 23
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Interfaces
+  summary: Return credit / quota information for the active API key.
+  example: []
+  syntax:
+    content: Task<AccountBalance> GetUsageAsync(CancellationToken ct = default)
+    parameters:
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{ImageGen.Domain.Models.AccountBalance}
+    content.vb: Function GetUsageAsync(ct As CancellationToken = Nothing) As Task(Of AccountBalance)
+  overload: ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync*
+references:
+- uid: ImageGen.Domain.Interfaces
+  commentId: N:ImageGen.Domain.Interfaces
+  href: ImageGen.html
+  name: ImageGen.Domain.Interfaces
+  nameWithType: ImageGen.Domain.Interfaces
+  fullName: ImageGen.Domain.Interfaces
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Interfaces
+    name: Interfaces
+    href: ImageGen.Domain.Interfaces.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Interfaces
+    name: Interfaces
+    href: ImageGen.Domain.Interfaces.html
+- uid: ImageGen.Domain.Interfaces.IImageProvider.ProviderId*
+  commentId: Overload:ImageGen.Domain.Interfaces.IImageProvider.ProviderId
+  href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_ProviderId
+  name: ProviderId
+  nameWithType: IImageProvider.ProviderId
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.ProviderId
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: ImageGen.Domain.Interfaces.IImageProvider.DisplayName*
+  commentId: Overload:ImageGen.Domain.Interfaces.IImageProvider.DisplayName
+  href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_DisplayName
+  name: DisplayName
+  nameWithType: IImageProvider.DisplayName
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.DisplayName
+- uid: ImageGen.Domain.Interfaces.IImageProvider.SupportedModels*
+  commentId: Overload:ImageGen.Domain.Interfaces.IImageProvider.SupportedModels
+  href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_SupportedModels
+  name: SupportedModels
+  nameWithType: IImageProvider.SupportedModels
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.SupportedModels
+- uid: System.Collections.Generic.IReadOnlyList{System.String}
+  commentId: T:System.Collections.Generic.IReadOnlyList{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<string>
+  nameWithType: IReadOnlyList<string>
+  fullName: System.Collections.Generic.IReadOnlyList<string>
+  nameWithType.vb: IReadOnlyList(Of String)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of String)
+  name.vb: IReadOnlyList(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync*
+  commentId: Overload:ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync
+  href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_GenerateAsync_ImageGen_Domain_Models_GenerationRequest_System_Threading_CancellationToken_
+  name: GenerateAsync
+  nameWithType: IImageProvider.GenerateAsync
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync
+- uid: ImageGen.Domain.Models.GenerationRequest
+  commentId: T:ImageGen.Domain.Models.GenerationRequest
+  parent: ImageGen.Domain.Models
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: GenerationRequest
+  nameWithType: GenerationRequest
+  fullName: ImageGen.Domain.Models.GenerationRequest
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.Task{ImageGen.Domain.Models.GeneratedImage}
+  commentId: T:System.Threading.Tasks.Task{ImageGen.Domain.Models.GeneratedImage}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<GeneratedImage>
+  nameWithType: Task<GeneratedImage>
+  fullName: System.Threading.Tasks.Task<ImageGen.Domain.Models.GeneratedImage>
+  nameWithType.vb: Task(Of GeneratedImage)
+  fullName.vb: System.Threading.Tasks.Task(Of ImageGen.Domain.Models.GeneratedImage)
+  name.vb: Task(Of GeneratedImage)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: ImageGen.Domain.Models.GeneratedImage
+    name: GeneratedImage
+    href: ImageGen.Domain.Models.GeneratedImage.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GeneratedImage
+    name: GeneratedImage
+    href: ImageGen.Domain.Models.GeneratedImage.html
+  - name: )
+- uid: ImageGen.Domain.Models
+  commentId: N:ImageGen.Domain.Models
+  href: ImageGen.html
+  name: ImageGen.Domain.Models
+  nameWithType: ImageGen.Domain.Models
+  fullName: ImageGen.Domain.Models
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Models
+    name: Models
+    href: ImageGen.Domain.Models.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Models
+    name: Models
+    href: ImageGen.Domain.Models.html
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync*
+  commentId: Overload:ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync
+  href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_GetUsageAsync_System_Threading_CancellationToken_
+  name: GetUsageAsync
+  nameWithType: IImageProvider.GetUsageAsync
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync
+- uid: System.Threading.Tasks.Task{ImageGen.Domain.Models.AccountBalance}
+  commentId: T:System.Threading.Tasks.Task{ImageGen.Domain.Models.AccountBalance}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<AccountBalance>
+  nameWithType: Task<AccountBalance>
+  fullName: System.Threading.Tasks.Task<ImageGen.Domain.Models.AccountBalance>
+  nameWithType.vb: Task(Of AccountBalance)
+  fullName.vb: System.Threading.Tasks.Task(Of ImageGen.Domain.Models.AccountBalance)
+  name.vb: Task(Of AccountBalance)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: ImageGen.Domain.Models.AccountBalance
+    name: AccountBalance
+    href: ImageGen.Domain.Models.AccountBalance.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.AccountBalance
+    name: AccountBalance
+    href: ImageGen.Domain.Models.AccountBalance.html
+  - name: )

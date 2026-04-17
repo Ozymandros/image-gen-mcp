@@ -1,0 +1,641 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Application.UseCases.GenerateImageUseCase
+  commentId: T:ImageGen.Application.UseCases.GenerateImageUseCase
+  id: GenerateImageUseCase
+  parent: ImageGen.Application.UseCases
+  children:
+  - ImageGen.Application.UseCases.GenerateImageUseCase.#ctor(ImageGen.Application.Factories.ProviderFactory,FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest})
+  - ImageGen.Application.UseCases.GenerateImageUseCase.ExecuteAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  langs:
+  - csharp
+  - vb
+  name: GenerateImageUseCase
+  nameWithType: GenerateImageUseCase
+  fullName: ImageGen.Application.UseCases.GenerateImageUseCase
+  type: Class
+  source:
+    remote:
+      path: ImageGen.Application/UseCases/GenerateImageUseCase.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerateImageUseCase
+    path: ../ImageGen.Application/UseCases/GenerateImageUseCase.cs
+    startLine: 10
+  assemblies:
+  - ImageGen.Application
+  namespace: ImageGen.Application.UseCases
+  summary: >-
+    Orchestrates image generation:
+
+    validates the request → resolves the active provider → delegates to the adapter.
+  example: []
+  syntax:
+    content: public sealed class GenerateImageUseCase
+    content.vb: Public NotInheritable Class GenerateImageUseCase
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: ImageGen.Application.UseCases.GenerateImageUseCase.#ctor(ImageGen.Application.Factories.ProviderFactory,FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest})
+  commentId: M:ImageGen.Application.UseCases.GenerateImageUseCase.#ctor(ImageGen.Application.Factories.ProviderFactory,FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest})
+  id: '#ctor(ImageGen.Application.Factories.ProviderFactory,FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest})'
+  parent: ImageGen.Application.UseCases.GenerateImageUseCase
+  langs:
+  - csharp
+  - vb
+  name: GenerateImageUseCase(ProviderFactory, IValidator<GenerationRequest>)
+  nameWithType: GenerateImageUseCase.GenerateImageUseCase(ProviderFactory, IValidator<GenerationRequest>)
+  fullName: ImageGen.Application.UseCases.GenerateImageUseCase.GenerateImageUseCase(ImageGen.Application.Factories.ProviderFactory, FluentValidation.IValidator<ImageGen.Domain.Models.GenerationRequest>)
+  type: Constructor
+  source:
+    remote:
+      path: ImageGen.Application/UseCases/GenerateImageUseCase.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: .ctor
+    path: ../ImageGen.Application/UseCases/GenerateImageUseCase.cs
+    startLine: 15
+  assemblies:
+  - ImageGen.Application
+  namespace: ImageGen.Application.UseCases
+  syntax:
+    content: public GenerateImageUseCase(ProviderFactory factory, IValidator<GenerationRequest> validator)
+    parameters:
+    - id: factory
+      type: ImageGen.Application.Factories.ProviderFactory
+    - id: validator
+      type: FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest}
+    content.vb: Public Sub New(factory As ProviderFactory, validator As IValidator(Of GenerationRequest))
+  overload: ImageGen.Application.UseCases.GenerateImageUseCase.#ctor*
+  nameWithType.vb: GenerateImageUseCase.New(ProviderFactory, IValidator(Of GenerationRequest))
+  fullName.vb: ImageGen.Application.UseCases.GenerateImageUseCase.New(ImageGen.Application.Factories.ProviderFactory, FluentValidation.IValidator(Of ImageGen.Domain.Models.GenerationRequest))
+  name.vb: New(ProviderFactory, IValidator(Of GenerationRequest))
+- uid: ImageGen.Application.UseCases.GenerateImageUseCase.ExecuteAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  commentId: M:ImageGen.Application.UseCases.GenerateImageUseCase.ExecuteAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  id: ExecuteAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  parent: ImageGen.Application.UseCases.GenerateImageUseCase
+  langs:
+  - csharp
+  - vb
+  name: ExecuteAsync(GenerationRequest, CancellationToken)
+  nameWithType: GenerateImageUseCase.ExecuteAsync(GenerationRequest, CancellationToken)
+  fullName: ImageGen.Application.UseCases.GenerateImageUseCase.ExecuteAsync(ImageGen.Domain.Models.GenerationRequest, System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Application/UseCases/GenerateImageUseCase.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: ExecuteAsync
+    path: ../ImageGen.Application/UseCases/GenerateImageUseCase.cs
+    startLine: 22
+  assemblies:
+  - ImageGen.Application
+  namespace: ImageGen.Application.UseCases
+  summary: Validate, then generate an image with the configured backend.
+  example: []
+  syntax:
+    content: public Task<GeneratedImage> ExecuteAsync(GenerationRequest request, CancellationToken ct = default)
+    parameters:
+    - id: request
+      type: ImageGen.Domain.Models.GenerationRequest
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{ImageGen.Domain.Models.GeneratedImage}
+    content.vb: Public Function ExecuteAsync(request As GenerationRequest, ct As CancellationToken = Nothing) As Task(Of GeneratedImage)
+  overload: ImageGen.Application.UseCases.GenerateImageUseCase.ExecuteAsync*
+references:
+- uid: ImageGen.Application.UseCases
+  commentId: N:ImageGen.Application.UseCases
+  href: ImageGen.html
+  name: ImageGen.Application.UseCases
+  nameWithType: ImageGen.Application.UseCases
+  fullName: ImageGen.Application.UseCases
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.UseCases
+    name: UseCases
+    href: ImageGen.Application.UseCases.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.UseCases
+    name: UseCases
+    href: ImageGen.Application.UseCases.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: ImageGen.Application.UseCases.GenerateImageUseCase.#ctor*
+  commentId: Overload:ImageGen.Application.UseCases.GenerateImageUseCase.#ctor
+  href: ImageGen.Application.UseCases.GenerateImageUseCase.html#ImageGen_Application_UseCases_GenerateImageUseCase__ctor_ImageGen_Application_Factories_ProviderFactory_FluentValidation_IValidator_ImageGen_Domain_Models_GenerationRequest__
+  name: GenerateImageUseCase
+  nameWithType: GenerateImageUseCase.GenerateImageUseCase
+  fullName: ImageGen.Application.UseCases.GenerateImageUseCase.GenerateImageUseCase
+  nameWithType.vb: GenerateImageUseCase.New
+  fullName.vb: ImageGen.Application.UseCases.GenerateImageUseCase.New
+  name.vb: New
+- uid: ImageGen.Application.Factories.ProviderFactory
+  commentId: T:ImageGen.Application.Factories.ProviderFactory
+  parent: ImageGen.Application.Factories
+  href: ImageGen.Application.Factories.ProviderFactory.html
+  name: ProviderFactory
+  nameWithType: ProviderFactory
+  fullName: ImageGen.Application.Factories.ProviderFactory
+- uid: FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest}
+  commentId: T:FluentValidation.IValidator{ImageGen.Domain.Models.GenerationRequest}
+  parent: FluentValidation
+  definition: FluentValidation.IValidator`1
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: IValidator<GenerationRequest>
+  nameWithType: IValidator<GenerationRequest>
+  fullName: FluentValidation.IValidator<ImageGen.Domain.Models.GenerationRequest>
+  nameWithType.vb: IValidator(Of GenerationRequest)
+  fullName.vb: FluentValidation.IValidator(Of ImageGen.Domain.Models.GenerationRequest)
+  name.vb: IValidator(Of GenerationRequest)
+  spec.csharp:
+  - uid: FluentValidation.IValidator`1
+    name: IValidator
+    isExternal: true
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: '>'
+  spec.vb:
+  - uid: FluentValidation.IValidator`1
+    name: IValidator
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+- uid: ImageGen.Application.Factories
+  commentId: N:ImageGen.Application.Factories
+  href: ImageGen.html
+  name: ImageGen.Application.Factories
+  nameWithType: ImageGen.Application.Factories
+  fullName: ImageGen.Application.Factories
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.Factories
+    name: Factories
+    href: ImageGen.Application.Factories.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.Factories
+    name: Factories
+    href: ImageGen.Application.Factories.html
+- uid: FluentValidation.IValidator`1
+  commentId: T:FluentValidation.IValidator`1
+  isExternal: true
+  name: IValidator<T>
+  nameWithType: IValidator<T>
+  fullName: FluentValidation.IValidator<T>
+  nameWithType.vb: IValidator(Of T)
+  fullName.vb: FluentValidation.IValidator(Of T)
+  name.vb: IValidator(Of T)
+  spec.csharp:
+  - uid: FluentValidation.IValidator`1
+    name: IValidator
+    isExternal: true
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: FluentValidation.IValidator`1
+    name: IValidator
+    isExternal: true
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: FluentValidation
+  commentId: N:FluentValidation
+  isExternal: true
+  name: FluentValidation
+  nameWithType: FluentValidation
+  fullName: FluentValidation
+- uid: ImageGen.Application.UseCases.GenerateImageUseCase.ExecuteAsync*
+  commentId: Overload:ImageGen.Application.UseCases.GenerateImageUseCase.ExecuteAsync
+  href: ImageGen.Application.UseCases.GenerateImageUseCase.html#ImageGen_Application_UseCases_GenerateImageUseCase_ExecuteAsync_ImageGen_Domain_Models_GenerationRequest_System_Threading_CancellationToken_
+  name: ExecuteAsync
+  nameWithType: GenerateImageUseCase.ExecuteAsync
+  fullName: ImageGen.Application.UseCases.GenerateImageUseCase.ExecuteAsync
+- uid: ImageGen.Domain.Models.GenerationRequest
+  commentId: T:ImageGen.Domain.Models.GenerationRequest
+  parent: ImageGen.Domain.Models
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: GenerationRequest
+  nameWithType: GenerationRequest
+  fullName: ImageGen.Domain.Models.GenerationRequest
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.Task{ImageGen.Domain.Models.GeneratedImage}
+  commentId: T:System.Threading.Tasks.Task{ImageGen.Domain.Models.GeneratedImage}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<GeneratedImage>
+  nameWithType: Task<GeneratedImage>
+  fullName: System.Threading.Tasks.Task<ImageGen.Domain.Models.GeneratedImage>
+  nameWithType.vb: Task(Of GeneratedImage)
+  fullName.vb: System.Threading.Tasks.Task(Of ImageGen.Domain.Models.GeneratedImage)
+  name.vb: Task(Of GeneratedImage)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: ImageGen.Domain.Models.GeneratedImage
+    name: GeneratedImage
+    href: ImageGen.Domain.Models.GeneratedImage.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GeneratedImage
+    name: GeneratedImage
+    href: ImageGen.Domain.Models.GeneratedImage.html
+  - name: )
+- uid: ImageGen.Domain.Models
+  commentId: N:ImageGen.Domain.Models
+  href: ImageGen.html
+  name: ImageGen.Domain.Models
+  nameWithType: ImageGen.Domain.Models
+  fullName: ImageGen.Domain.Models
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Models
+    name: Models
+    href: ImageGen.Domain.Models.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Models
+    name: Models
+    href: ImageGen.Domain.Models.html
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks

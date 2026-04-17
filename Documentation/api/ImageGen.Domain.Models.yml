@@ -1,0 +1,68 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Domain.Models
+  commentId: N:ImageGen.Domain.Models
+  id: ImageGen.Domain.Models
+  children:
+  - ImageGen.Domain.Models.AccountBalance
+  - ImageGen.Domain.Models.GeneratedImage
+  - ImageGen.Domain.Models.GenerationRequest
+  langs:
+  - csharp
+  - vb
+  name: ImageGen.Domain.Models
+  nameWithType: ImageGen.Domain.Models
+  fullName: ImageGen.Domain.Models
+  type: Namespace
+  assemblies:
+  - ImageGen.Domain
+references:
+- uid: ImageGen.Domain.Models.AccountBalance
+  commentId: T:ImageGen.Domain.Models.AccountBalance
+  href: ImageGen.Domain.Models.AccountBalance.html
+  name: AccountBalance
+  nameWithType: AccountBalance
+  fullName: ImageGen.Domain.Models.AccountBalance
+- uid: ImageGen.Domain.Models.GeneratedImage
+  commentId: T:ImageGen.Domain.Models.GeneratedImage
+  href: ImageGen.Domain.Models.GeneratedImage.html
+  name: GeneratedImage
+  nameWithType: GeneratedImage
+  fullName: ImageGen.Domain.Models.GeneratedImage
+- uid: ImageGen.Domain.Models.GenerationRequest
+  commentId: T:ImageGen.Domain.Models.GenerationRequest
+  parent: ImageGen.Domain.Models
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: GenerationRequest
+  nameWithType: GenerationRequest
+  fullName: ImageGen.Domain.Models.GenerationRequest
+- uid: ImageGen.Domain.Models
+  commentId: N:ImageGen.Domain.Models
+  href: ImageGen.html
+  name: ImageGen.Domain.Models
+  nameWithType: ImageGen.Domain.Models
+  fullName: ImageGen.Domain.Models
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Models
+    name: Models
+    href: ImageGen.Domain.Models.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Models
+    name: Models
+    href: ImageGen.Domain.Models.html

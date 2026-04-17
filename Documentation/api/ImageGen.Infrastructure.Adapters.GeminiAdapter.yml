@@ -1,0 +1,1121 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter
+  commentId: T:ImageGen.Infrastructure.Adapters.GeminiAdapter
+  id: GeminiAdapter
+  parent: ImageGen.Infrastructure.Adapters
+  children:
+  - ImageGen.Infrastructure.Adapters.GeminiAdapter.#ctor(System.Net.Http.IHttpClientFactory,Microsoft.Extensions.Logging.ILogger{ImageGen.Infrastructure.Adapters.GeminiAdapter})
+  - ImageGen.Infrastructure.Adapters.GeminiAdapter.DisplayName
+  - ImageGen.Infrastructure.Adapters.GeminiAdapter.GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  - ImageGen.Infrastructure.Adapters.GeminiAdapter.GetUsageAsync(System.Threading.CancellationToken)
+  - ImageGen.Infrastructure.Adapters.GeminiAdapter.ProviderId
+  - ImageGen.Infrastructure.Adapters.GeminiAdapter.SupportedModels
+  langs:
+  - csharp
+  - vb
+  name: GeminiAdapter
+  nameWithType: GeminiAdapter
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter
+  type: Class
+  source:
+    remote:
+      path: ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GeminiAdapter
+    path: ../ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+    startLine: 18
+  assemblies:
+  - ImageGen.Infrastructure
+  namespace: ImageGen.Infrastructure.Adapters
+  summary: >-
+    Adapter for the Google Gemini Imagen API.
+
+    Endpoint: POST https://generativelanguage.googleapis.com/v1beta/models/{model}:predict
+
+    Auth: ?key={GEMINI_API_KEY} query parameter.
+  example: []
+  syntax:
+    content: 'public sealed class GeminiAdapter : IImageProvider'
+    content.vb: Public NotInheritable Class GeminiAdapter Implements IImageProvider
+  inheritance:
+  - System.Object
+  implements:
+  - ImageGen.Domain.Interfaces.IImageProvider
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter.ProviderId
+  commentId: P:ImageGen.Infrastructure.Adapters.GeminiAdapter.ProviderId
+  id: ProviderId
+  parent: ImageGen.Infrastructure.Adapters.GeminiAdapter
+  langs:
+  - csharp
+  - vb
+  name: ProviderId
+  nameWithType: GeminiAdapter.ProviderId
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter.ProviderId
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: ProviderId
+    path: ../ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+    startLine: 44
+  assemblies:
+  - ImageGen.Infrastructure
+  namespace: ImageGen.Infrastructure.Adapters
+  summary: Unique, lowercase key used in the IMAGE_PROVIDER env-var (e.g. "stability", "gemini").
+  example: []
+  syntax:
+    content: public string ProviderId { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property ProviderId As String
+  overload: ImageGen.Infrastructure.Adapters.GeminiAdapter.ProviderId*
+  implements:
+  - ImageGen.Domain.Interfaces.IImageProvider.ProviderId
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter.DisplayName
+  commentId: P:ImageGen.Infrastructure.Adapters.GeminiAdapter.DisplayName
+  id: DisplayName
+  parent: ImageGen.Infrastructure.Adapters.GeminiAdapter
+  langs:
+  - csharp
+  - vb
+  name: DisplayName
+  nameWithType: GeminiAdapter.DisplayName
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter.DisplayName
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: DisplayName
+    path: ../ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+    startLine: 45
+  assemblies:
+  - ImageGen.Infrastructure
+  namespace: ImageGen.Infrastructure.Adapters
+  summary: Display name shown in tool responses.
+  example: []
+  syntax:
+    content: public string DisplayName { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property DisplayName As String
+  overload: ImageGen.Infrastructure.Adapters.GeminiAdapter.DisplayName*
+  implements:
+  - ImageGen.Domain.Interfaces.IImageProvider.DisplayName
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter.SupportedModels
+  commentId: P:ImageGen.Infrastructure.Adapters.GeminiAdapter.SupportedModels
+  id: SupportedModels
+  parent: ImageGen.Infrastructure.Adapters.GeminiAdapter
+  langs:
+  - csharp
+  - vb
+  name: SupportedModels
+  nameWithType: GeminiAdapter.SupportedModels
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter.SupportedModels
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: SupportedModels
+    path: ../ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+    startLine: 46
+  assemblies:
+  - ImageGen.Infrastructure
+  namespace: ImageGen.Infrastructure.Adapters
+  summary: Models exposed by this provider. Used by <code>image_gen_info</code>.
+  example: []
+  syntax:
+    content: public IReadOnlyList<string> SupportedModels { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    content.vb: Public ReadOnly Property SupportedModels As IReadOnlyList(Of String)
+  overload: ImageGen.Infrastructure.Adapters.GeminiAdapter.SupportedModels*
+  implements:
+  - ImageGen.Domain.Interfaces.IImageProvider.SupportedModels
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter.#ctor(System.Net.Http.IHttpClientFactory,Microsoft.Extensions.Logging.ILogger{ImageGen.Infrastructure.Adapters.GeminiAdapter})
+  commentId: M:ImageGen.Infrastructure.Adapters.GeminiAdapter.#ctor(System.Net.Http.IHttpClientFactory,Microsoft.Extensions.Logging.ILogger{ImageGen.Infrastructure.Adapters.GeminiAdapter})
+  id: '#ctor(System.Net.Http.IHttpClientFactory,Microsoft.Extensions.Logging.ILogger{ImageGen.Infrastructure.Adapters.GeminiAdapter})'
+  parent: ImageGen.Infrastructure.Adapters.GeminiAdapter
+  langs:
+  - csharp
+  - vb
+  name: GeminiAdapter(IHttpClientFactory, ILogger<GeminiAdapter>)
+  nameWithType: GeminiAdapter.GeminiAdapter(IHttpClientFactory, ILogger<GeminiAdapter>)
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter.GeminiAdapter(System.Net.Http.IHttpClientFactory, Microsoft.Extensions.Logging.ILogger<ImageGen.Infrastructure.Adapters.GeminiAdapter>)
+  type: Constructor
+  source:
+    remote:
+      path: ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: .ctor
+    path: ../ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+    startLine: 52
+  assemblies:
+  - ImageGen.Infrastructure
+  namespace: ImageGen.Infrastructure.Adapters
+  syntax:
+    content: public GeminiAdapter(IHttpClientFactory httpFactory, ILogger<GeminiAdapter> logger)
+    parameters:
+    - id: httpFactory
+      type: System.Net.Http.IHttpClientFactory
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger{ImageGen.Infrastructure.Adapters.GeminiAdapter}
+    content.vb: Public Sub New(httpFactory As IHttpClientFactory, logger As ILogger(Of GeminiAdapter))
+  overload: ImageGen.Infrastructure.Adapters.GeminiAdapter.#ctor*
+  nameWithType.vb: GeminiAdapter.New(IHttpClientFactory, ILogger(Of GeminiAdapter))
+  fullName.vb: ImageGen.Infrastructure.Adapters.GeminiAdapter.New(System.Net.Http.IHttpClientFactory, Microsoft.Extensions.Logging.ILogger(Of ImageGen.Infrastructure.Adapters.GeminiAdapter))
+  name.vb: New(IHttpClientFactory, ILogger(Of GeminiAdapter))
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter.GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  commentId: M:ImageGen.Infrastructure.Adapters.GeminiAdapter.GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  id: GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  parent: ImageGen.Infrastructure.Adapters.GeminiAdapter
+  langs:
+  - csharp
+  - vb
+  name: GenerateAsync(GenerationRequest, CancellationToken)
+  nameWithType: GeminiAdapter.GenerateAsync(GenerationRequest, CancellationToken)
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter.GenerateAsync(ImageGen.Domain.Models.GenerationRequest, System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerateAsync
+    path: ../ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+    startLine: 66
+  assemblies:
+  - ImageGen.Infrastructure
+  namespace: ImageGen.Infrastructure.Adapters
+  summary: Generate an image and persist it to disk. Returns metadata about the saved file.
+  example: []
+  syntax:
+    content: public Task<GeneratedImage> GenerateAsync(GenerationRequest request, CancellationToken ct = default)
+    parameters:
+    - id: request
+      type: ImageGen.Domain.Models.GenerationRequest
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{ImageGen.Domain.Models.GeneratedImage}
+    content.vb: Public Function GenerateAsync(request As GenerationRequest, ct As CancellationToken = Nothing) As Task(Of GeneratedImage)
+  overload: ImageGen.Infrastructure.Adapters.GeminiAdapter.GenerateAsync*
+  implements:
+  - ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter.GetUsageAsync(System.Threading.CancellationToken)
+  commentId: M:ImageGen.Infrastructure.Adapters.GeminiAdapter.GetUsageAsync(System.Threading.CancellationToken)
+  id: GetUsageAsync(System.Threading.CancellationToken)
+  parent: ImageGen.Infrastructure.Adapters.GeminiAdapter
+  langs:
+  - csharp
+  - vb
+  name: GetUsageAsync(CancellationToken)
+  nameWithType: GeminiAdapter.GetUsageAsync(CancellationToken)
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter.GetUsageAsync(System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GetUsageAsync
+    path: ../ImageGen.Infrastructure/Adapters/GeminiAdapter.cs
+    startLine: 122
+  assemblies:
+  - ImageGen.Infrastructure
+  namespace: ImageGen.Infrastructure.Adapters
+  summary: Return credit / quota information for the active API key.
+  example: []
+  syntax:
+    content: public Task<AccountBalance> GetUsageAsync(CancellationToken ct = default)
+    parameters:
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{ImageGen.Domain.Models.AccountBalance}
+    content.vb: Public Function GetUsageAsync(ct As CancellationToken = Nothing) As Task(Of AccountBalance)
+  overload: ImageGen.Infrastructure.Adapters.GeminiAdapter.GetUsageAsync*
+  implements:
+  - ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync(System.Threading.CancellationToken)
+references:
+- uid: ImageGen.Infrastructure.Adapters
+  commentId: N:ImageGen.Infrastructure.Adapters
+  href: ImageGen.html
+  name: ImageGen.Infrastructure.Adapters
+  nameWithType: ImageGen.Infrastructure.Adapters
+  fullName: ImageGen.Infrastructure.Adapters
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Infrastructure
+    name: Infrastructure
+    href: ImageGen.Infrastructure.html
+  - name: .
+  - uid: ImageGen.Infrastructure.Adapters
+    name: Adapters
+    href: ImageGen.Infrastructure.Adapters.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Infrastructure
+    name: Infrastructure
+    href: ImageGen.Infrastructure.html
+  - name: .
+  - uid: ImageGen.Infrastructure.Adapters
+    name: Adapters
+    href: ImageGen.Infrastructure.Adapters.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: ImageGen.Domain.Interfaces.IImageProvider
+  commentId: T:ImageGen.Domain.Interfaces.IImageProvider
+  parent: ImageGen.Domain.Interfaces
+  href: ImageGen.Domain.Interfaces.IImageProvider.html
+  name: IImageProvider
+  nameWithType: IImageProvider
+  fullName: ImageGen.Domain.Interfaces.IImageProvider
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: ImageGen.Domain.Interfaces
+  commentId: N:ImageGen.Domain.Interfaces
+  href: ImageGen.html
+  name: ImageGen.Domain.Interfaces
+  nameWithType: ImageGen.Domain.Interfaces
+  fullName: ImageGen.Domain.Interfaces
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Interfaces
+    name: Interfaces
+    href: ImageGen.Domain.Interfaces.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Interfaces
+    name: Interfaces
+    href: ImageGen.Domain.Interfaces.html
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter.ProviderId*
+  commentId: Overload:ImageGen.Infrastructure.Adapters.GeminiAdapter.ProviderId
+  href: ImageGen.Infrastructure.Adapters.GeminiAdapter.html#ImageGen_Infrastructure_Adapters_GeminiAdapter_ProviderId
+  name: ProviderId
+  nameWithType: GeminiAdapter.ProviderId
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter.ProviderId
+- uid: ImageGen.Domain.Interfaces.IImageProvider.ProviderId
+  commentId: P:ImageGen.Domain.Interfaces.IImageProvider.ProviderId
+  parent: ImageGen.Domain.Interfaces.IImageProvider
+  href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_ProviderId
+  name: ProviderId
+  nameWithType: IImageProvider.ProviderId
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.ProviderId
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter.DisplayName*
+  commentId: Overload:ImageGen.Infrastructure.Adapters.GeminiAdapter.DisplayName
+  href: ImageGen.Infrastructure.Adapters.GeminiAdapter.html#ImageGen_Infrastructure_Adapters_GeminiAdapter_DisplayName
+  name: DisplayName
+  nameWithType: GeminiAdapter.DisplayName
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter.DisplayName
+- uid: ImageGen.Domain.Interfaces.IImageProvider.DisplayName
+  commentId: P:ImageGen.Domain.Interfaces.IImageProvider.DisplayName
+  parent: ImageGen.Domain.Interfaces.IImageProvider
+  href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_DisplayName
+  name: DisplayName
+  nameWithType: IImageProvider.DisplayName
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.DisplayName
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter.SupportedModels*
+  commentId: Overload:ImageGen.Infrastructure.Adapters.GeminiAdapter.SupportedModels
+  href: ImageGen.Infrastructure.Adapters.GeminiAdapter.html#ImageGen_Infrastructure_Adapters_GeminiAdapter_SupportedModels
+  name: SupportedModels
+  nameWithType: GeminiAdapter.SupportedModels
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter.SupportedModels
+- uid: ImageGen.Domain.Interfaces.IImageProvider.SupportedModels
+  commentId: P:ImageGen.Domain.Interfaces.IImageProvider.SupportedModels
+  parent: ImageGen.Domain.Interfaces.IImageProvider
+  href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_SupportedModels
+  name: SupportedModels
+  nameWithType: IImageProvider.SupportedModels
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.SupportedModels
+- uid: System.Collections.Generic.IReadOnlyList{System.String}
+  commentId: T:System.Collections.Generic.IReadOnlyList{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<string>
+  nameWithType: IReadOnlyList<string>
+  fullName: System.Collections.Generic.IReadOnlyList<string>
+  nameWithType.vb: IReadOnlyList(Of String)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of String)
+  name.vb: IReadOnlyList(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter.#ctor*
+  commentId: Overload:ImageGen.Infrastructure.Adapters.GeminiAdapter.#ctor
+  href: ImageGen.Infrastructure.Adapters.GeminiAdapter.html#ImageGen_Infrastructure_Adapters_GeminiAdapter__ctor_System_Net_Http_IHttpClientFactory_Microsoft_Extensions_Logging_ILogger_ImageGen_Infrastructure_Adapters_GeminiAdapter__
+  name: GeminiAdapter
+  nameWithType: GeminiAdapter.GeminiAdapter
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter.GeminiAdapter
+  nameWithType.vb: GeminiAdapter.New
+  fullName.vb: ImageGen.Infrastructure.Adapters.GeminiAdapter.New
+  name.vb: New
+- uid: System.Net.Http.IHttpClientFactory
+  commentId: T:System.Net.Http.IHttpClientFactory
+  parent: System.Net.Http
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.net.http.ihttpclientfactory
+  name: IHttpClientFactory
+  nameWithType: IHttpClientFactory
+  fullName: System.Net.Http.IHttpClientFactory
+- uid: Microsoft.Extensions.Logging.ILogger{ImageGen.Infrastructure.Adapters.GeminiAdapter}
+  commentId: T:Microsoft.Extensions.Logging.ILogger{ImageGen.Infrastructure.Adapters.GeminiAdapter}
+  parent: Microsoft.Extensions.Logging
+  definition: Microsoft.Extensions.Logging.ILogger`1
+  href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging.ilogger-1
+  name: ILogger<GeminiAdapter>
+  nameWithType: ILogger<GeminiAdapter>
+  fullName: Microsoft.Extensions.Logging.ILogger<ImageGen.Infrastructure.Adapters.GeminiAdapter>
+  nameWithType.vb: ILogger(Of GeminiAdapter)
+  fullName.vb: Microsoft.Extensions.Logging.ILogger(Of ImageGen.Infrastructure.Adapters.GeminiAdapter)
+  name.vb: ILogger(Of GeminiAdapter)
+  spec.csharp:
+  - uid: Microsoft.Extensions.Logging.ILogger`1
+    name: ILogger
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging.ilogger-1
+  - name: <
+  - uid: ImageGen.Infrastructure.Adapters.GeminiAdapter
+    name: GeminiAdapter
+    href: ImageGen.Infrastructure.Adapters.GeminiAdapter.html
+  - name: '>'
+  spec.vb:
+  - uid: Microsoft.Extensions.Logging.ILogger`1
+    name: ILogger
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging.ilogger-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Infrastructure.Adapters.GeminiAdapter
+    name: GeminiAdapter
+    href: ImageGen.Infrastructure.Adapters.GeminiAdapter.html
+  - name: )
+- uid: System.Net.Http
+  commentId: N:System.Net.Http
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Net.Http
+  nameWithType: System.Net.Http
+  fullName: System.Net.Http
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Net
+    name: Net
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.net
+  - name: .
+  - uid: System.Net.Http
+    name: Http
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.net.http
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Net
+    name: Net
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.net
+  - name: .
+  - uid: System.Net.Http
+    name: Http
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.net.http
+- uid: Microsoft.Extensions.Logging.ILogger`1
+  commentId: T:Microsoft.Extensions.Logging.ILogger`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging.ilogger-1
+  name: ILogger<TCategoryName>
+  nameWithType: ILogger<TCategoryName>
+  fullName: Microsoft.Extensions.Logging.ILogger<TCategoryName>
+  nameWithType.vb: ILogger(Of TCategoryName)
+  fullName.vb: Microsoft.Extensions.Logging.ILogger(Of TCategoryName)
+  name.vb: ILogger(Of TCategoryName)
+  spec.csharp:
+  - uid: Microsoft.Extensions.Logging.ILogger`1
+    name: ILogger
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging.ilogger-1
+  - name: <
+  - name: TCategoryName
+  - name: '>'
+  spec.vb:
+  - uid: Microsoft.Extensions.Logging.ILogger`1
+    name: ILogger
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging.ilogger-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TCategoryName
+  - name: )
+- uid: Microsoft.Extensions.Logging
+  commentId: N:Microsoft.Extensions.Logging
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Extensions.Logging
+  nameWithType: Microsoft.Extensions.Logging
+  fullName: Microsoft.Extensions.Logging
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.Logging
+    name: Logging
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.Logging
+    name: Logging
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter.GenerateAsync*
+  commentId: Overload:ImageGen.Infrastructure.Adapters.GeminiAdapter.GenerateAsync
+  href: ImageGen.Infrastructure.Adapters.GeminiAdapter.html#ImageGen_Infrastructure_Adapters_GeminiAdapter_GenerateAsync_ImageGen_Domain_Models_GenerationRequest_System_Threading_CancellationToken_
+  name: GenerateAsync
+  nameWithType: GeminiAdapter.GenerateAsync
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter.GenerateAsync
+- uid: ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  commentId: M:ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+  parent: ImageGen.Domain.Interfaces.IImageProvider
+  isExternal: true
+  href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_GenerateAsync_ImageGen_Domain_Models_GenerationRequest_System_Threading_CancellationToken_
+  name: GenerateAsync(GenerationRequest, CancellationToken)
+  nameWithType: IImageProvider.GenerateAsync(GenerationRequest, CancellationToken)
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync(ImageGen.Domain.Models.GenerationRequest, System.Threading.CancellationToken)
+  spec.csharp:
+  - uid: ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+    name: GenerateAsync
+    href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_GenerateAsync_ImageGen_Domain_Models_GenerationRequest_System_Threading_CancellationToken_
+  - name: (
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+  spec.vb:
+  - uid: ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)
+    name: GenerateAsync
+    href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_GenerateAsync_ImageGen_Domain_Models_GenerationRequest_System_Threading_CancellationToken_
+  - name: (
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: ','
+  - name: " "
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+- uid: ImageGen.Domain.Models.GenerationRequest
+  commentId: T:ImageGen.Domain.Models.GenerationRequest
+  parent: ImageGen.Domain.Models
+  href: ImageGen.Domain.Models.GenerationRequest.html
+  name: GenerationRequest
+  nameWithType: GenerationRequest
+  fullName: ImageGen.Domain.Models.GenerationRequest
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.Task{ImageGen.Domain.Models.GeneratedImage}
+  commentId: T:System.Threading.Tasks.Task{ImageGen.Domain.Models.GeneratedImage}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<GeneratedImage>
+  nameWithType: Task<GeneratedImage>
+  fullName: System.Threading.Tasks.Task<ImageGen.Domain.Models.GeneratedImage>
+  nameWithType.vb: Task(Of GeneratedImage)
+  fullName.vb: System.Threading.Tasks.Task(Of ImageGen.Domain.Models.GeneratedImage)
+  name.vb: Task(Of GeneratedImage)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: ImageGen.Domain.Models.GeneratedImage
+    name: GeneratedImage
+    href: ImageGen.Domain.Models.GeneratedImage.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GeneratedImage
+    name: GeneratedImage
+    href: ImageGen.Domain.Models.GeneratedImage.html
+  - name: )
+- uid: ImageGen.Domain.Models
+  commentId: N:ImageGen.Domain.Models
+  href: ImageGen.html
+  name: ImageGen.Domain.Models
+  nameWithType: ImageGen.Domain.Models
+  fullName: ImageGen.Domain.Models
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Models
+    name: Models
+    href: ImageGen.Domain.Models.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Models
+    name: Models
+    href: ImageGen.Domain.Models.html
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter.GetUsageAsync*
+  commentId: Overload:ImageGen.Infrastructure.Adapters.GeminiAdapter.GetUsageAsync
+  href: ImageGen.Infrastructure.Adapters.GeminiAdapter.html#ImageGen_Infrastructure_Adapters_GeminiAdapter_GetUsageAsync_System_Threading_CancellationToken_
+  name: GetUsageAsync
+  nameWithType: GeminiAdapter.GetUsageAsync
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter.GetUsageAsync
+- uid: ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync(System.Threading.CancellationToken)
+  commentId: M:ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync(System.Threading.CancellationToken)
+  parent: ImageGen.Domain.Interfaces.IImageProvider
+  isExternal: true
+  href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_GetUsageAsync_System_Threading_CancellationToken_
+  name: GetUsageAsync(CancellationToken)
+  nameWithType: IImageProvider.GetUsageAsync(CancellationToken)
+  fullName: ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync(System.Threading.CancellationToken)
+  spec.csharp:
+  - uid: ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync(System.Threading.CancellationToken)
+    name: GetUsageAsync
+    href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_GetUsageAsync_System_Threading_CancellationToken_
+  - name: (
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+  spec.vb:
+  - uid: ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync(System.Threading.CancellationToken)
+    name: GetUsageAsync
+    href: ImageGen.Domain.Interfaces.IImageProvider.html#ImageGen_Domain_Interfaces_IImageProvider_GetUsageAsync_System_Threading_CancellationToken_
+  - name: (
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+- uid: System.Threading.Tasks.Task{ImageGen.Domain.Models.AccountBalance}
+  commentId: T:System.Threading.Tasks.Task{ImageGen.Domain.Models.AccountBalance}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<AccountBalance>
+  nameWithType: Task<AccountBalance>
+  fullName: System.Threading.Tasks.Task<ImageGen.Domain.Models.AccountBalance>
+  nameWithType.vb: Task(Of AccountBalance)
+  fullName.vb: System.Threading.Tasks.Task(Of ImageGen.Domain.Models.AccountBalance)
+  name.vb: Task(Of AccountBalance)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: ImageGen.Domain.Models.AccountBalance
+    name: AccountBalance
+    href: ImageGen.Domain.Models.AccountBalance.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.AccountBalance
+    name: AccountBalance
+    href: ImageGen.Domain.Models.AccountBalance.html
+  - name: )

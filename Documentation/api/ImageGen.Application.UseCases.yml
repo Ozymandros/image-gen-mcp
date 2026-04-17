@@ -1,0 +1,62 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Application.UseCases
+  commentId: N:ImageGen.Application.UseCases
+  id: ImageGen.Application.UseCases
+  children:
+  - ImageGen.Application.UseCases.GenerateImageUseCase
+  - ImageGen.Application.UseCases.GetCreditsUseCase
+  langs:
+  - csharp
+  - vb
+  name: ImageGen.Application.UseCases
+  nameWithType: ImageGen.Application.UseCases
+  fullName: ImageGen.Application.UseCases
+  type: Namespace
+  assemblies:
+  - ImageGen.Application
+references:
+- uid: ImageGen.Application.UseCases.GenerateImageUseCase
+  commentId: T:ImageGen.Application.UseCases.GenerateImageUseCase
+  parent: ImageGen.Application.UseCases
+  href: ImageGen.Application.UseCases.GenerateImageUseCase.html
+  name: GenerateImageUseCase
+  nameWithType: GenerateImageUseCase
+  fullName: ImageGen.Application.UseCases.GenerateImageUseCase
+- uid: ImageGen.Application.UseCases.GetCreditsUseCase
+  commentId: T:ImageGen.Application.UseCases.GetCreditsUseCase
+  parent: ImageGen.Application.UseCases
+  href: ImageGen.Application.UseCases.GetCreditsUseCase.html
+  name: GetCreditsUseCase
+  nameWithType: GetCreditsUseCase
+  fullName: ImageGen.Application.UseCases.GetCreditsUseCase
+- uid: ImageGen.Application.UseCases
+  commentId: N:ImageGen.Application.UseCases
+  href: ImageGen.html
+  name: ImageGen.Application.UseCases
+  nameWithType: ImageGen.Application.UseCases
+  fullName: ImageGen.Application.UseCases
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.UseCases
+    name: UseCases
+    href: ImageGen.Application.UseCases.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.UseCases
+    name: UseCases
+    href: ImageGen.Application.UseCases.html

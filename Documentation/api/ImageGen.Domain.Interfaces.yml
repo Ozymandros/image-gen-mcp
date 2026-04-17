@@ -1,0 +1,54 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Domain.Interfaces
+  commentId: N:ImageGen.Domain.Interfaces
+  id: ImageGen.Domain.Interfaces
+  children:
+  - ImageGen.Domain.Interfaces.IImageProvider
+  langs:
+  - csharp
+  - vb
+  name: ImageGen.Domain.Interfaces
+  nameWithType: ImageGen.Domain.Interfaces
+  fullName: ImageGen.Domain.Interfaces
+  type: Namespace
+  assemblies:
+  - ImageGen.Domain
+references:
+- uid: ImageGen.Domain.Interfaces.IImageProvider
+  commentId: T:ImageGen.Domain.Interfaces.IImageProvider
+  parent: ImageGen.Domain.Interfaces
+  href: ImageGen.Domain.Interfaces.IImageProvider.html
+  name: IImageProvider
+  nameWithType: IImageProvider
+  fullName: ImageGen.Domain.Interfaces.IImageProvider
+- uid: ImageGen.Domain.Interfaces
+  commentId: N:ImageGen.Domain.Interfaces
+  href: ImageGen.html
+  name: ImageGen.Domain.Interfaces
+  nameWithType: ImageGen.Domain.Interfaces
+  fullName: ImageGen.Domain.Interfaces
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Interfaces
+    name: Interfaces
+    href: ImageGen.Domain.Interfaces.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Interfaces
+    name: Interfaces
+    href: ImageGen.Domain.Interfaces.html

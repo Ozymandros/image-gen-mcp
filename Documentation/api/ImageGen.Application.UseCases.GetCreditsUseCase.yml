@@ -1,0 +1,533 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Application.UseCases.GetCreditsUseCase
+  commentId: T:ImageGen.Application.UseCases.GetCreditsUseCase
+  id: GetCreditsUseCase
+  parent: ImageGen.Application.UseCases
+  children:
+  - ImageGen.Application.UseCases.GetCreditsUseCase.#ctor(ImageGen.Application.Factories.ProviderFactory)
+  - ImageGen.Application.UseCases.GetCreditsUseCase.ExecuteAsync(System.Threading.CancellationToken)
+  langs:
+  - csharp
+  - vb
+  name: GetCreditsUseCase
+  nameWithType: GetCreditsUseCase
+  fullName: ImageGen.Application.UseCases.GetCreditsUseCase
+  type: Class
+  source:
+    remote:
+      path: ImageGen.Application/UseCases/GetCreditsUseCase.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GetCreditsUseCase
+    path: ../ImageGen.Application/UseCases/GetCreditsUseCase.cs
+    startLine: 6
+  assemblies:
+  - ImageGen.Application
+  namespace: ImageGen.Application.UseCases
+  summary: Returns the account balance for the currently active provider.
+  example: []
+  syntax:
+    content: public sealed class GetCreditsUseCase
+    content.vb: Public NotInheritable Class GetCreditsUseCase
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: ImageGen.Application.UseCases.GetCreditsUseCase.#ctor(ImageGen.Application.Factories.ProviderFactory)
+  commentId: M:ImageGen.Application.UseCases.GetCreditsUseCase.#ctor(ImageGen.Application.Factories.ProviderFactory)
+  id: '#ctor(ImageGen.Application.Factories.ProviderFactory)'
+  parent: ImageGen.Application.UseCases.GetCreditsUseCase
+  langs:
+  - csharp
+  - vb
+  name: GetCreditsUseCase(ProviderFactory)
+  nameWithType: GetCreditsUseCase.GetCreditsUseCase(ProviderFactory)
+  fullName: ImageGen.Application.UseCases.GetCreditsUseCase.GetCreditsUseCase(ImageGen.Application.Factories.ProviderFactory)
+  type: Constructor
+  source:
+    remote:
+      path: ImageGen.Application/UseCases/GetCreditsUseCase.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: .ctor
+    path: ../ImageGen.Application/UseCases/GetCreditsUseCase.cs
+    startLine: 10
+  assemblies:
+  - ImageGen.Application
+  namespace: ImageGen.Application.UseCases
+  syntax:
+    content: public GetCreditsUseCase(ProviderFactory factory)
+    parameters:
+    - id: factory
+      type: ImageGen.Application.Factories.ProviderFactory
+    content.vb: Public Sub New(factory As ProviderFactory)
+  overload: ImageGen.Application.UseCases.GetCreditsUseCase.#ctor*
+  nameWithType.vb: GetCreditsUseCase.New(ProviderFactory)
+  fullName.vb: ImageGen.Application.UseCases.GetCreditsUseCase.New(ImageGen.Application.Factories.ProviderFactory)
+  name.vb: New(ProviderFactory)
+- uid: ImageGen.Application.UseCases.GetCreditsUseCase.ExecuteAsync(System.Threading.CancellationToken)
+  commentId: M:ImageGen.Application.UseCases.GetCreditsUseCase.ExecuteAsync(System.Threading.CancellationToken)
+  id: ExecuteAsync(System.Threading.CancellationToken)
+  parent: ImageGen.Application.UseCases.GetCreditsUseCase
+  langs:
+  - csharp
+  - vb
+  name: ExecuteAsync(CancellationToken)
+  nameWithType: GetCreditsUseCase.ExecuteAsync(CancellationToken)
+  fullName: ImageGen.Application.UseCases.GetCreditsUseCase.ExecuteAsync(System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Application/UseCases/GetCreditsUseCase.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: ExecuteAsync
+    path: ../ImageGen.Application/UseCases/GetCreditsUseCase.cs
+    startLine: 12
+  assemblies:
+  - ImageGen.Application
+  namespace: ImageGen.Application.UseCases
+  syntax:
+    content: public Task<AccountBalance> ExecuteAsync(CancellationToken ct = default)
+    parameters:
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{ImageGen.Domain.Models.AccountBalance}
+    content.vb: Public Function ExecuteAsync(ct As CancellationToken = Nothing) As Task(Of AccountBalance)
+  overload: ImageGen.Application.UseCases.GetCreditsUseCase.ExecuteAsync*
+references:
+- uid: ImageGen.Application.UseCases
+  commentId: N:ImageGen.Application.UseCases
+  href: ImageGen.html
+  name: ImageGen.Application.UseCases
+  nameWithType: ImageGen.Application.UseCases
+  fullName: ImageGen.Application.UseCases
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.UseCases
+    name: UseCases
+    href: ImageGen.Application.UseCases.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.UseCases
+    name: UseCases
+    href: ImageGen.Application.UseCases.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: ImageGen.Application.UseCases.GetCreditsUseCase.#ctor*
+  commentId: Overload:ImageGen.Application.UseCases.GetCreditsUseCase.#ctor
+  href: ImageGen.Application.UseCases.GetCreditsUseCase.html#ImageGen_Application_UseCases_GetCreditsUseCase__ctor_ImageGen_Application_Factories_ProviderFactory_
+  name: GetCreditsUseCase
+  nameWithType: GetCreditsUseCase.GetCreditsUseCase
+  fullName: ImageGen.Application.UseCases.GetCreditsUseCase.GetCreditsUseCase
+  nameWithType.vb: GetCreditsUseCase.New
+  fullName.vb: ImageGen.Application.UseCases.GetCreditsUseCase.New
+  name.vb: New
+- uid: ImageGen.Application.Factories.ProviderFactory
+  commentId: T:ImageGen.Application.Factories.ProviderFactory
+  parent: ImageGen.Application.Factories
+  href: ImageGen.Application.Factories.ProviderFactory.html
+  name: ProviderFactory
+  nameWithType: ProviderFactory
+  fullName: ImageGen.Application.Factories.ProviderFactory
+- uid: ImageGen.Application.Factories
+  commentId: N:ImageGen.Application.Factories
+  href: ImageGen.html
+  name: ImageGen.Application.Factories
+  nameWithType: ImageGen.Application.Factories
+  fullName: ImageGen.Application.Factories
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.Factories
+    name: Factories
+    href: ImageGen.Application.Factories.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.Factories
+    name: Factories
+    href: ImageGen.Application.Factories.html
+- uid: ImageGen.Application.UseCases.GetCreditsUseCase.ExecuteAsync*
+  commentId: Overload:ImageGen.Application.UseCases.GetCreditsUseCase.ExecuteAsync
+  href: ImageGen.Application.UseCases.GetCreditsUseCase.html#ImageGen_Application_UseCases_GetCreditsUseCase_ExecuteAsync_System_Threading_CancellationToken_
+  name: ExecuteAsync
+  nameWithType: GetCreditsUseCase.ExecuteAsync
+  fullName: ImageGen.Application.UseCases.GetCreditsUseCase.ExecuteAsync
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.Task{ImageGen.Domain.Models.AccountBalance}
+  commentId: T:System.Threading.Tasks.Task{ImageGen.Domain.Models.AccountBalance}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<AccountBalance>
+  nameWithType: Task<AccountBalance>
+  fullName: System.Threading.Tasks.Task<ImageGen.Domain.Models.AccountBalance>
+  nameWithType.vb: Task(Of AccountBalance)
+  fullName.vb: System.Threading.Tasks.Task(Of ImageGen.Domain.Models.AccountBalance)
+  name.vb: Task(Of AccountBalance)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: ImageGen.Domain.Models.AccountBalance
+    name: AccountBalance
+    href: ImageGen.Domain.Models.AccountBalance.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.AccountBalance
+    name: AccountBalance
+    href: ImageGen.Domain.Models.AccountBalance.html
+  - name: )
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
