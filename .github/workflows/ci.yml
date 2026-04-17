@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [ master, develop, main ]
+    branches: [ main, develop ]
   pull_request:
-    branches: [ master, develop, main ]
+    branches: [ main ]
   workflow_dispatch:
 
 env:
@@ -19,21 +19,26 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 10.0.x
+
       - name: Restore
-        run: dotnet restore GodotMCP.slnx
+        run: dotnet restore ImageGen.slnx
+
       - name: Format (verify)
-        run: dotnet format GodotMCP.slnx --verify-no-changes --no-restore
+        run: dotnet format ImageGen.slnx --verify-no-changes --no-restore
+
       - name: Build (analyzers)
-        run: dotnet build GodotMCP.slnx -c Release --no-restore -p:RunAnalyzers=true -p:EnforceCodeStyleInBuild=true -warnaserror
+        run: dotnet build ImageGen.slnx -c Release --no-restore -p:RunAnalyzers=true -p:EnforceCodeStyleInBuild=true -warnaserror
+
       - name: Test
-        run: dotnet test GodotMCP.slnx -c Release --no-build
+        run: dotnet test ImageGen.slnx -c Release --no-build --collect:"XPlat Code Coverage"
 
   docker-build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Build Docker image
-        run: docker build -t godot-mcp-server:ci .
+        run: docker build -t imagegen-mcp:ci .

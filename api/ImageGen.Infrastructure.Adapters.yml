@@ -1,0 +1,30 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Infrastructure.Adapters
+  commentId: N:ImageGen.Infrastructure.Adapters
+  id: ImageGen.Infrastructure.Adapters
+  children:
+  - ImageGen.Infrastructure.Adapters.GeminiAdapter
+  - ImageGen.Infrastructure.Adapters.StabilityAdapter
+  langs:
+  - csharp
+  - vb
+  name: ImageGen.Infrastructure.Adapters
+  nameWithType: ImageGen.Infrastructure.Adapters
+  fullName: ImageGen.Infrastructure.Adapters
+  type: Namespace
+  assemblies:
+  - ImageGen.Infrastructure
+references:
+- uid: ImageGen.Infrastructure.Adapters.GeminiAdapter
+  commentId: T:ImageGen.Infrastructure.Adapters.GeminiAdapter
+  href: ImageGen.Infrastructure.Adapters.GeminiAdapter.html
+  name: GeminiAdapter
+  nameWithType: GeminiAdapter
+  fullName: ImageGen.Infrastructure.Adapters.GeminiAdapter
+- uid: ImageGen.Infrastructure.Adapters.StabilityAdapter
+  commentId: T:ImageGen.Infrastructure.Adapters.StabilityAdapter
+  href: ImageGen.Infrastructure.Adapters.StabilityAdapter.html
+  name: StabilityAdapter
+  nameWithType: StabilityAdapter
+  fullName: ImageGen.Infrastructure.Adapters.StabilityAdapter

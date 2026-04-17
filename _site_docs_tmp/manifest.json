@@ -1,0 +1,633 @@
+{
+  "source_base_path": "C:/Projects/Mcp.Server.ImageGen/Documentation",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "../docs/articles/intro.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/articles/intro.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "../docs/articles/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/articles/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/articles/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "../docs/docker-mcp-setup.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/docker-mcp-setup.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "../docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "../docs/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "../docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "../docs/parity-matrix.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/parity-matrix.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "../docs/release-checklist.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/release-checklist.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "../docs/sdk-integration-policy.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/sdk-integration-policy.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "../docs/testing-guide.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/testing-guide.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "../docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "../docs/tool-contracts.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/tool-contracts.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "../docs/vscontainer-setup.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/vscontainer-setup.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Application.DependencyInjection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Application.DependencyInjection.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Application.DependencyInjection",
+      "Summary": "<p sourcefile=\"api/ImageGen.Application.DependencyInjection.yml\" sourcestartlinenumber=\"1\">Registers Application-layer services: use cases, the provider factory, and validators.\nCall this after <code>AddImageGenInfrastructure</code> so all <xref href=\"ImageGen.Domain.Interfaces.IImageProvider\" data-throw-if-not-resolved=\"false\"></xref>\nimplementations are already in the container when <xref href=\"ImageGen.Application.Factories.ProviderFactory\" data-throw-if-not-resolved=\"false\"></xref> is first resolved.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Application.Factories.ProviderFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Application.Factories.ProviderFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Application.Factories.ProviderFactory",
+      "Summary": "<p sourcefile=\"api/ImageGen.Application.Factories.ProviderFactory.yml\" sourcestartlinenumber=\"1\">Resolves the active <xref href=\"ImageGen.Domain.Interfaces.IImageProvider\" data-throw-if-not-resolved=\"false\"></xref> based on the\n<code>IMAGE_PROVIDER</code> environment variable.</p>\n<p>\nFail-fast: a missing or unknown provider value throws at resolution time\n(i.e. at startup), not on the first tool call.\n</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Application.Factories.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Application.Factories.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Application.Factories",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Application.Tools.ImageGenTools.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Application.Tools.ImageGenTools.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Application.Tools.ImageGenTools",
+      "Summary": "<p sourcefile=\"api/ImageGen.Application.Tools.ImageGenTools.yml\" sourcestartlinenumber=\"1\">MCP tool surface for the Image Generation server.\nAll tools are provider-agnostic — the backend is selected via IMAGE_PROVIDER.\nLogging goes to stderr; Console.Out is reserved for the MCP JSON-RPC protocol.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Application.Tools.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Application.Tools.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Application.Tools",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Application.UseCases.GenerateImageUseCase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Application.UseCases.GenerateImageUseCase.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Application.UseCases.GenerateImageUseCase",
+      "Summary": "<p sourcefile=\"api/ImageGen.Application.UseCases.GenerateImageUseCase.yml\" sourcestartlinenumber=\"1\">Orchestrates image generation:\nvalidates the request → resolves the active provider → delegates to the adapter.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Application.UseCases.GetCreditsUseCase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Application.UseCases.GetCreditsUseCase.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Application.UseCases.GetCreditsUseCase",
+      "Summary": "<p sourcefile=\"api/ImageGen.Application.UseCases.GetCreditsUseCase.yml\" sourcestartlinenumber=\"1\">Returns the account balance for the currently active provider.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Application.UseCases.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Application.UseCases.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Application.UseCases",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Application.Validation.GenerationRequestValidator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Application.Validation.GenerationRequestValidator.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Application.Validation.GenerationRequestValidator",
+      "Summary": "<p sourcefile=\"api/ImageGen.Application.Validation.GenerationRequestValidator.yml\" sourcestartlinenumber=\"1\">FluentValidation validator for <xref href=\"ImageGen.Domain.Models.GenerationRequest\" data-throw-if-not-resolved=\"false\"></xref>.\nRuns before any HTTP call is made to avoid wasting API credits.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Application.Validation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Application.Validation.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Application.Validation",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Application.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Application.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Application",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Domain.Exceptions.DomainException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Domain.Exceptions.DomainException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Domain.Exceptions.DomainException",
+      "Summary": "<p sourcefile=\"api/ImageGen.Domain.Exceptions.DomainException.yml\" sourcestartlinenumber=\"1\">Base class for all domain-level errors in ImageGen.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Domain.Exceptions.InsufficientCreditsException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Domain.Exceptions.InsufficientCreditsException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Domain.Exceptions.InsufficientCreditsException",
+      "Summary": "<p sourcefile=\"api/ImageGen.Domain.Exceptions.InsufficientCreditsException.yml\" sourcestartlinenumber=\"1\">Thrown when the provider rejects a request because the account has insufficient credits/quota.\nMaps to HTTP 402 / provider-specific credit errors.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Domain.Exceptions.RateLimitExceededException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Domain.Exceptions.RateLimitExceededException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Domain.Exceptions.RateLimitExceededException",
+      "Summary": "<p sourcefile=\"api/ImageGen.Domain.Exceptions.RateLimitExceededException.yml\" sourcestartlinenumber=\"1\">Thrown when the provider returns HTTP 429 after all Polly retries are exhausted.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Domain.Exceptions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Domain.Exceptions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Domain.Exceptions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Domain.Interfaces.IImageProvider.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Domain.Interfaces.IImageProvider.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Domain.Interfaces.IImageProvider",
+      "Summary": "<p sourcefile=\"api/ImageGen.Domain.Interfaces.IImageProvider.yml\" sourcestartlinenumber=\"1\">Port that every image-generation backend must implement.\nInfrastructure adapters (Stability, Gemini, …) are the only\ntypes that depend on this interface.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Domain.Interfaces.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Domain.Interfaces.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Domain.Interfaces",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Domain.Models.AccountBalance.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Domain.Models.AccountBalance.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Domain.Models.AccountBalance",
+      "Summary": "<p sourcefile=\"api/ImageGen.Domain.Models.AccountBalance.yml\" sourcestartlinenumber=\"1\">Credit / quota information returned by <xref href=\"ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync(System.Threading.CancellationToken)\" data-throw-if-not-resolved=\"false\"></xref>.\nProviders that do not expose a credit endpoint (e.g. Gemini) return <code>null</code> credits\nwith an explanatory <xref href=\"ImageGen.Domain.Models.AccountBalance.Note\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Domain.Models.GeneratedImage.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Domain.Models.GeneratedImage.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Domain.Models.GeneratedImage",
+      "Summary": "<p sourcefile=\"api/ImageGen.Domain.Models.GeneratedImage.yml\" sourcestartlinenumber=\"1\">Result returned by <xref href=\"ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync(ImageGen.Domain.Models.GenerationRequest%2cSystem.Threading.CancellationToken)\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Domain.Models.GenerationRequest.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Domain.Models.GenerationRequest.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Domain.Models.GenerationRequest",
+      "Summary": "<p sourcefile=\"api/ImageGen.Domain.Models.GenerationRequest.yml\" sourcestartlinenumber=\"1\">Provider-agnostic image generation request.\nAll fields map to common parameters supported by every backend.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Domain.Models.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Domain.Models.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Domain.Models",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Infrastructure.Adapters.GeminiAdapter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Infrastructure.Adapters.GeminiAdapter.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Infrastructure.Adapters.GeminiAdapter",
+      "Summary": "<p sourcefile=\"api/ImageGen.Infrastructure.Adapters.GeminiAdapter.yml\" sourcestartlinenumber=\"1\">Adapter for the Google Gemini Imagen API.\nEndpoint: POST <a href=\"https://generativelanguage.googleapis.com/v1beta/models/%7Bmodel%7D:predict\" sourcefile=\"api/ImageGen.Infrastructure.Adapters.GeminiAdapter.yml\" sourcestartlinenumber=\"2\">https://generativelanguage.googleapis.com/v1beta/models/{model}:predict</a>\nAuth: ?key={GEMINI_API_KEY} query parameter.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Infrastructure.Adapters.StabilityAdapter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Infrastructure.Adapters.StabilityAdapter.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Infrastructure.Adapters.StabilityAdapter",
+      "Summary": "<p sourcefile=\"api/ImageGen.Infrastructure.Adapters.StabilityAdapter.yml\" sourcestartlinenumber=\"1\">Adapter for the Stability AI REST API (v2beta).\nEndpoint used: POST /v2beta/stable-image/generate/core\nBalance endpoint: GET /v1/user/balance</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Infrastructure.Adapters.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Infrastructure.Adapters.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Infrastructure.Adapters",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Infrastructure.Common.ImageFileHelper.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Infrastructure.Common.ImageFileHelper.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Infrastructure.Common.ImageFileHelper",
+      "Summary": "<p sourcefile=\"api/ImageGen.Infrastructure.Common.ImageFileHelper.yml\" sourcestartlinenumber=\"1\">Shared utility for persisting image bytes to disk.\nLives in Infrastructure.Common so both adapters share exactly one copy (DRY).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Infrastructure.Common.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Infrastructure.Common.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Infrastructure.Common",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Infrastructure.DependencyInjection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Infrastructure.DependencyInjection.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Infrastructure.DependencyInjection",
+      "Summary": "<p sourcefile=\"api/ImageGen.Infrastructure.DependencyInjection.yml\" sourcestartlinenumber=\"1\">Registers all infrastructure services: HTTP clients (with Polly resilience)\nand the concrete <xref href=\"ImageGen.Domain.Interfaces.IImageProvider\" data-throw-if-not-resolved=\"false\"></xref> adapters.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ImageGen.Infrastructure.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ImageGen.Infrastructure.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ImageGen.Infrastructure",
+      "Summary": null
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/adding-provider.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/adding-provider.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/architecture.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/architecture.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/configuration.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/configuration.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/intro.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/intro.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "articles/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "articles/toc.html"
+        },
+        ".json": {
+          "relative_path": "articles/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/tool-reference.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/tool-reference.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

@@ -1,0 +1,744 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Domain.Models.GenerationRequest
+  commentId: T:ImageGen.Domain.Models.GenerationRequest
+  id: GenerationRequest
+  parent: ImageGen.Domain.Models
+  children:
+  - ImageGen.Domain.Models.GenerationRequest.#ctor(System.String,System.String,System.Int32,System.Nullable{System.Int32},System.String,System.String)
+  - ImageGen.Domain.Models.GenerationRequest.AspectRatio
+  - ImageGen.Domain.Models.GenerationRequest.Model
+  - ImageGen.Domain.Models.GenerationRequest.OutputDirectory
+  - ImageGen.Domain.Models.GenerationRequest.Prompt
+  - ImageGen.Domain.Models.GenerationRequest.Seed
+  - ImageGen.Domain.Models.GenerationRequest.Steps
+  langs:
+  - csharp
+  - vb
+  name: GenerationRequest
+  nameWithType: GenerationRequest
+  fullName: ImageGen.Domain.Models.GenerationRequest
+  type: Class
+  source:
+    remote:
+      path: ImageGen.Domain/Models/GenerationRequest.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerationRequest
+    path: ImageGen.Domain/Models/GenerationRequest.cs
+    startLine: 15
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Models
+  summary: >-
+    Provider-agnostic image generation request.
+
+    All fields map to common parameters supported by every backend.
+  example: []
+  syntax:
+    content: 'public record GenerationRequest : IEquatable<GenerationRequest>'
+    content.vb: Public Class GenerationRequest Implements IEquatable(Of GenerationRequest)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{ImageGen.Domain.Models.GenerationRequest}
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: ImageGen.Domain.Models.GenerationRequest.#ctor(System.String,System.String,System.Int32,System.Nullable{System.Int32},System.String,System.String)
+  commentId: M:ImageGen.Domain.Models.GenerationRequest.#ctor(System.String,System.String,System.Int32,System.Nullable{System.Int32},System.String,System.String)
+  id: '#ctor(System.String,System.String,System.Int32,System.Nullable{System.Int32},System.String,System.String)'
+  parent: ImageGen.Domain.Models.GenerationRequest
+  langs:
+  - csharp
+  - vb
+  name: GenerationRequest(string, string, int, int?, string?, string)
+  nameWithType: GenerationRequest.GenerationRequest(string, string, int, int?, string?, string)
+  fullName: ImageGen.Domain.Models.GenerationRequest.GenerationRequest(string, string, int, int?, string?, string)
+  type: Constructor
+  source:
+    remote:
+      path: ImageGen.Domain/Models/GenerationRequest.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: .ctor
+    path: ImageGen.Domain/Models/GenerationRequest.cs
+    startLine: 15
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Models
+  summary: >-
+    Provider-agnostic image generation request.
+
+    All fields map to common parameters supported by every backend.
+  example: []
+  syntax:
+    content: public GenerationRequest(string Prompt, string AspectRatio = "1:1", int Steps = 30, int? Seed = null, string? Model = null, string OutputDirectory = "generated-images")
+    parameters:
+    - id: Prompt
+      type: System.String
+      description: Text description of the desired image. Must not be empty.
+    - id: AspectRatio
+      type: System.String
+      description: Target aspect ratio (e.g. "1:1", "16:9", "9:16", "4:3", "3:4").
+    - id: Steps
+      type: System.Int32
+      description: Number of diffusion steps. Providers may clamp this to their own valid range.
+    - id: Seed
+      type: System.Nullable{System.Int32}
+      description: Optional deterministic seed. <code>null</code> means random.
+    - id: Model
+      type: System.String
+      description: Provider-specific model name override. <code>null</code> uses the provider default.
+    - id: OutputDirectory
+      type: System.String
+      description: >-
+        Directory where the generated image will be saved.
+
+        Populated by the Application layer from the IMAGE_OUTPUT_DIR env-var.
+    content.vb: Public Sub New(Prompt As String, AspectRatio As String = "1:1", Steps As Integer = 30, Seed As Integer? = Nothing, Model As String = Nothing, OutputDirectory As String = "generated-images")
+  overload: ImageGen.Domain.Models.GenerationRequest.#ctor*
+  nameWithType.vb: GenerationRequest.New(String, String, Integer, Integer?, String, String)
+  fullName.vb: ImageGen.Domain.Models.GenerationRequest.New(String, String, Integer, Integer?, String, String)
+  name.vb: New(String, String, Integer, Integer?, String, String)
+- uid: ImageGen.Domain.Models.GenerationRequest.Prompt
+  commentId: P:ImageGen.Domain.Models.GenerationRequest.Prompt
+  id: Prompt
+  parent: ImageGen.Domain.Models.GenerationRequest
+  langs:
+  - csharp
+  - vb
+  name: Prompt
+  nameWithType: GenerationRequest.Prompt
+  fullName: ImageGen.Domain.Models.GenerationRequest.Prompt
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Domain/Models/GenerationRequest.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Prompt
+    path: ImageGen.Domain/Models/GenerationRequest.cs
+    startLine: 16
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Models
+  summary: Text description of the desired image. Must not be empty.
+  example: []
+  syntax:
+    content: public string Prompt { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Prompt As String
+  overload: ImageGen.Domain.Models.GenerationRequest.Prompt*
+- uid: ImageGen.Domain.Models.GenerationRequest.AspectRatio
+  commentId: P:ImageGen.Domain.Models.GenerationRequest.AspectRatio
+  id: AspectRatio
+  parent: ImageGen.Domain.Models.GenerationRequest
+  langs:
+  - csharp
+  - vb
+  name: AspectRatio
+  nameWithType: GenerationRequest.AspectRatio
+  fullName: ImageGen.Domain.Models.GenerationRequest.AspectRatio
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Domain/Models/GenerationRequest.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: AspectRatio
+    path: ImageGen.Domain/Models/GenerationRequest.cs
+    startLine: 17
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Models
+  summary: Target aspect ratio (e.g. "1:1", "16:9", "9:16", "4:3", "3:4").
+  example: []
+  syntax:
+    content: public string AspectRatio { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property AspectRatio As String
+  overload: ImageGen.Domain.Models.GenerationRequest.AspectRatio*
+- uid: ImageGen.Domain.Models.GenerationRequest.Steps
+  commentId: P:ImageGen.Domain.Models.GenerationRequest.Steps
+  id: Steps
+  parent: ImageGen.Domain.Models.GenerationRequest
+  langs:
+  - csharp
+  - vb
+  name: Steps
+  nameWithType: GenerationRequest.Steps
+  fullName: ImageGen.Domain.Models.GenerationRequest.Steps
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Domain/Models/GenerationRequest.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Steps
+    path: ImageGen.Domain/Models/GenerationRequest.cs
+    startLine: 18
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Models
+  summary: Number of diffusion steps. Providers may clamp this to their own valid range.
+  example: []
+  syntax:
+    content: public int Steps { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Steps As Integer
+  overload: ImageGen.Domain.Models.GenerationRequest.Steps*
+- uid: ImageGen.Domain.Models.GenerationRequest.Seed
+  commentId: P:ImageGen.Domain.Models.GenerationRequest.Seed
+  id: Seed
+  parent: ImageGen.Domain.Models.GenerationRequest
+  langs:
+  - csharp
+  - vb
+  name: Seed
+  nameWithType: GenerationRequest.Seed
+  fullName: ImageGen.Domain.Models.GenerationRequest.Seed
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Domain/Models/GenerationRequest.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Seed
+    path: ImageGen.Domain/Models/GenerationRequest.cs
+    startLine: 19
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Models
+  summary: Optional deterministic seed. <code>null</code> means random.
+  example: []
+  syntax:
+    content: public int? Seed { get; init; }
+    parameters: []
+    return:
+      type: System.Nullable{System.Int32}
+    content.vb: Public Property Seed As Integer?
+  overload: ImageGen.Domain.Models.GenerationRequest.Seed*
+- uid: ImageGen.Domain.Models.GenerationRequest.Model
+  commentId: P:ImageGen.Domain.Models.GenerationRequest.Model
+  id: Model
+  parent: ImageGen.Domain.Models.GenerationRequest
+  langs:
+  - csharp
+  - vb
+  name: Model
+  nameWithType: GenerationRequest.Model
+  fullName: ImageGen.Domain.Models.GenerationRequest.Model
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Domain/Models/GenerationRequest.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Model
+    path: ImageGen.Domain/Models/GenerationRequest.cs
+    startLine: 20
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Models
+  summary: Provider-specific model name override. <code>null</code> uses the provider default.
+  example: []
+  syntax:
+    content: public string? Model { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Model As String
+  overload: ImageGen.Domain.Models.GenerationRequest.Model*
+- uid: ImageGen.Domain.Models.GenerationRequest.OutputDirectory
+  commentId: P:ImageGen.Domain.Models.GenerationRequest.OutputDirectory
+  id: OutputDirectory
+  parent: ImageGen.Domain.Models.GenerationRequest
+  langs:
+  - csharp
+  - vb
+  name: OutputDirectory
+  nameWithType: GenerationRequest.OutputDirectory
+  fullName: ImageGen.Domain.Models.GenerationRequest.OutputDirectory
+  type: Property
+  source:
+    remote:
+      path: ImageGen.Domain/Models/GenerationRequest.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: OutputDirectory
+    path: ImageGen.Domain/Models/GenerationRequest.cs
+    startLine: 21
+  assemblies:
+  - ImageGen.Domain
+  namespace: ImageGen.Domain.Models
+  summary: >-
+    Directory where the generated image will be saved.
+
+    Populated by the Application layer from the IMAGE_OUTPUT_DIR env-var.
+  example: []
+  syntax:
+    content: public string OutputDirectory { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property OutputDirectory As String
+  overload: ImageGen.Domain.Models.GenerationRequest.OutputDirectory*
+references:
+- uid: ImageGen.Domain.Models
+  commentId: N:ImageGen.Domain.Models
+  href: ImageGen.html
+  name: ImageGen.Domain.Models
+  nameWithType: ImageGen.Domain.Models
+  fullName: ImageGen.Domain.Models
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Models
+    name: Models
+    href: ImageGen.Domain.Models.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Domain
+    name: Domain
+    href: ImageGen.Domain.html
+  - name: .
+  - uid: ImageGen.Domain.Models
+    name: Models
+    href: ImageGen.Domain.Models.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{ImageGen.Domain.Models.GenerationRequest}
+  commentId: T:System.IEquatable{ImageGen.Domain.Models.GenerationRequest}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<GenerationRequest>
+  nameWithType: IEquatable<GenerationRequest>
+  fullName: System.IEquatable<ImageGen.Domain.Models.GenerationRequest>
+  nameWithType.vb: IEquatable(Of GenerationRequest)
+  fullName.vb: System.IEquatable(Of ImageGen.Domain.Models.GenerationRequest)
+  name.vb: IEquatable(Of GenerationRequest)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    href: ImageGen.Domain.Models.GenerationRequest.html
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: ImageGen.Domain.Models.GenerationRequest.#ctor*
+  commentId: Overload:ImageGen.Domain.Models.GenerationRequest.#ctor
+  href: ImageGen.Domain.Models.GenerationRequest.html#ImageGen_Domain_Models_GenerationRequest__ctor_System_String_System_String_System_Int32_System_Nullable_System_Int32__System_String_System_String_
+  name: GenerationRequest
+  nameWithType: GenerationRequest.GenerationRequest
+  fullName: ImageGen.Domain.Models.GenerationRequest.GenerationRequest
+  nameWithType.vb: GenerationRequest.New
+  fullName.vb: ImageGen.Domain.Models.GenerationRequest.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Nullable{System.Int32}
+  commentId: T:System.Nullable{System.Int32}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int?
+  nameWithType: int?
+  fullName: int?
+  nameWithType.vb: Integer?
+  fullName.vb: Integer?
+  name.vb: Integer?
+  spec.csharp:
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '?'
+  spec.vb:
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: ImageGen.Domain.Models.GenerationRequest.Prompt*
+  commentId: Overload:ImageGen.Domain.Models.GenerationRequest.Prompt
+  href: ImageGen.Domain.Models.GenerationRequest.html#ImageGen_Domain_Models_GenerationRequest_Prompt
+  name: Prompt
+  nameWithType: GenerationRequest.Prompt
+  fullName: ImageGen.Domain.Models.GenerationRequest.Prompt
+- uid: ImageGen.Domain.Models.GenerationRequest.AspectRatio*
+  commentId: Overload:ImageGen.Domain.Models.GenerationRequest.AspectRatio
+  href: ImageGen.Domain.Models.GenerationRequest.html#ImageGen_Domain_Models_GenerationRequest_AspectRatio
+  name: AspectRatio
+  nameWithType: GenerationRequest.AspectRatio
+  fullName: ImageGen.Domain.Models.GenerationRequest.AspectRatio
+- uid: ImageGen.Domain.Models.GenerationRequest.Steps*
+  commentId: Overload:ImageGen.Domain.Models.GenerationRequest.Steps
+  href: ImageGen.Domain.Models.GenerationRequest.html#ImageGen_Domain_Models_GenerationRequest_Steps
+  name: Steps
+  nameWithType: GenerationRequest.Steps
+  fullName: ImageGen.Domain.Models.GenerationRequest.Steps
+- uid: ImageGen.Domain.Models.GenerationRequest.Seed*
+  commentId: Overload:ImageGen.Domain.Models.GenerationRequest.Seed
+  href: ImageGen.Domain.Models.GenerationRequest.html#ImageGen_Domain_Models_GenerationRequest_Seed
+  name: Seed
+  nameWithType: GenerationRequest.Seed
+  fullName: ImageGen.Domain.Models.GenerationRequest.Seed
+- uid: ImageGen.Domain.Models.GenerationRequest.Model*
+  commentId: Overload:ImageGen.Domain.Models.GenerationRequest.Model
+  href: ImageGen.Domain.Models.GenerationRequest.html#ImageGen_Domain_Models_GenerationRequest_Model
+  name: Model
+  nameWithType: GenerationRequest.Model
+  fullName: ImageGen.Domain.Models.GenerationRequest.Model
+- uid: ImageGen.Domain.Models.GenerationRequest.OutputDirectory*
+  commentId: Overload:ImageGen.Domain.Models.GenerationRequest.OutputDirectory
+  href: ImageGen.Domain.Models.GenerationRequest.html#ImageGen_Domain_Models_GenerationRequest_OutputDirectory
+  name: OutputDirectory
+  nameWithType: GenerationRequest.OutputDirectory
+  fullName: ImageGen.Domain.Models.GenerationRequest.OutputDirectory

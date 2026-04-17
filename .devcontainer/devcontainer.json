@@ -1,5 +1,5 @@
 {
-  "name": "Godot MCP Server",
+  "name": "ImageGen MCP Server",
   "build": {
     "dockerfile": ".devcontainer/Dockerfile",
     "context": ".."
@@ -14,5 +14,5 @@
       ]
     }
   },
-  "postCreateCommand": "dotnet restore /workspace/GodotMCP.slnx"
+  "postCreateCommand": "dotnet restore /workspace/ImageGen.slnx"
 }

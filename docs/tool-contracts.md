@@ -1,121 +1,83 @@
-# Tool Contracts
+# MCP Tool Contracts
 
-All tools return:
+The ImageGen MCP Server exposes three tools, all defined as static methods in `ImageGen.Application/Tools/ImageGenTools.cs` and decorated with `[McpServerTool]` and `[Description]`.
 
-```json
-{
-  "success": true,
-  "message": "Human readable status.",
-  "data": { "optional": "kv payload" },
-  "suggestedRemediation": "optional remediation"
-}
+## `image_gen_generate`
+
+Generates an image from a text prompt using the active provider and saves it to disk.
+
+**Parameters**
+
+| Name | Type | Required | Default | Constraints |
+|------|------|----------|---------|-------------|
+| `prompt` | string | ✅ | — | 1–2000 characters |
+| `aspect_ratio` | string | | `"1:1"` | One of: `1:1`, `16:9`, `9:16`, `4:3`, `3:4`, `2:3`, `3:2`, `21:9`, `9:21`, `4:5`, `5:4` |
+| `steps` | int | | `30` | 1–150 |
+| `seed` | int? | | null | ≥ 0 |
+| `model` | string? | | null | Provider-specific model name |
+
+**Returns**
+
+A human-readable string containing the absolute path of the saved image file, the provider used, and the model used. Example:
+
+```
+Image generated successfully.
+File: C:\images\stability_20260101-120000-123.png
+Provider: stability
+Model: sd3-large
 ```
 
-## Core and project
+**Errors**
 
-- `health_check()`
-- `get_server_info()`
-- `get_server_capabilities()`
-- `create_godot_project(projectName)`
-- `get_project_info()`
-- `configure_autoload(key, value, enabled)`
-- `add_plugin(pluginName)`
+- `ValidationException` — prompt too long, invalid aspect ratio, steps out of range, or negative seed.
+- `RateLimitExceededException` — provider returned HTTP 429.
+- `InsufficientCreditsException` — provider returned HTTP 402.
+- `DomainException` — any other provider error.
 
-## Scenes and nodes
+---
 
-- `create_scene(scenePath, rootNodeName, rootNodeType)`
-- `add_node(scenePath, parentPath, nodeName, nodeType)`
-- `set_node_property(scenePath, nodeName, propertyKey, propertyValue)`
-- `remove_node(scenePath, nodeName)`
-- `instantiate_packed_scene(targetScenePath, parentPath, packedScenePath, instanceName)`
-- `save_branch_as_scene(sourceScenePath, nodeName, destinationScenePath)`
+## `image_gen_get_credits`
 
-## Scene graph
+Returns the remaining credits for the active provider.
 
-- `scene.list_nodes(scenePath)`
-  - Returns full tree entries with: `name`, `type`, `nodePath`, `parent`, `children`, `script`, `properties`.
-- `scene.add_node(scenePath, parentNodePath, nodeType, nodeName)`
-- `scene.remove_node(scenePath, nodePath)`
-- `scene.move_node(scenePath, nodePath, newParentPath)`
-- `scene.rename_node(scenePath, nodePath, newName)`
-- `scene.get_node_properties(scenePath, nodePath)`
-  - Returns a dictionary of node properties.
-- `scene.set_node_properties(scenePath, nodePath, properties)`
-  - Updates only provided keys.
-  - Value constraints: primitive JSON values only (`string`, `number`, `boolean`).
+**Parameters**
 
-## UI tooling
+None.
 
-- `ui.list_controls(scenePath)`
-  - Returns UI control nodes with: `name`, `type`, `nodePath`, `parent`, `properties`.
-- `ui.add_control(scenePath, parentNodePath, controlType, controlName, properties?)`
-- `ui.set_layout_preset(scenePath, controlNodePath, preset)`
-  - Supported presets: `full_rect`, `top_left`, `center`.
-- `ui.set_control_properties(scenePath, controlNodePath, properties)`
-  - Value constraints: primitive JSON values only (`string`, `number`, `boolean`).
+**Returns**
 
-## Lighting
+A human-readable string with the provider name and credit balance. For Stability AI this is a decimal credit count; for Gemini it returns a note explaining no credit endpoint is available.
 
-- `light.list(projectRootPath)`
-  - Returns discovered lights with: `scenePath`, `nodePath`, `type`, `energy`, `color`, `shadowsEnabled`.
-- `light.create(scenePath, parentNodePath, lightType, nodeName, preset?)`
-  - Supported presets: `sun`, `fill`, `spot`.
-- `light.update(scenePath, nodePath, properties)`
-  - Supported properties: `light_energy`, `light_color`, `shadow_enabled`, `light_specular`.
-- `light.validate(projectRootPath)`
-  - Reports lint-style issues (for example: non-positive energy, extreme intensity).
+Example (Stability AI):
+```
+Provider: stability
+Credits: 1234.56 credits
+```
 
-## Physics
+Example (Gemini):
+```
+Provider: gemini
+Credits: N/A
+Note: Gemini Imagen does not expose a credit balance endpoint.
+```
 
-- `physics.list_bodies(projectRootPath)`
-  - Returns discovered bodies with: `scenePath`, `nodePath`, `type`, `collisionLayer`, `collisionMask`, `gravityScale`, `lockRotation`.
-- `physics.create_body(scenePath, parentNodePath, bodyType, nodeName, addCollisionShape?)`
-- `physics.update_body(scenePath, nodePath, properties)`
-  - Supported properties: `collision_layer`, `collision_mask`, `gravity_scale`, `lock_rotation`.
-- `physics.validate(projectRootPath)`
-  - Reports lint-style issues (for example: invalid layer/mask, missing collision shape).
+---
 
-## Scripts and resources
+## `image_gen_info`
 
-- `create_script(path, language, baseType, className)`
-- `attach_script(scenePath, nodeName, scriptPath)`
-- `validate_script(scriptPath, isCSharp)`
-- `create_resource(path, type, properties)`
+Returns metadata about the running server: active provider, supported models, and output directory.
 
-## Resource pipeline
+**Parameters**
 
-- `resource.read(resourcePath)`
-  - Returns typed payload with `type` and `properties`.
-- `resource.write(resourcePath, type, properties)`
-- `resource.update_properties(resourcePath, properties)`
-- `resource.remove_property(resourcePath, propertyKey)`
+None.
 
-## Import lifecycle
+**Returns**
 
-- `generate_import_file(assetPath, importer, type, parameters?)`
-- `reimport_asset(assetPath)`
-- `create_texture(texturePath)`
-- `create_audio(audioPath)`
+A human-readable string. Example:
 
-## Editor automation
-
-- `run_editor_command(arguments)`
-- `manage_export_presets(presetName, platform)`
-
-## SDK ecosystem
-
-- `discover_integrations()`
-- `install_integration(integrationName, source, profile)`
-- `enable_plugin(pluginName, enabled)`
-- `verify_integration_health(integrationName)`
-- `list_integration_compatibility()`
-
-Example input:
-
-```json
-{
-  "scenePath": "res://scenes/Main.tscn",
-  "rootNodeName": "Main",
-  "rootNodeType": "Node2D"
-}
+```
+ImageGen MCP Server
+Active provider: stability (Stability AI)
+Supported models: sd3-large, core
+Output directory: C:\images
 ```

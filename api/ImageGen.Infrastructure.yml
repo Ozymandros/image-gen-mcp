@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Infrastructure
+  commentId: N:ImageGen.Infrastructure
+  id: ImageGen.Infrastructure
+  children:
+  - ImageGen.Infrastructure.DependencyInjection
+  langs:
+  - csharp
+  - vb
+  name: ImageGen.Infrastructure
+  nameWithType: ImageGen.Infrastructure
+  fullName: ImageGen.Infrastructure
+  type: Namespace
+  assemblies:
+  - ImageGen.Infrastructure
+references:
+- uid: ImageGen.Infrastructure.DependencyInjection
+  commentId: T:ImageGen.Infrastructure.DependencyInjection
+  href: ImageGen.Infrastructure.DependencyInjection.html
+  name: DependencyInjection
+  nameWithType: DependencyInjection
+  fullName: ImageGen.Infrastructure.DependencyInjection

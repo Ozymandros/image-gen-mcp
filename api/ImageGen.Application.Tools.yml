@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Application.Tools
+  commentId: N:ImageGen.Application.Tools
+  id: ImageGen.Application.Tools
+  children:
+  - ImageGen.Application.Tools.ImageGenTools
+  langs:
+  - csharp
+  - vb
+  name: ImageGen.Application.Tools
+  nameWithType: ImageGen.Application.Tools
+  fullName: ImageGen.Application.Tools
+  type: Namespace
+  assemblies:
+  - ImageGen.Application
+references:
+- uid: ImageGen.Application.Tools.ImageGenTools
+  commentId: T:ImageGen.Application.Tools.ImageGenTools
+  href: ImageGen.Application.Tools.ImageGenTools.html
+  name: ImageGenTools
+  nameWithType: ImageGenTools
+  fullName: ImageGen.Application.Tools.ImageGenTools

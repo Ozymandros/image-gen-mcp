@@ -41,8 +41,8 @@ jobs:
 
       - name: Build (for CodeQL)
         run: |
-          dotnet restore GodotMCP.slnx
-          dotnet build GodotMCP.slnx -c Release --no-restore
+          dotnet restore ImageGen.slnx
+          dotnet build ImageGen.slnx -c Release --no-restore
 
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@v3

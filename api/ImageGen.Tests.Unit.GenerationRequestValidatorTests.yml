@@ -1,0 +1,839 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  commentId: T:ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  id: GenerationRequestValidatorTests
+  parent: ImageGen.Tests.Unit
+  children:
+  - ImageGen.Tests.Unit.GenerationRequestValidatorTests.Boundary_steps_pass(System.Int32)
+  - ImageGen.Tests.Unit.GenerationRequestValidatorTests.Empty_prompt_fails_validation(System.String)
+  - ImageGen.Tests.Unit.GenerationRequestValidatorTests.Negative_seed_fails_validation
+  - ImageGen.Tests.Unit.GenerationRequestValidatorTests.Null_seed_passes_validation
+  - ImageGen.Tests.Unit.GenerationRequestValidatorTests.Out_of_range_steps_fail(System.Int32)
+  - ImageGen.Tests.Unit.GenerationRequestValidatorTests.Prompt_over_2000_chars_fails_validation
+  - ImageGen.Tests.Unit.GenerationRequestValidatorTests.Supported_aspect_ratios_pass(System.String)
+  - ImageGen.Tests.Unit.GenerationRequestValidatorTests.Unsupported_aspect_ratios_fail(System.String)
+  - ImageGen.Tests.Unit.GenerationRequestValidatorTests.Valid_request_passes_validation
+  langs:
+  - csharp
+  - vb
+  name: GenerationRequestValidatorTests
+  nameWithType: GenerationRequestValidatorTests
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  type: Class
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerationRequestValidatorTests
+    path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+    startLine: 2
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: public sealed class GenerationRequestValidatorTests
+    content.vb: Public NotInheritable Class GenerationRequestValidatorTests
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Valid_request_passes_validation
+  commentId: M:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Valid_request_passes_validation
+  id: Valid_request_passes_validation
+  parent: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  langs:
+  - csharp
+  - vb
+  name: Valid_request_passes_validation()
+  nameWithType: GenerationRequestValidatorTests.Valid_request_passes_validation()
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Valid_request_passes_validation()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Valid_request_passes_validation
+    path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+    startLine: 6
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Valid_request_passes_validation()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Valid_request_passes_validation() As Task
+  overload: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Valid_request_passes_validation*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Empty_prompt_fails_validation(System.String)
+  commentId: M:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Empty_prompt_fails_validation(System.String)
+  id: Empty_prompt_fails_validation(System.String)
+  parent: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  langs:
+  - csharp
+  - vb
+  name: Empty_prompt_fails_validation(string)
+  nameWithType: GenerationRequestValidatorTests.Empty_prompt_fails_validation(string)
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Empty_prompt_fails_validation(string)
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Empty_prompt_fails_validation
+    path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+    startLine: 14
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Theory]
+
+      [InlineData(new object[] { "" })]
+
+      [InlineData(new object[] { "   " })]
+
+      public Task Empty_prompt_fails_validation(string prompt)
+    parameters:
+    - id: prompt
+      type: System.String
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Theory>
+
+      <InlineData(New Object() { "" })>
+
+      <InlineData(New Object() { "   " })>
+
+      Public Function Empty_prompt_fails_validation(prompt As String) As Task
+  overload: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Empty_prompt_fails_validation*
+  attributes:
+  - type: Xunit.TheoryAttribute
+    ctor: Xunit.TheoryAttribute.#ctor
+    arguments: []
+  nameWithType.vb: GenerationRequestValidatorTests.Empty_prompt_fails_validation(String)
+  fullName.vb: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Empty_prompt_fails_validation(String)
+  name.vb: Empty_prompt_fails_validation(String)
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Prompt_over_2000_chars_fails_validation
+  commentId: M:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Prompt_over_2000_chars_fails_validation
+  id: Prompt_over_2000_chars_fails_validation
+  parent: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  langs:
+  - csharp
+  - vb
+  name: Prompt_over_2000_chars_fails_validation()
+  nameWithType: GenerationRequestValidatorTests.Prompt_over_2000_chars_fails_validation()
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Prompt_over_2000_chars_fails_validation()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Prompt_over_2000_chars_fails_validation
+    path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+    startLine: 25
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Prompt_over_2000_chars_fails_validation()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Prompt_over_2000_chars_fails_validation() As Task
+  overload: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Prompt_over_2000_chars_fails_validation*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Supported_aspect_ratios_pass(System.String)
+  commentId: M:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Supported_aspect_ratios_pass(System.String)
+  id: Supported_aspect_ratios_pass(System.String)
+  parent: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  langs:
+  - csharp
+  - vb
+  name: Supported_aspect_ratios_pass(string)
+  nameWithType: GenerationRequestValidatorTests.Supported_aspect_ratios_pass(string)
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Supported_aspect_ratios_pass(string)
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Supported_aspect_ratios_pass
+    path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+    startLine: 33
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Theory]
+
+      [InlineData(new object[] { "1:1" })]
+
+      [InlineData(new object[] { "16:9" })]
+
+      [InlineData(new object[] { "9:16" })]
+
+      [InlineData(new object[] { "4:3" })]
+
+      [InlineData(new object[] { "3:4" })]
+
+      public Task Supported_aspect_ratios_pass(string ratio)
+    parameters:
+    - id: ratio
+      type: System.String
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Theory>
+
+      <InlineData(New Object() { "1:1" })>
+
+      <InlineData(New Object() { "16:9" })>
+
+      <InlineData(New Object() { "9:16" })>
+
+      <InlineData(New Object() { "4:3" })>
+
+      <InlineData(New Object() { "3:4" })>
+
+      Public Function Supported_aspect_ratios_pass(ratio As String) As Task
+  overload: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Supported_aspect_ratios_pass*
+  attributes:
+  - type: Xunit.TheoryAttribute
+    ctor: Xunit.TheoryAttribute.#ctor
+    arguments: []
+  nameWithType.vb: GenerationRequestValidatorTests.Supported_aspect_ratios_pass(String)
+  fullName.vb: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Supported_aspect_ratios_pass(String)
+  name.vb: Supported_aspect_ratios_pass(String)
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Unsupported_aspect_ratios_fail(System.String)
+  commentId: M:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Unsupported_aspect_ratios_fail(System.String)
+  id: Unsupported_aspect_ratios_fail(System.String)
+  parent: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  langs:
+  - csharp
+  - vb
+  name: Unsupported_aspect_ratios_fail(string)
+  nameWithType: GenerationRequestValidatorTests.Unsupported_aspect_ratios_fail(string)
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Unsupported_aspect_ratios_fail(string)
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Unsupported_aspect_ratios_fail
+    path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+    startLine: 46
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Theory]
+
+      [InlineData(new object[] { "7:3" })]
+
+      [InlineData(new object[] { "banana" })]
+
+      [InlineData(new object[] { "" })]
+
+      public Task Unsupported_aspect_ratios_fail(string ratio)
+    parameters:
+    - id: ratio
+      type: System.String
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Theory>
+
+      <InlineData(New Object() { "7:3" })>
+
+      <InlineData(New Object() { "banana" })>
+
+      <InlineData(New Object() { "" })>
+
+      Public Function Unsupported_aspect_ratios_fail(ratio As String) As Task
+  overload: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Unsupported_aspect_ratios_fail*
+  attributes:
+  - type: Xunit.TheoryAttribute
+    ctor: Xunit.TheoryAttribute.#ctor
+    arguments: []
+  nameWithType.vb: GenerationRequestValidatorTests.Unsupported_aspect_ratios_fail(String)
+  fullName.vb: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Unsupported_aspect_ratios_fail(String)
+  name.vb: Unsupported_aspect_ratios_fail(String)
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Boundary_steps_pass(System.Int32)
+  commentId: M:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Boundary_steps_pass(System.Int32)
+  id: Boundary_steps_pass(System.Int32)
+  parent: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  langs:
+  - csharp
+  - vb
+  name: Boundary_steps_pass(int)
+  nameWithType: GenerationRequestValidatorTests.Boundary_steps_pass(int)
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Boundary_steps_pass(int)
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Boundary_steps_pass
+    path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+    startLine: 58
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Theory]
+
+      [InlineData(new object[] { 1 })]
+
+      [InlineData(new object[] { 150 })]
+
+      public Task Boundary_steps_pass(int steps)
+    parameters:
+    - id: steps
+      type: System.Int32
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Theory>
+
+      <InlineData(New Object() { 1 })>
+
+      <InlineData(New Object() { 150 })>
+
+      Public Function Boundary_steps_pass(steps As Integer) As Task
+  overload: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Boundary_steps_pass*
+  attributes:
+  - type: Xunit.TheoryAttribute
+    ctor: Xunit.TheoryAttribute.#ctor
+    arguments: []
+  nameWithType.vb: GenerationRequestValidatorTests.Boundary_steps_pass(Integer)
+  fullName.vb: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Boundary_steps_pass(Integer)
+  name.vb: Boundary_steps_pass(Integer)
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Out_of_range_steps_fail(System.Int32)
+  commentId: M:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Out_of_range_steps_fail(System.Int32)
+  id: Out_of_range_steps_fail(System.Int32)
+  parent: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  langs:
+  - csharp
+  - vb
+  name: Out_of_range_steps_fail(int)
+  nameWithType: GenerationRequestValidatorTests.Out_of_range_steps_fail(int)
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Out_of_range_steps_fail(int)
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Out_of_range_steps_fail
+    path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+    startLine: 68
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Theory]
+
+      [InlineData(new object[] { -1 })]
+
+      [InlineData(new object[] { 151 })]
+
+      public Task Out_of_range_steps_fail(int steps)
+    parameters:
+    - id: steps
+      type: System.Int32
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Theory>
+
+      <InlineData(New Object() { -1 })>
+
+      <InlineData(New Object() { 151 })>
+
+      Public Function Out_of_range_steps_fail(steps As Integer) As Task
+  overload: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Out_of_range_steps_fail*
+  attributes:
+  - type: Xunit.TheoryAttribute
+    ctor: Xunit.TheoryAttribute.#ctor
+    arguments: []
+  nameWithType.vb: GenerationRequestValidatorTests.Out_of_range_steps_fail(Integer)
+  fullName.vb: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Out_of_range_steps_fail(Integer)
+  name.vb: Out_of_range_steps_fail(Integer)
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Negative_seed_fails_validation
+  commentId: M:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Negative_seed_fails_validation
+  id: Negative_seed_fails_validation
+  parent: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  langs:
+  - csharp
+  - vb
+  name: Negative_seed_fails_validation()
+  nameWithType: GenerationRequestValidatorTests.Negative_seed_fails_validation()
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Negative_seed_fails_validation()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Negative_seed_fails_validation
+    path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+    startLine: 79
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Negative_seed_fails_validation()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Negative_seed_fails_validation() As Task
+  overload: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Negative_seed_fails_validation*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Null_seed_passes_validation
+  commentId: M:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Null_seed_passes_validation
+  id: Null_seed_passes_validation
+  parent: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  langs:
+  - csharp
+  - vb
+  name: Null_seed_passes_validation()
+  nameWithType: GenerationRequestValidatorTests.Null_seed_passes_validation()
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Null_seed_passes_validation()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Null_seed_passes_validation
+    path: ImageGen.Tests/Unit/GenerationRequestValidatorTests.cs
+    startLine: 87
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Null_seed_passes_validation()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Null_seed_passes_validation() As Task
+  overload: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Null_seed_passes_validation*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+references:
+- uid: ImageGen.Tests.Unit
+  commentId: N:ImageGen.Tests.Unit
+  href: ImageGen.html
+  name: ImageGen.Tests.Unit
+  nameWithType: ImageGen.Tests.Unit
+  fullName: ImageGen.Tests.Unit
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Tests
+    name: Tests
+    href: ImageGen.Tests.html
+  - name: .
+  - uid: ImageGen.Tests.Unit
+    name: Unit
+    href: ImageGen.Tests.Unit.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Tests
+    name: Tests
+    href: ImageGen.Tests.html
+  - name: .
+  - uid: ImageGen.Tests.Unit
+    name: Unit
+    href: ImageGen.Tests.Unit.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Valid_request_passes_validation*
+  commentId: Overload:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Valid_request_passes_validation
+  href: ImageGen.Tests.Unit.GenerationRequestValidatorTests.html#ImageGen_Tests_Unit_GenerationRequestValidatorTests_Valid_request_passes_validation
+  name: Valid_request_passes_validation
+  nameWithType: GenerationRequestValidatorTests.Valid_request_passes_validation
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Valid_request_passes_validation
+- uid: System.Threading.Tasks.Task
+  commentId: T:System.Threading.Tasks.Task
+  parent: System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task
+  name: Task
+  nameWithType: Task
+  fullName: System.Threading.Tasks.Task
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Empty_prompt_fails_validation*
+  commentId: Overload:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Empty_prompt_fails_validation
+  href: ImageGen.Tests.Unit.GenerationRequestValidatorTests.html#ImageGen_Tests_Unit_GenerationRequestValidatorTests_Empty_prompt_fails_validation_System_String_
+  name: Empty_prompt_fails_validation
+  nameWithType: GenerationRequestValidatorTests.Empty_prompt_fails_validation
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Empty_prompt_fails_validation
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Prompt_over_2000_chars_fails_validation*
+  commentId: Overload:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Prompt_over_2000_chars_fails_validation
+  href: ImageGen.Tests.Unit.GenerationRequestValidatorTests.html#ImageGen_Tests_Unit_GenerationRequestValidatorTests_Prompt_over_2000_chars_fails_validation
+  name: Prompt_over_2000_chars_fails_validation
+  nameWithType: GenerationRequestValidatorTests.Prompt_over_2000_chars_fails_validation
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Prompt_over_2000_chars_fails_validation
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Supported_aspect_ratios_pass*
+  commentId: Overload:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Supported_aspect_ratios_pass
+  href: ImageGen.Tests.Unit.GenerationRequestValidatorTests.html#ImageGen_Tests_Unit_GenerationRequestValidatorTests_Supported_aspect_ratios_pass_System_String_
+  name: Supported_aspect_ratios_pass
+  nameWithType: GenerationRequestValidatorTests.Supported_aspect_ratios_pass
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Supported_aspect_ratios_pass
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Unsupported_aspect_ratios_fail*
+  commentId: Overload:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Unsupported_aspect_ratios_fail
+  href: ImageGen.Tests.Unit.GenerationRequestValidatorTests.html#ImageGen_Tests_Unit_GenerationRequestValidatorTests_Unsupported_aspect_ratios_fail_System_String_
+  name: Unsupported_aspect_ratios_fail
+  nameWithType: GenerationRequestValidatorTests.Unsupported_aspect_ratios_fail
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Unsupported_aspect_ratios_fail
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Boundary_steps_pass*
+  commentId: Overload:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Boundary_steps_pass
+  href: ImageGen.Tests.Unit.GenerationRequestValidatorTests.html#ImageGen_Tests_Unit_GenerationRequestValidatorTests_Boundary_steps_pass_System_Int32_
+  name: Boundary_steps_pass
+  nameWithType: GenerationRequestValidatorTests.Boundary_steps_pass
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Boundary_steps_pass
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Out_of_range_steps_fail*
+  commentId: Overload:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Out_of_range_steps_fail
+  href: ImageGen.Tests.Unit.GenerationRequestValidatorTests.html#ImageGen_Tests_Unit_GenerationRequestValidatorTests_Out_of_range_steps_fail_System_Int32_
+  name: Out_of_range_steps_fail
+  nameWithType: GenerationRequestValidatorTests.Out_of_range_steps_fail
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Out_of_range_steps_fail
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Negative_seed_fails_validation*
+  commentId: Overload:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Negative_seed_fails_validation
+  href: ImageGen.Tests.Unit.GenerationRequestValidatorTests.html#ImageGen_Tests_Unit_GenerationRequestValidatorTests_Negative_seed_fails_validation
+  name: Negative_seed_fails_validation
+  nameWithType: GenerationRequestValidatorTests.Negative_seed_fails_validation
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Negative_seed_fails_validation
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Null_seed_passes_validation*
+  commentId: Overload:ImageGen.Tests.Unit.GenerationRequestValidatorTests.Null_seed_passes_validation
+  href: ImageGen.Tests.Unit.GenerationRequestValidatorTests.html#ImageGen_Tests_Unit_GenerationRequestValidatorTests_Null_seed_passes_validation
+  name: Null_seed_passes_validation
+  nameWithType: GenerationRequestValidatorTests.Null_seed_passes_validation
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests.Null_seed_passes_validation

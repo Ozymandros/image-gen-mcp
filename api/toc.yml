@@ -1,0 +1,124 @@
+### YamlMime:TableOfContent
+items:
+- uid: ImageGen.Application
+  name: ImageGen.Application
+  type: Namespace
+  items:
+  - uid: ImageGen.Application.DependencyInjection
+    name: DependencyInjection
+    type: Class
+- uid: ImageGen.Application.Factories
+  name: ImageGen.Application.Factories
+  type: Namespace
+  items:
+  - uid: ImageGen.Application.Factories.ProviderFactory
+    name: ProviderFactory
+    type: Class
+- uid: ImageGen.Application.Tools
+  name: ImageGen.Application.Tools
+  type: Namespace
+  items:
+  - uid: ImageGen.Application.Tools.ImageGenTools
+    name: ImageGenTools
+    type: Class
+- uid: ImageGen.Application.UseCases
+  name: ImageGen.Application.UseCases
+  type: Namespace
+  items:
+  - uid: ImageGen.Application.UseCases.GenerateImageUseCase
+    name: GenerateImageUseCase
+    type: Class
+  - uid: ImageGen.Application.UseCases.GetCreditsUseCase
+    name: GetCreditsUseCase
+    type: Class
+- uid: ImageGen.Application.Validation
+  name: ImageGen.Application.Validation
+  type: Namespace
+  items:
+  - uid: ImageGen.Application.Validation.GenerationRequestValidator
+    name: GenerationRequestValidator
+    type: Class
+- uid: ImageGen.Domain.Exceptions
+  name: ImageGen.Domain.Exceptions
+  type: Namespace
+  items:
+  - uid: ImageGen.Domain.Exceptions.DomainException
+    name: DomainException
+    type: Class
+  - uid: ImageGen.Domain.Exceptions.InsufficientCreditsException
+    name: InsufficientCreditsException
+    type: Class
+  - uid: ImageGen.Domain.Exceptions.RateLimitExceededException
+    name: RateLimitExceededException
+    type: Class
+- uid: ImageGen.Domain.Interfaces
+  name: ImageGen.Domain.Interfaces
+  type: Namespace
+  items:
+  - uid: ImageGen.Domain.Interfaces.IImageProvider
+    name: IImageProvider
+    type: Interface
+- uid: ImageGen.Domain.Models
+  name: ImageGen.Domain.Models
+  type: Namespace
+  items:
+  - uid: ImageGen.Domain.Models.AccountBalance
+    name: AccountBalance
+    type: Class
+  - uid: ImageGen.Domain.Models.GeneratedImage
+    name: GeneratedImage
+    type: Class
+  - uid: ImageGen.Domain.Models.GenerationRequest
+    name: GenerationRequest
+    type: Class
+- uid: ImageGen.Infrastructure
+  name: ImageGen.Infrastructure
+  type: Namespace
+  items:
+  - uid: ImageGen.Infrastructure.DependencyInjection
+    name: DependencyInjection
+    type: Class
+- uid: ImageGen.Infrastructure.Adapters
+  name: ImageGen.Infrastructure.Adapters
+  type: Namespace
+  items:
+  - uid: ImageGen.Infrastructure.Adapters.GeminiAdapter
+    name: GeminiAdapter
+    type: Class
+  - uid: ImageGen.Infrastructure.Adapters.StabilityAdapter
+    name: StabilityAdapter
+    type: Class
+- uid: ImageGen.Infrastructure.Common
+  name: ImageGen.Infrastructure.Common
+  type: Namespace
+  items:
+  - uid: ImageGen.Infrastructure.Common.ImageFileHelper
+    name: ImageFileHelper
+    type: Class
+- uid: ImageGen.Tests.Integration
+  name: ImageGen.Tests.Integration
+  type: Namespace
+  items:
+  - uid: ImageGen.Tests.Integration.ProviderFactoryTests
+    name: ProviderFactoryTests
+    type: Class
+- uid: ImageGen.Tests.Unit
+  name: ImageGen.Tests.Unit
+  type: Namespace
+  items:
+  - uid: ImageGen.Tests.Unit.GeminiAdapterTests
+    name: GeminiAdapterTests
+    type: Class
+  - uid: ImageGen.Tests.Unit.GenerateImageUseCaseTests
+    name: GenerateImageUseCaseTests
+    type: Class
+  - uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+    name: GenerationRequestValidatorTests
+    type: Class
+  - uid: ImageGen.Tests.Unit.ImageFileHelperTests
+    name: ImageFileHelperTests
+    type: Class
+  - uid: ImageGen.Tests.Unit.StabilityAdapterTests
+    name: StabilityAdapterTests
+    type: Class
+memberLayout: SamePage

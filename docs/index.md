@@ -1,12 +1,10 @@
-# Godot MCP Server
+# ImageGen MCP Server
 
-Automated API documentation for the **Godot MCP Server** solution, generated with [DocFX](https://dotnet.github.io/docfx/).
+Automated API documentation for the **ImageGen MCP Server** solution, generated with [DocFX](https://dotnet.github.io/docfx/).
 
 Use the navigation bar to browse conceptual articles and the .NET API reference.
 
-**Published site:** [https://ozymandros.github.io/Godot-MCP-Server/](https://ozymandros.github.io/Godot-MCP-Server/) — deployed from the default branch via [`.github/workflows/docs.yml`](https://github.com/Ozymandros/Godot-MCP-Server/blob/main/.github/workflows/docs.yml) when documentation-related paths change. If the URL does not resolve, [configure GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) for [`Ozymandros/Godot-MCP-Server`](https://github.com/Ozymandros/Godot-MCP-Server).
-
-**Preview locally:** do not rely on opening `_site/index.html` via `file://`. Use `dotnet docfx docs/docfx.json --serve` and browse the printed `http://localhost` URL so the table of contents, navbar, and search load correctly.
+**Preview locally:** do not rely on opening `_site/index.html` via `file://`. Use `dotnet docfx Documentation/docfx.json --serve` and browse the printed `http://localhost` URL so the table of contents, navbar, and search load correctly.
 
 ## Maintainer workflow
 
@@ -14,8 +12,8 @@ Use the navigation bar to browse conceptual articles and the .NET API reference.
 
   ```shell
   dotnet tool restore
-  dotnet build GodotMCP.slnx -c Release
-  dotnet docfx docs/docfx.json
+  dotnet build ImageGen.slnx -c Release
+  dotnet docfx Documentation/docfx.json
   ```
 
 - **Conceptual docs** — Add or edit Markdown under this folder (for example `articles/`) and update `toc.yml` so pages appear in the table of contents.
@@ -26,7 +24,7 @@ Use the navigation bar to browse conceptual articles and the .NET API reference.
 
 - **CI** — The `docs` GitHub Actions workflow builds and publishes the site; keep the same commands working locally before pushing.
 
-- **Preview** — Run `dotnet docfx docs/docfx.json --serve` and use the HTTP URL (avoid opening `_site/index.html` via `file://`; see note at the top of this page).
+- **Preview** — Run `dotnet docfx Documentation/docfx.json --serve` and use the HTTP URL (avoid opening `_site/index.html` via `file://`; see note at the top of this page).
 
 ## Build locally
 
@@ -34,8 +32,8 @@ From the repository root:
 
 ```shell
 dotnet tool restore
-dotnet build GodotMCP.slnx -c Release
-dotnet docfx docs/docfx.json
+dotnet build ImageGen.slnx -c Release
+dotnet docfx Documentation/docfx.json
 ```
 
 Alternatively, building the documentation project directly (not as part of a full solution build) runs the same DocFX pipeline:

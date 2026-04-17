@@ -1,15 +1,18 @@
-name: godot-mcp-server
+name: imagegen-mcp
 
 services:
-  godot-mcp:
+  imagegen-mcp:
     build:
       context: .
       dockerfile: Dockerfile
-    image: godot-mcp-server:local
+    image: imagegen-mcp:local
     stdin_open: true
     tty: false
-    working_dir: /workspace
+    working_dir: /app
     volumes:
-      - ./:/workspace
+      - ${IMAGE_OUTPUT_DIR:-./generated-images}:/output
     environment:
-      - GODOT_PATH=${GODOT_PATH:-}
+      - IMAGE_PROVIDER=${IMAGE_PROVIDER:?Set IMAGE_PROVIDER to stability or gemini}
+      - STABILITY_API_KEY=${STABILITY_API_KEY:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - IMAGE_OUTPUT_DIR=/output

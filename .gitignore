@@ -55,6 +55,22 @@ nunit-*.xml
 
 .vs
 
-# DocFX (generated site and API YAML; rebuild with dotnet docfx docs/docfx.json)
+# DocFX (generated site and API YAML — rebuilt by: dotnet build Documentation/Documentation.csproj)
 _site/
-docs/api/
+Documentation/api/
+
+# Generated images (runtime output — never commit)
+generated-images/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IImageProvider | ImageGen MCP Server </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IImageProvider | ImageGen MCP Server ">
+      
+      <meta name="description" content="Port that every image-generation backend must implement. Infrastructure adapters (Stability, Gemini, …) are the only types that depend on this interface.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="../toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/your-org/Mcp.Server.ImageGen/new/main/apiSpec/new?filename=ImageGen_Domain_Interfaces_IImageProvider.md&amp;value=---%0Auid%3A%20ImageGen.Domain.Interfaces.IImageProvider%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="ImageGen MCP Server">
+            ImageGen MCP Server
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="ImageGen.Domain.Interfaces.IImageProvider">
+
+
+
+  <h1 id="ImageGen_Domain_Interfaces_IImageProvider" data-uid="ImageGen.Domain.Interfaces.IImageProvider" class="text-break">
+Interface IImageProvider  <a class="header-action link-secondary" title="View source" href="https://github.com/Ozymandros/GD_MCP-Server/blob/master/ImageGen.Domain/Interfaces/IImageProvider.cs/#L9"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="ImageGen.html">ImageGen</a>.<a class="xref" href="ImageGen.Domain.html">Domain</a>.<a class="xref" href="ImageGen.Domain.Interfaces.html">Interfaces</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>ImageGen.Domain.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Port that every image-generation backend must implement.
+Infrastructure adapters (Stability, Gemini, …) are the only
+types that depend on this interface.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public interface IImageProvider</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="ImageGen_Domain_Interfaces_IImageProvider_DisplayName_" data-uid="ImageGen.Domain.Interfaces.IImageProvider.DisplayName*"></a>
+
+  <h3 id="ImageGen_Domain_Interfaces_IImageProvider_DisplayName" data-uid="ImageGen.Domain.Interfaces.IImageProvider.DisplayName">
+  DisplayName
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Ozymandros/GD_MCP-Server/blob/master/ImageGen.Domain/Interfaces/IImageProvider.cs/#L15"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Display name shown in tool responses.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">string DisplayName { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ImageGen_Domain_Interfaces_IImageProvider_ProviderId_" data-uid="ImageGen.Domain.Interfaces.IImageProvider.ProviderId*"></a>
+
+  <h3 id="ImageGen_Domain_Interfaces_IImageProvider_ProviderId" data-uid="ImageGen.Domain.Interfaces.IImageProvider.ProviderId">
+  ProviderId
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Ozymandros/GD_MCP-Server/blob/master/ImageGen.Domain/Interfaces/IImageProvider.cs/#L12"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Unique, lowercase key used in the IMAGE_PROVIDER env-var (e.g. &quot;stability&quot;, &quot;gemini&quot;).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">string ProviderId { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ImageGen_Domain_Interfaces_IImageProvider_SupportedModels_" data-uid="ImageGen.Domain.Interfaces.IImageProvider.SupportedModels*"></a>
+
+  <h3 id="ImageGen_Domain_Interfaces_IImageProvider_SupportedModels" data-uid="ImageGen.Domain.Interfaces.IImageProvider.SupportedModels">
+  SupportedModels
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Ozymandros/GD_MCP-Server/blob/master/ImageGen.Domain/Interfaces/IImageProvider.cs/#L18"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Models exposed by this provider. Used by <code>image_gen_info</code>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IReadOnlyList&lt;string&gt; SupportedModels { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="ImageGen_Domain_Interfaces_IImageProvider_GenerateAsync_" data-uid="ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync*"></a>
+
+  <h3 id="ImageGen_Domain_Interfaces_IImageProvider_GenerateAsync_ImageGen_Domain_Models_GenerationRequest_System_Threading_CancellationToken_" data-uid="ImageGen.Domain.Interfaces.IImageProvider.GenerateAsync(ImageGen.Domain.Models.GenerationRequest,System.Threading.CancellationToken)">
+  GenerateAsync(GenerationRequest, CancellationToken)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Ozymandros/GD_MCP-Server/blob/master/ImageGen.Domain/Interfaces/IImageProvider.cs/#L21"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Generate an image and persist it to disk. Returns metadata about the saved file.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;GeneratedImage&gt; GenerateAsync(GenerationRequest request, CancellationToken ct = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>request</code> <a class="xref" href="ImageGen.Domain.Models.GenerationRequest.html">GenerationRequest</a></dt>
+    <dd></dd>
+    <dt><code>ct</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="ImageGen.Domain.Models.GeneratedImage.html">GeneratedImage</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="ImageGen_Domain_Interfaces_IImageProvider_GetUsageAsync_" data-uid="ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync*"></a>
+
+  <h3 id="ImageGen_Domain_Interfaces_IImageProvider_GetUsageAsync_System_Threading_CancellationToken_" data-uid="ImageGen.Domain.Interfaces.IImageProvider.GetUsageAsync(System.Threading.CancellationToken)">
+  GetUsageAsync(CancellationToken)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Ozymandros/GD_MCP-Server/blob/master/ImageGen.Domain/Interfaces/IImageProvider.cs/#L24"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Return credit / quota information for the active API key.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;AccountBalance&gt; GetUsageAsync(CancellationToken ct = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>ct</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="ImageGen.Domain.Models.AccountBalance.html">AccountBalance</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/Ozymandros/GD_MCP-Server/blob/master/ImageGen.Domain/Interfaces/IImageProvider.cs/#L9" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

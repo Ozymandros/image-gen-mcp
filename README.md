@@ -1,196 +1,147 @@
-# Godot MCP Server
+# ImageGen MCP Server
 
-<!-- Build -->
-[![CI](https://github.com/Ozymandros/Godot-MCP-Server/actions/workflows/ci.yml/badge.svg)](https://github.com/Ozymandros/Godot-MCP-Server/actions/workflows/ci.yml) [![Release](https://github.com/Ozymandros/Godot-MCP-Server/actions/workflows/release.yml/badge.svg)](https://github.com/Ozymandros/Godot-MCP-Server/actions/workflows/release.yml)
+[![Build](https://github.com/your-org/Mcp.Server.ImageGen/actions/workflows/build.yml/badge.svg)](https://github.com/your-org/Mcp.Server.ImageGen/actions/workflows/build.yml)
+[![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4)](https://dotnet.microsoft.com/download/dotnet/10.0)
 
-<!-- Documentation (DocFX on GitHub Pages) -->
-[![Documentation](https://img.shields.io/badge/documentation-GitHub%20Pages-0366d6?logo=github)](https://ozymandros.github.io/Godot-MCP-Server/)
+A **provider-agnostic** [Model Context Protocol](https://modelcontextprotocol.io) server for AI image generation.  
+Switch between **Stability AI** and **Google Gemini Imagen** using runtime tool arguments — your MCP client never notices the change.
 
-<!-- Package -->
-[![NuGet](https://img.shields.io/nuget/v/GodotMCP.Server.svg)](https://www.nuget.org/packages/GodotMCP.Server/) [![.NET](https://img.shields.io/badge/.NET-10-512BD4.svg?logo=.net)](https://dotnet.microsoft.com/)
+---
 
-`Godot MCP Server` is a .NET global tool that exposes automation capabilities for Godot 4.x projects over a simple MCP (Model Context Protocol) stdio JSON-RPC transport.
+## Features
 
-Key features
+- **Three MCP tools:** `image_gen_generate`, `image_gen_get_credits`, `image_gen_info`
+- **Two providers out of the box:** Stability AI (sd3-large, core) and Google Gemini Imagen 3
+- **Fail-fast startup** — validates config before the server accepts any connections
+- **Polly resilience** — automatic retries with jitter on transient 5xx / 429 errors
+- **FluentValidation** — prompt length, aspect ratio, and step range are checked before any HTTP call
+- **Hexagonal Architecture** — add a new provider by implementing one interface, touching zero existing files
+- **All logs → stderr** — stdout is reserved exclusively for MCP JSON-RPC traffic
 
-- Godot-native scene, resource, and importer handling
-- Animation generation (AnimationPlayer, Libraries, Tracks, and Keys)
-- Camera tooling (list/create/update/validate across scenes)
-- Scene Graph tooling (list/add/remove/move/rename nodes and inspect/update properties)
-- Resource Pipeline tooling (read/write/update/remove properties on .tres/.res assets)
-- UI tooling (list/add controls, apply layout presets, and update control properties)
-- Lighting tooling (list/create/update/validate light nodes across scenes)
-- Physics tooling (list/create/update/validate body and collision setup)
-- Scene comparison and structural diffing
-- Project linting (missing imports, broken dependencies)
-- Stdio JSON-RPC transport for local and CI automation
-- Headless CLI automation suitable for build servers and containers
-- SDK-aware plugin discovery and health checks
-- Docker and VS Code devcontainer support for reproducible development
+---
 
-Prerequisites
+## Quick Start
 
-- .NET 10 SDK
-- Godot 4.x executable
-- `GODOT_PATH` environment variable pointing to the Godot binary (or ensure `godot` is on PATH)
+### 1. Prerequisites
 
-Install (local build)
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+- A Stability AI or Google Gemini API key
 
-Run the following from the repository root to pack and install the tool locally:
+### 2. Build
 
 ```powershell
-dotnet pack .\GodotMCP.Server\GodotMCP.Server.csproj -c Release
-dotnet tool install --global --add-source .\GodotMCP.Server\nupkg GodotMCP.Server
+git clone https://github.com/your-org/Mcp.Server.ImageGen
+cd Mcp.Server.ImageGen
+dotnet build ImageGen.slnx
 ```
 
-Run
+### 3. Configure & Run
 
-Start the server from a terminal:
+**Stability AI:**
+```powershell
+$env:STABILITY_API_KEY = "sk-..."
+dotnet run --project ImageGen.McpHost
+```
+
+**Google Gemini:**
+```powershell
+$env:GEMINI_API_KEY = "AIza..."
+dotnet run --project ImageGen.McpHost
+```
+
+### 4. Connect to Claude Desktop
+
+Add to `%APPDATA%\Claude\claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "image-gen": {
+      "command": "dotnet",
+      "args": ["run", "--project", "C:\\path\\to\\ImageGen.McpHost", "--no-build"],
+      "env": {
+        "STABILITY_API_KEY": "sk-..."
+      }
+    }
+  }
+}
+```
+
+---
+
+## Environment Variables (API Keys Only)
+
+| Variable | Required | Description |
+|----------|----------|-------------|
+| `STABILITY_API_KEY` | ✅ for Stability provider | [Stability AI API key](https://platform.stability.ai/) |
+| `GEMINI_API_KEY` | ✅ for Gemini provider | [Google AI Studio API key](https://aistudio.google.com/) |
+
+---
+
+## Tool Reference
+
+### `image_gen_generate`
+
+```
+prompt        (required) Text description of the image
+aspect_ratio  1:1 | 16:9 | 9:16 | 4:3 | 3:4 | 2:3 | 3:2 | 21:9 | 9:21 | 4:5 | 5:4
+steps         1–150, default 30
+seed          optional integer for reproducibility
+model         provider-specific model name override
+```
+
+Returns the absolute path of the saved image file.
+
+### `image_gen_get_credits`
+
+Returns remaining credits for the active provider (Stability AI only; Gemini returns N/A).
+
+### `image_gen_info`
+
+Returns the active provider name, supported models, and output directory.
+
+---
+
+## Solution Structure
+
+```
+ImageGen.slnx
+├── ImageGen.Domain/          Pure interfaces, value objects, exceptions
+├── ImageGen.Application/     Use cases, ProviderFactory, FluentValidation, MCP tools
+├── ImageGen.Infrastructure/  StabilityAdapter, GeminiAdapter, Polly, ImageFileHelper
+├── ImageGen.McpHost/         Console host — thin bootstrap, fail-fast config check
+├── ImageGen.Tests/           xUnit tests: validators, use cases, adapters (mocked HTTP)
+└── Documentation/            DocFX documentation site
+```
+
+---
+
+## Running Tests
 
 ```powershell
-godot-mcp
+dotnet test ImageGen.slnx
 ```
 
-Notes
+All tests run without network access — HTTP responses are intercepted by `FakeHttpMessageHandler`.
 
-- The server uses stdio for protocol messages and reserves stdout for MCP traffic; avoid printing other data to stdout when the server is running.
+---
 
-Solution layout
+## Building the Docs
 
-- `GodotMCP.Server` — MCP host, CLI entrypoint, and DI composition root
-- `GodotMCP.Application` — use-cases, commands, and public contracts
-- `GodotMCP.Core` — domain models and interfaces
-- `GodotMCP.Infrastructure` — filesystem, configuration, serializer, and platform integrations
-- `GodotMCP.Tests` — unit and integration tests
-- `docs/` — DocFX configuration and **conceptual** Markdown (for example `articles/`, `toc.yml`, `index.md`)
-- `Documentation/` — MSBuild project (`Documentation.csproj`) that runs the DocFX pipeline when built **on its own** (see below)
+```powershell
+dotnet tool restore
+dotnet build Documentation/Documentation.csproj
+# Output: _site/
+```
 
-API and documentation site (DocFX)
+---
 
-The public .NET API reference and the static documentation site are generated with [DocFX](https://dotnet.github.io/docfx/) from `docs/docfx.json`. Generated output is written to `_site/` at the repository root. That folder and `docs/api/` (intermediate YAML from metadata) are **gitignored**; they must be produced locally or by CI.
+## Adding a New Provider
 
-**Live site:** [https://ozymandros.github.io/Godot-MCP-Server/](https://ozymandros.github.io/Godot-MCP-Server/) — same target as the **Documentation** badge under the title. The DocFX output is deployed by [`.github/workflows/docs.yml`](.github/workflows/docs.yml) when you push; if the URL does not load yet, [enable GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) for this repository.
+See [Adding a New Provider](Documentation/articles/adding-provider.md) — four steps, only the Infrastructure layer is touched.
 
-**Keeping docs up to date (maintainers)**
+---
 
-1. **Restore the doc tool** (once per clone or after manifest changes):
+## License
 
-   ```powershell
-   dotnet tool restore
-   ```
-
-2. **Build the solution** so XML documentation files exist for all projects (DocFX consumes the compiler-generated XML):
-
-   ```powershell
-   dotnet build GodotMCP.slnx -c Release
-   ```
-
-3. **Regenerate the full site** (API metadata + HTML). From the repository root, prefer the top-level DocFX entrypoint so metadata always runs:
-
-   ```powershell
-   dotnet docfx docs/docfx.json
-   ```
-
-   Alternatively, build only the documentation project (this runs the same pipeline; it does **not** run when building the whole solution, to keep normal builds fast):
-
-   ```powershell
-   dotnet build Documentation/Documentation.csproj -c Release
-   ```
-
-4. **Preview** the site over **HTTP**, not by double‑clicking `_site/index.html`. DocFX’s navigation and search load extra files (`toc.html`, search index, web workers) with JavaScript; most browsers block those requests from the `file://` protocol, which leaves the top nav empty and can make the page look almost blank even though the HTML file contains the article body.
-
-   ```powershell
-   dotnet docfx docs/docfx.json --serve
-   ```
-
-   Then open the URL shown in the terminal (for example `http://localhost:8080`). To use another port: `dotnet docfx docs/docfx.json --serve --port 8090`.
-
-5. **Conceptual pages** live under `docs/` (for example `docs/articles/`). Edit Markdown and `docs/toc.yml` as needed; API namespaces and types come from the projects listed in `docs/docfx.json`—add a new project there only if you introduce a new documented assembly.
-
-6. **Published site**: pushes to the default branch that touch documentation-related paths trigger [`.github/workflows/docs.yml`](.github/workflows/docs.yml). The deployed site is **[https://ozymandros.github.io/Godot-MCP-Server/](https://ozymandros.github.io/Godot-MCP-Server/)** (configure the **github-pages** environment and [publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) if needed).
-
-7. **Agents**: the MCP tool `query_system_documentation` searches `_site/manifest.json` and conceptual Markdown under `docs/` after a local build.
-
-More detail for editors is in [`docs/index.md`](docs/index.md).
-
-Containerized development
-
-- Runtime container: see `Dockerfile` and `docs/docker-mcp-setup.md`
-- Dev container configuration: see `.devcontainer/` and `docs/vscontainer-setup.md`
-- Local compose entrypoint: `docker-compose.yml`
-
-Camera Tools
-
-The server includes headless camera commands that operate directly on `.tscn` files without launching the Godot runtime:
-
-- `camera.list`: scans scenes and returns all Camera2D and Camera3D nodes with scene path, node path, type, fov/size, near/far, projection, and current flag.
-- `camera.create`: inserts a Camera2D/Camera3D node in a scene and supports `cinematic`, `orthographic-ui`, and `fps` presets.
-- `camera.update`: updates only the provided camera properties with validation for property names and value types.
-- `camera.validate`: returns lint-style issues for multiple current cameras in one scene, invalid near/far ranges, missing parents, and unsupported projection modes.
-
-Scene Graph Tools
-
-The server includes namespaced scene graph commands that operate on `.tscn` files without launching the Godot runtime:
-
-- `scene.list_nodes`: returns the full node hierarchy for a scene with `name`, `type`, `nodePath`, `parent`, `children`, `script`, and basic `properties`.
-- `scene.add_node`: creates a node under the provided parent path and saves the scene.
-- `scene.remove_node`: removes a node subtree and saves the scene.
-- `scene.move_node`: reparents a node to a new parent path and saves the scene.
-- `scene.rename_node`: renames a node and saves the scene.
-- `scene.get_node_properties`: returns a dictionary of node properties.
-- `scene.set_node_properties`: updates only provided properties with primitive type validation and saves the scene.
-
-Resource Pipeline Tools
-
-The server includes namespaced resource commands for manipulating `.tres` and `.res` files:
-
-- `resource.read`: returns typed resource payloads with `type` and `properties`.
-- `resource.write`: writes a full resource document from `type` and property map.
-- `resource.update_properties`: updates only provided property keys.
-- `resource.remove_property`: removes a single property key.
-
-UI Tools
-
-The server includes namespaced UI commands for control-oriented scene workflows:
-
-- `ui.list_controls`: returns UI control nodes and their serialized properties.
-- `ui.add_control`: creates a control node under a parent path with optional initial properties.
-- `ui.set_layout_preset`: applies one of `full_rect`, `top_left`, or `center` to a control.
-- `ui.set_control_properties`: updates selected control properties with primitive value validation.
-
-Lighting Tools
-
-The server includes namespaced lighting commands for headless scene illumination workflows:
-
-- `light.list`: scans scenes and returns light nodes with energy/color/shadow metadata.
-- `light.create`: creates a light under a parent path with optional presets (`sun`, `fill`, `spot`).
-- `light.update`: updates selected light properties with type validation.
-- `light.validate`: returns lint-style lighting issues (for example non-positive or extreme intensity).
-
-Physics Tools
-
-The server includes namespaced physics commands for headless body and collision workflows:
-
-- `physics.list_bodies`: scans scenes and returns physics body nodes with collision metadata.
-- `physics.create_body`: creates a body node and can auto-add a `CollisionShape` child.
-- `physics.update_body`: updates selected body properties with type validation.
-- `physics.validate`: reports lint-style physics issues (for example invalid masks or missing collision shapes).
-
-Release artifacts
-
-- NuGet global tool package: `GodotMCP.Server`
-- Container image: `ghcr.io/<org>/godot-mcp-server` (example)
-
-Release process
-
-- Changelog: `CHANGELOG.md`
-- Release checklist: `docs/release-checklist.md`
-
-Contributing
-
-If you plan to contribute, read `docs/contributing.md` for guidelines, tests, and code style. Create small, focused pull requests and include tests where appropriate.
-
-License
-
-See `LICENSE` for licensing information.
-
+MIT

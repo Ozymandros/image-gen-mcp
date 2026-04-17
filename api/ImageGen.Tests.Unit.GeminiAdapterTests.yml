@@ -1,0 +1,915 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests
+  commentId: T:ImageGen.Tests.Unit.GeminiAdapterTests
+  id: GeminiAdapterTests
+  parent: ImageGen.Tests.Unit
+  children:
+  - ImageGen.Tests.Unit.GeminiAdapterTests.Constructor_throws_when_GEMINI_API_KEY_is_missing
+  - ImageGen.Tests.Unit.GeminiAdapterTests.Dispose
+  - ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_decodes_base64_and_saves_file
+  - ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_includes_api_key_in_url
+  - ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_429_to_RateLimitExceededException
+  - ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_unsupported_aspect_ratios(System.String,System.String)
+  - ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_sends_aspect_ratio_in_parameters
+  - ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_uses_default_model_when_none_specified
+  - ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_wraps_empty_predictions_in_DomainException
+  - ImageGen.Tests.Unit.GeminiAdapterTests.GetUsageAsync_returns_null_credits_with_explanatory_note
+  - ImageGen.Tests.Unit.GeminiAdapterTests.ProviderId_is_gemini
+  - ImageGen.Tests.Unit.GeminiAdapterTests.SupportedModels_is_not_empty
+  langs:
+  - csharp
+  - vb
+  name: GeminiAdapterTests
+  nameWithType: GeminiAdapterTests
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests
+  type: Class
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GeminiAdapterTests
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 8
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: 'public sealed class GeminiAdapterTests : IDisposable'
+    content.vb: Public NotInheritable Class GeminiAdapterTests Implements IDisposable
+  inheritance:
+  - System.Object
+  implements:
+  - System.IDisposable
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.Dispose
+  commentId: M:ImageGen.Tests.Unit.GeminiAdapterTests.Dispose
+  id: Dispose
+  parent: ImageGen.Tests.Unit.GeminiAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: Dispose()
+  nameWithType: GeminiAdapterTests.Dispose()
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.Dispose()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Dispose
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 28
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  summary: Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
+  example: []
+  syntax:
+    content: public void Dispose()
+    content.vb: Public Sub Dispose()
+  overload: ImageGen.Tests.Unit.GeminiAdapterTests.Dispose*
+  implements:
+  - System.IDisposable.Dispose
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_decodes_base64_and_saves_file
+  commentId: M:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_decodes_base64_and_saves_file
+  id: GenerateAsync_decodes_base64_and_saves_file
+  parent: ImageGen.Tests.Unit.GeminiAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: GenerateAsync_decodes_base64_and_saves_file()
+  nameWithType: GeminiAdapterTests.GenerateAsync_decodes_base64_and_saves_file()
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_decodes_base64_and_saves_file()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerateAsync_decodes_base64_and_saves_file
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 44
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task GenerateAsync_decodes_base64_and_saves_file()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function GenerateAsync_decodes_base64_and_saves_file() As Task
+  overload: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_decodes_base64_and_saves_file*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_uses_default_model_when_none_specified
+  commentId: M:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_uses_default_model_when_none_specified
+  id: GenerateAsync_uses_default_model_when_none_specified
+  parent: ImageGen.Tests.Unit.GeminiAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: GenerateAsync_uses_default_model_when_none_specified()
+  nameWithType: GeminiAdapterTests.GenerateAsync_uses_default_model_when_none_specified()
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_uses_default_model_when_none_specified()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerateAsync_uses_default_model_when_none_specified
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 58
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task GenerateAsync_uses_default_model_when_none_specified()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function GenerateAsync_uses_default_model_when_none_specified() As Task
+  overload: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_uses_default_model_when_none_specified*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_sends_aspect_ratio_in_parameters
+  commentId: M:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_sends_aspect_ratio_in_parameters
+  id: GenerateAsync_sends_aspect_ratio_in_parameters
+  parent: ImageGen.Tests.Unit.GeminiAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: GenerateAsync_sends_aspect_ratio_in_parameters()
+  nameWithType: GeminiAdapterTests.GenerateAsync_sends_aspect_ratio_in_parameters()
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_sends_aspect_ratio_in_parameters()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerateAsync_sends_aspect_ratio_in_parameters
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 80
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task GenerateAsync_sends_aspect_ratio_in_parameters()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function GenerateAsync_sends_aspect_ratio_in_parameters() As Task
+  overload: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_sends_aspect_ratio_in_parameters*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_unsupported_aspect_ratios(System.String,System.String)
+  commentId: M:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_unsupported_aspect_ratios(System.String,System.String)
+  id: GenerateAsync_maps_unsupported_aspect_ratios(System.String,System.String)
+  parent: ImageGen.Tests.Unit.GeminiAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: GenerateAsync_maps_unsupported_aspect_ratios(string, string)
+  nameWithType: GeminiAdapterTests.GenerateAsync_maps_unsupported_aspect_ratios(string, string)
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_unsupported_aspect_ratios(string, string)
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerateAsync_maps_unsupported_aspect_ratios
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 107
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Theory]
+
+      [InlineData(new object[] { "2:3", "3:4" })]
+
+      [InlineData(new object[] { "3:2", "4:3" })]
+
+      [InlineData(new object[] { "21:9", "16:9" })]
+
+      public Task GenerateAsync_maps_unsupported_aspect_ratios(string input, string expected)
+    parameters:
+    - id: input
+      type: System.String
+    - id: expected
+      type: System.String
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Theory>
+
+      <InlineData(New Object() { "2:3", "3:4" })>
+
+      <InlineData(New Object() { "3:2", "4:3" })>
+
+      <InlineData(New Object() { "21:9", "16:9" })>
+
+      Public Function GenerateAsync_maps_unsupported_aspect_ratios(input As String, expected As String) As Task
+  overload: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_unsupported_aspect_ratios*
+  attributes:
+  - type: Xunit.TheoryAttribute
+    ctor: Xunit.TheoryAttribute.#ctor
+    arguments: []
+  nameWithType.vb: GeminiAdapterTests.GenerateAsync_maps_unsupported_aspect_ratios(String, String)
+  fullName.vb: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_unsupported_aspect_ratios(String, String)
+  name.vb: GenerateAsync_maps_unsupported_aspect_ratios(String, String)
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_includes_api_key_in_url
+  commentId: M:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_includes_api_key_in_url
+  id: GenerateAsync_includes_api_key_in_url
+  parent: ImageGen.Tests.Unit.GeminiAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: GenerateAsync_includes_api_key_in_url()
+  nameWithType: GeminiAdapterTests.GenerateAsync_includes_api_key_in_url()
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_includes_api_key_in_url()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerateAsync_includes_api_key_in_url
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 137
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task GenerateAsync_includes_api_key_in_url()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function GenerateAsync_includes_api_key_in_url() As Task
+  overload: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_includes_api_key_in_url*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_429_to_RateLimitExceededException
+  commentId: M:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_429_to_RateLimitExceededException
+  id: GenerateAsync_maps_429_to_RateLimitExceededException
+  parent: ImageGen.Tests.Unit.GeminiAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: GenerateAsync_maps_429_to_RateLimitExceededException()
+  nameWithType: GeminiAdapterTests.GenerateAsync_maps_429_to_RateLimitExceededException()
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_429_to_RateLimitExceededException()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerateAsync_maps_429_to_RateLimitExceededException
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 161
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task GenerateAsync_maps_429_to_RateLimitExceededException()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function GenerateAsync_maps_429_to_RateLimitExceededException() As Task
+  overload: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_429_to_RateLimitExceededException*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_wraps_empty_predictions_in_DomainException
+  commentId: M:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_wraps_empty_predictions_in_DomainException
+  id: GenerateAsync_wraps_empty_predictions_in_DomainException
+  parent: ImageGen.Tests.Unit.GeminiAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: GenerateAsync_wraps_empty_predictions_in_DomainException()
+  nameWithType: GeminiAdapterTests.GenerateAsync_wraps_empty_predictions_in_DomainException()
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_wraps_empty_predictions_in_DomainException()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerateAsync_wraps_empty_predictions_in_DomainException
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 171
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task GenerateAsync_wraps_empty_predictions_in_DomainException()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function GenerateAsync_wraps_empty_predictions_in_DomainException() As Task
+  overload: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_wraps_empty_predictions_in_DomainException*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GetUsageAsync_returns_null_credits_with_explanatory_note
+  commentId: M:ImageGen.Tests.Unit.GeminiAdapterTests.GetUsageAsync_returns_null_credits_with_explanatory_note
+  id: GetUsageAsync_returns_null_credits_with_explanatory_note
+  parent: ImageGen.Tests.Unit.GeminiAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: GetUsageAsync_returns_null_credits_with_explanatory_note()
+  nameWithType: GeminiAdapterTests.GetUsageAsync_returns_null_credits_with_explanatory_note()
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GetUsageAsync_returns_null_credits_with_explanatory_note()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GetUsageAsync_returns_null_credits_with_explanatory_note
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 184
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task GetUsageAsync_returns_null_credits_with_explanatory_note()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function GetUsageAsync_returns_null_credits_with_explanatory_note() As Task
+  overload: ImageGen.Tests.Unit.GeminiAdapterTests.GetUsageAsync_returns_null_credits_with_explanatory_note*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.Constructor_throws_when_GEMINI_API_KEY_is_missing
+  commentId: M:ImageGen.Tests.Unit.GeminiAdapterTests.Constructor_throws_when_GEMINI_API_KEY_is_missing
+  id: Constructor_throws_when_GEMINI_API_KEY_is_missing
+  parent: ImageGen.Tests.Unit.GeminiAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: Constructor_throws_when_GEMINI_API_KEY_is_missing()
+  nameWithType: GeminiAdapterTests.Constructor_throws_when_GEMINI_API_KEY_is_missing()
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.Constructor_throws_when_GEMINI_API_KEY_is_missing()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Constructor_throws_when_GEMINI_API_KEY_is_missing
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 197
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public void Constructor_throws_when_GEMINI_API_KEY_is_missing()
+    content.vb: >-
+      <Fact>
+
+      Public Sub Constructor_throws_when_GEMINI_API_KEY_is_missing()
+  overload: ImageGen.Tests.Unit.GeminiAdapterTests.Constructor_throws_when_GEMINI_API_KEY_is_missing*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.ProviderId_is_gemini
+  commentId: M:ImageGen.Tests.Unit.GeminiAdapterTests.ProviderId_is_gemini
+  id: ProviderId_is_gemini
+  parent: ImageGen.Tests.Unit.GeminiAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: ProviderId_is_gemini()
+  nameWithType: GeminiAdapterTests.ProviderId_is_gemini()
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.ProviderId_is_gemini()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: ProviderId_is_gemini
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 209
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public void ProviderId_is_gemini()
+    content.vb: >-
+      <Fact>
+
+      Public Sub ProviderId_is_gemini()
+  overload: ImageGen.Tests.Unit.GeminiAdapterTests.ProviderId_is_gemini*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.SupportedModels_is_not_empty
+  commentId: M:ImageGen.Tests.Unit.GeminiAdapterTests.SupportedModels_is_not_empty
+  id: SupportedModels_is_not_empty
+  parent: ImageGen.Tests.Unit.GeminiAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: SupportedModels_is_not_empty()
+  nameWithType: GeminiAdapterTests.SupportedModels_is_not_empty()
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.SupportedModels_is_not_empty()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: SupportedModels_is_not_empty
+    path: ImageGen.Tests/Unit/GeminiAdapterTests.cs
+    startLine: 217
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public void SupportedModels_is_not_empty()
+    content.vb: >-
+      <Fact>
+
+      Public Sub SupportedModels_is_not_empty()
+  overload: ImageGen.Tests.Unit.GeminiAdapterTests.SupportedModels_is_not_empty*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+references:
+- uid: ImageGen.Tests.Unit
+  commentId: N:ImageGen.Tests.Unit
+  href: ImageGen.html
+  name: ImageGen.Tests.Unit
+  nameWithType: ImageGen.Tests.Unit
+  fullName: ImageGen.Tests.Unit
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Tests
+    name: Tests
+    href: ImageGen.Tests.html
+  - name: .
+  - uid: ImageGen.Tests.Unit
+    name: Unit
+    href: ImageGen.Tests.Unit.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Tests
+    name: Tests
+    href: ImageGen.Tests.html
+  - name: .
+  - uid: ImageGen.Tests.Unit
+    name: Unit
+    href: ImageGen.Tests.Unit.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IDisposable
+  commentId: T:System.IDisposable
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.idisposable
+  name: IDisposable
+  nameWithType: IDisposable
+  fullName: System.IDisposable
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.Dispose*
+  commentId: Overload:ImageGen.Tests.Unit.GeminiAdapterTests.Dispose
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html#ImageGen_Tests_Unit_GeminiAdapterTests_Dispose
+  name: Dispose
+  nameWithType: GeminiAdapterTests.Dispose
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.Dispose
+- uid: System.IDisposable.Dispose
+  commentId: M:System.IDisposable.Dispose
+  parent: System.IDisposable
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.idisposable.dispose
+  name: Dispose()
+  nameWithType: IDisposable.Dispose()
+  fullName: System.IDisposable.Dispose()
+  spec.csharp:
+  - uid: System.IDisposable.Dispose
+    name: Dispose
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.idisposable.dispose
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.IDisposable.Dispose
+    name: Dispose
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.idisposable.dispose
+  - name: (
+  - name: )
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_decodes_base64_and_saves_file*
+  commentId: Overload:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_decodes_base64_and_saves_file
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html#ImageGen_Tests_Unit_GeminiAdapterTests_GenerateAsync_decodes_base64_and_saves_file
+  name: GenerateAsync_decodes_base64_and_saves_file
+  nameWithType: GeminiAdapterTests.GenerateAsync_decodes_base64_and_saves_file
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_decodes_base64_and_saves_file
+- uid: System.Threading.Tasks.Task
+  commentId: T:System.Threading.Tasks.Task
+  parent: System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task
+  name: Task
+  nameWithType: Task
+  fullName: System.Threading.Tasks.Task
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_uses_default_model_when_none_specified*
+  commentId: Overload:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_uses_default_model_when_none_specified
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html#ImageGen_Tests_Unit_GeminiAdapterTests_GenerateAsync_uses_default_model_when_none_specified
+  name: GenerateAsync_uses_default_model_when_none_specified
+  nameWithType: GeminiAdapterTests.GenerateAsync_uses_default_model_when_none_specified
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_uses_default_model_when_none_specified
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_sends_aspect_ratio_in_parameters*
+  commentId: Overload:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_sends_aspect_ratio_in_parameters
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html#ImageGen_Tests_Unit_GeminiAdapterTests_GenerateAsync_sends_aspect_ratio_in_parameters
+  name: GenerateAsync_sends_aspect_ratio_in_parameters
+  nameWithType: GeminiAdapterTests.GenerateAsync_sends_aspect_ratio_in_parameters
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_sends_aspect_ratio_in_parameters
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_unsupported_aspect_ratios*
+  commentId: Overload:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_unsupported_aspect_ratios
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html#ImageGen_Tests_Unit_GeminiAdapterTests_GenerateAsync_maps_unsupported_aspect_ratios_System_String_System_String_
+  name: GenerateAsync_maps_unsupported_aspect_ratios
+  nameWithType: GeminiAdapterTests.GenerateAsync_maps_unsupported_aspect_ratios
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_unsupported_aspect_ratios
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_includes_api_key_in_url*
+  commentId: Overload:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_includes_api_key_in_url
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html#ImageGen_Tests_Unit_GeminiAdapterTests_GenerateAsync_includes_api_key_in_url
+  name: GenerateAsync_includes_api_key_in_url
+  nameWithType: GeminiAdapterTests.GenerateAsync_includes_api_key_in_url
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_includes_api_key_in_url
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_429_to_RateLimitExceededException*
+  commentId: Overload:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_429_to_RateLimitExceededException
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html#ImageGen_Tests_Unit_GeminiAdapterTests_GenerateAsync_maps_429_to_RateLimitExceededException
+  name: GenerateAsync_maps_429_to_RateLimitExceededException
+  nameWithType: GeminiAdapterTests.GenerateAsync_maps_429_to_RateLimitExceededException
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_maps_429_to_RateLimitExceededException
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_wraps_empty_predictions_in_DomainException*
+  commentId: Overload:ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_wraps_empty_predictions_in_DomainException
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html#ImageGen_Tests_Unit_GeminiAdapterTests_GenerateAsync_wraps_empty_predictions_in_DomainException
+  name: GenerateAsync_wraps_empty_predictions_in_DomainException
+  nameWithType: GeminiAdapterTests.GenerateAsync_wraps_empty_predictions_in_DomainException
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GenerateAsync_wraps_empty_predictions_in_DomainException
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.GetUsageAsync_returns_null_credits_with_explanatory_note*
+  commentId: Overload:ImageGen.Tests.Unit.GeminiAdapterTests.GetUsageAsync_returns_null_credits_with_explanatory_note
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html#ImageGen_Tests_Unit_GeminiAdapterTests_GetUsageAsync_returns_null_credits_with_explanatory_note
+  name: GetUsageAsync_returns_null_credits_with_explanatory_note
+  nameWithType: GeminiAdapterTests.GetUsageAsync_returns_null_credits_with_explanatory_note
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.GetUsageAsync_returns_null_credits_with_explanatory_note
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.Constructor_throws_when_GEMINI_API_KEY_is_missing*
+  commentId: Overload:ImageGen.Tests.Unit.GeminiAdapterTests.Constructor_throws_when_GEMINI_API_KEY_is_missing
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html#ImageGen_Tests_Unit_GeminiAdapterTests_Constructor_throws_when_GEMINI_API_KEY_is_missing
+  name: Constructor_throws_when_GEMINI_API_KEY_is_missing
+  nameWithType: GeminiAdapterTests.Constructor_throws_when_GEMINI_API_KEY_is_missing
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.Constructor_throws_when_GEMINI_API_KEY_is_missing
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.ProviderId_is_gemini*
+  commentId: Overload:ImageGen.Tests.Unit.GeminiAdapterTests.ProviderId_is_gemini
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html#ImageGen_Tests_Unit_GeminiAdapterTests_ProviderId_is_gemini
+  name: ProviderId_is_gemini
+  nameWithType: GeminiAdapterTests.ProviderId_is_gemini
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.ProviderId_is_gemini
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests.SupportedModels_is_not_empty*
+  commentId: Overload:ImageGen.Tests.Unit.GeminiAdapterTests.SupportedModels_is_not_empty
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html#ImageGen_Tests_Unit_GeminiAdapterTests_SupportedModels_is_not_empty
+  name: SupportedModels_is_not_empty
+  nameWithType: GeminiAdapterTests.SupportedModels_is_not_empty
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests.SupportedModels_is_not_empty

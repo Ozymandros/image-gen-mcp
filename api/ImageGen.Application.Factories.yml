@@ -1,0 +1,54 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Application.Factories
+  commentId: N:ImageGen.Application.Factories
+  id: ImageGen.Application.Factories
+  children:
+  - ImageGen.Application.Factories.ProviderFactory
+  langs:
+  - csharp
+  - vb
+  name: ImageGen.Application.Factories
+  nameWithType: ImageGen.Application.Factories
+  fullName: ImageGen.Application.Factories
+  type: Namespace
+  assemblies:
+  - ImageGen.Application
+references:
+- uid: ImageGen.Application.Factories.ProviderFactory
+  commentId: T:ImageGen.Application.Factories.ProviderFactory
+  parent: ImageGen.Application.Factories
+  href: ImageGen.Application.Factories.ProviderFactory.html
+  name: ProviderFactory
+  nameWithType: ProviderFactory
+  fullName: ImageGen.Application.Factories.ProviderFactory
+- uid: ImageGen.Application.Factories
+  commentId: N:ImageGen.Application.Factories
+  href: ImageGen.html
+  name: ImageGen.Application.Factories
+  nameWithType: ImageGen.Application.Factories
+  fullName: ImageGen.Application.Factories
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.Factories
+    name: Factories
+    href: ImageGen.Application.Factories.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Application
+    name: Application
+    href: ImageGen.Application.html
+  - name: .
+  - uid: ImageGen.Application.Factories
+    name: Factories
+    href: ImageGen.Application.Factories.html

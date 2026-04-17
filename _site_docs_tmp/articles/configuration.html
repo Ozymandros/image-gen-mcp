@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Configuration | ImageGen MCP Server </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Configuration | ImageGen MCP Server ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="../toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/your-org/Mcp.Server.ImageGen/blob/main/Documentation/articles/configuration.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="ImageGen MCP Server">
+            ImageGen MCP Server
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="configuration">Configuration</h1>
+
+<p>All configuration is done through environment variables — no config files needed.</p>
+<h2 id="required-variables">Required Variables</h2>
+<h3 id="image_provider"><code>IMAGE_PROVIDER</code></h3>
+<p>Selects which backend to use. The server <strong>fails fast</strong> at startup if this is missing.</p>
+<table>
+<thead>
+<tr>
+<th>Value</th>
+<th>Backend</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>stability</code></td>
+<td>Stability AI (sd3-large, core, …)</td>
+</tr>
+<tr>
+<td><code>gemini</code></td>
+<td>Google Gemini Imagen 3</td>
+</tr>
+</tbody>
+</table>
+<h3 id="api-key-provider-dependent">API Key (provider-dependent)</h3>
+<table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>Variable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>stability</code></td>
+<td><code>STABILITY_API_KEY</code></td>
+</tr>
+<tr>
+<td><code>gemini</code></td>
+<td><code>GEMINI_API_KEY</code></td>
+</tr>
+</tbody>
+</table>
+<p>The server validates that the correct key is present for the selected provider at startup.</p>
+<h2 id="optional-variables">Optional Variables</h2>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>IMAGE_OUTPUT_DIR</code></td>
+<td><code>./generated-images</code></td>
+<td>Directory where generated images are saved</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example--powershell">Example — PowerShell</h2>
+<pre><code class="lang-powershell">$env:IMAGE_PROVIDER    = &quot;stability&quot;
+$env:STABILITY_API_KEY = &quot;sk-...&quot;
+$env:IMAGE_OUTPUT_DIR  = &quot;C:\Users\me\Pictures\ai-generated&quot;
+
+dotnet run --project ImageGen.McpHost
+</code></pre>
+<h2 id="example--claude-desktop-claude_desktop_configjson">Example — Claude Desktop <code>claude_desktop_config.json</code></h2>
+<pre><code class="lang-json">{
+  &quot;mcpServers&quot;: {
+    &quot;image-gen&quot;: {
+      &quot;command&quot;: &quot;dotnet&quot;,
+      &quot;args&quot;: [&quot;run&quot;, &quot;--project&quot;, &quot;C:\\path\\to\\ImageGen.McpHost&quot;, &quot;--no-build&quot;],
+      &quot;env&quot;: {
+        &quot;IMAGE_PROVIDER&quot;: &quot;stability&quot;,
+        &quot;STABILITY_API_KEY&quot;: &quot;sk-...&quot;,
+        &quot;IMAGE_OUTPUT_DIR&quot;: &quot;C:\\Users\\me\\Pictures\\ai-generated&quot;
+      }
+    }
+  }
+}
+</code></pre>
+<h2 id="example--docker">Example — Docker</h2>
+<pre><code class="lang-dockerfile">FROM mcr.microsoft.com/dotnet/runtime:10.0
+COPY publish/ app/
+ENV IMAGE_PROVIDER=gemini
+ENV GEMINI_API_KEY=...
+ENV IMAGE_OUTPUT_DIR=/output
+VOLUME /output
+ENTRYPOINT [&quot;dotnet&quot;, &quot;app/imagegen-mcp.dll&quot;]
+</code></pre>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/your-org/Mcp.Server.ImageGen/blob/main/Documentation/articles/configuration.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

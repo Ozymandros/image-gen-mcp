@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Application.Validation
+  commentId: N:ImageGen.Application.Validation
+  id: ImageGen.Application.Validation
+  children:
+  - ImageGen.Application.Validation.GenerationRequestValidator
+  langs:
+  - csharp
+  - vb
+  name: ImageGen.Application.Validation
+  nameWithType: ImageGen.Application.Validation
+  fullName: ImageGen.Application.Validation
+  type: Namespace
+  assemblies:
+  - ImageGen.Application
+references:
+- uid: ImageGen.Application.Validation.GenerationRequestValidator
+  commentId: T:ImageGen.Application.Validation.GenerationRequestValidator
+  href: ImageGen.Application.Validation.GenerationRequestValidator.html
+  name: GenerationRequestValidator
+  nameWithType: GenerationRequestValidator
+  fullName: ImageGen.Application.Validation.GenerationRequestValidator

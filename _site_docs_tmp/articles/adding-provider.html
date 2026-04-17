@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Adding a New Provider | ImageGen MCP Server </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Adding a New Provider | ImageGen MCP Server ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="../toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/your-org/Mcp.Server.ImageGen/blob/main/Documentation/articles/adding-provider.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="ImageGen MCP Server">
+            ImageGen MCP Server
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="adding-a-new-provider">Adding a New Provider</h1>
+
+<p>This guide shows how to add a third image generation backend (e.g. DALL-E 3) in four steps.
+No changes are needed to the Domain, Application, or McpHost projects.</p>
+<h2 id="step-1--implement-iimageprovider">Step 1 — Implement <code>IImageProvider</code></h2>
+<p>Create <code>ImageGen.Infrastructure/Adapters/DallEAdapter.cs</code>:</p>
+<pre><code class="lang-csharp">using ImageGen.Domain.Interfaces;
+using ImageGen.Domain.Models;
+using ImageGen.Infrastructure.Common;
+
+namespace ImageGen.Infrastructure.Adapters;
+
+public sealed class DallEAdapter : IImageProvider
+{
+    public string ProviderId  =&gt; &quot;dalle&quot;;
+    public string DisplayName =&gt; &quot;OpenAI DALL-E 3&quot;;
+    public IReadOnlyList&lt;string&gt; SupportedModels =&gt; [&quot;dall-e-3&quot;];
+
+    private readonly IHttpClientFactory _httpFactory;
+    private readonly string _apiKey;
+
+    public DallEAdapter(IHttpClientFactory httpFactory)
+    {
+        _httpFactory = httpFactory;
+        _apiKey = Environment.GetEnvironmentVariable(&quot;OPENAI_API_KEY&quot;)
+                  ?? throw new InvalidOperationException(&quot;OPENAI_API_KEY is not set.&quot;);
+    }
+
+    public async Task&lt;GeneratedImage&gt; GenerateAsync(GenerationRequest request, CancellationToken ct = default)
+    {
+        // ... call OpenAI Images API, download result, call ImageFileHelper.SaveAsync
+        throw new NotImplementedException();
+    }
+
+    public Task&lt;AccountBalance&gt; GetUsageAsync(CancellationToken ct = default)
+        =&gt; Task.FromResult(new AccountBalance(ProviderId, null, &quot;N/A&quot;,
+               &quot;OpenAI bills per image — no balance endpoint available.&quot;));
+}
+</code></pre>
+<h2 id="step-2--register-an-http-client">Step 2 — Register an HTTP client</h2>
+<p>In <code>ImageGen.Infrastructure/Http/HttpClientNames.cs</code> add:</p>
+<pre><code class="lang-csharp">public const string DallE = &quot;dalle&quot;;
+</code></pre>
+<p>In <code>DependencyInjection.cs</code> add the client and adapter:</p>
+<pre><code class="lang-csharp">services.AddHttpClient(HttpClientNames.DallE).AddStandardResilienceHandler(...);
+services.AddSingleton&lt;IImageProvider, DallEAdapter&gt;();
+</code></pre>
+<h2 id="step-3--validate-the-api-key-at-startup">Step 3 — Validate the API key at startup</h2>
+<p>In <code>ImageGen.McpHost/Program.cs</code> extend the <code>ValidateConfiguration</code> switch:</p>
+<pre><code class="lang-csharp">&quot;dalle&quot; =&gt; (&quot;OPENAI_API_KEY&quot;, &quot;your OpenAI API key&quot;),
+</code></pre>
+<h2 id="step-4--test">Step 4 — Test</h2>
+<p>Add <code>ImageGen.Tests/Unit/DallEAdapterTests.cs</code> following the same pattern as
+<code>StabilityAdapterTests.cs</code> and <code>GeminiAdapterTests.cs</code> — mock the HTTP handler,
+verify error mapping, and assert the file is saved correctly.</p>
+<p>That's it. Set <code>IMAGE_PROVIDER=dalle</code> and <code>OPENAI_API_KEY=sk-...</code> and restart the server.</p>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/your-org/Mcp.Server.ImageGen/blob/main/Documentation/articles/adding-provider.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

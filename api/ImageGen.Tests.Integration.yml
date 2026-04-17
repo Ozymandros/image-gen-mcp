@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Tests.Integration
+  commentId: N:ImageGen.Tests.Integration
+  id: ImageGen.Tests.Integration
+  children:
+  - ImageGen.Tests.Integration.ProviderFactoryTests
+  langs:
+  - csharp
+  - vb
+  name: ImageGen.Tests.Integration
+  nameWithType: ImageGen.Tests.Integration
+  fullName: ImageGen.Tests.Integration
+  type: Namespace
+  assemblies:
+  - ImageGen.Tests
+references:
+- uid: ImageGen.Tests.Integration.ProviderFactoryTests
+  commentId: T:ImageGen.Tests.Integration.ProviderFactoryTests
+  href: ImageGen.Tests.Integration.ProviderFactoryTests.html
+  name: ProviderFactoryTests
+  nameWithType: ProviderFactoryTests
+  fullName: ImageGen.Tests.Integration.ProviderFactoryTests

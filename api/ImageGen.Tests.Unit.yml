@@ -1,0 +1,51 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Tests.Unit
+  commentId: N:ImageGen.Tests.Unit
+  id: ImageGen.Tests.Unit
+  children:
+  - ImageGen.Tests.Unit.GeminiAdapterTests
+  - ImageGen.Tests.Unit.GenerateImageUseCaseTests
+  - ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  - ImageGen.Tests.Unit.ImageFileHelperTests
+  - ImageGen.Tests.Unit.StabilityAdapterTests
+  langs:
+  - csharp
+  - vb
+  name: ImageGen.Tests.Unit
+  nameWithType: ImageGen.Tests.Unit
+  fullName: ImageGen.Tests.Unit
+  type: Namespace
+  assemblies:
+  - ImageGen.Tests
+references:
+- uid: ImageGen.Tests.Unit.GeminiAdapterTests
+  commentId: T:ImageGen.Tests.Unit.GeminiAdapterTests
+  href: ImageGen.Tests.Unit.GeminiAdapterTests.html
+  name: GeminiAdapterTests
+  nameWithType: GeminiAdapterTests
+  fullName: ImageGen.Tests.Unit.GeminiAdapterTests
+- uid: ImageGen.Tests.Unit.GenerateImageUseCaseTests
+  commentId: T:ImageGen.Tests.Unit.GenerateImageUseCaseTests
+  href: ImageGen.Tests.Unit.GenerateImageUseCaseTests.html
+  name: GenerateImageUseCaseTests
+  nameWithType: GenerateImageUseCaseTests
+  fullName: ImageGen.Tests.Unit.GenerateImageUseCaseTests
+- uid: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  commentId: T:ImageGen.Tests.Unit.GenerationRequestValidatorTests
+  href: ImageGen.Tests.Unit.GenerationRequestValidatorTests.html
+  name: GenerationRequestValidatorTests
+  nameWithType: GenerationRequestValidatorTests
+  fullName: ImageGen.Tests.Unit.GenerationRequestValidatorTests
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests
+  commentId: T:ImageGen.Tests.Unit.ImageFileHelperTests
+  href: ImageGen.Tests.Unit.ImageFileHelperTests.html
+  name: ImageFileHelperTests
+  nameWithType: ImageFileHelperTests
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests
+- uid: ImageGen.Tests.Unit.StabilityAdapterTests
+  commentId: T:ImageGen.Tests.Unit.StabilityAdapterTests
+  href: ImageGen.Tests.Unit.StabilityAdapterTests.html
+  name: StabilityAdapterTests
+  nameWithType: StabilityAdapterTests
+  fullName: ImageGen.Tests.Unit.StabilityAdapterTests

@@ -1,0 +1,461 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Tests.Unit.GenerateImageUseCaseTests
+  commentId: T:ImageGen.Tests.Unit.GenerateImageUseCaseTests
+  id: GenerateImageUseCaseTests
+  parent: ImageGen.Tests.Unit
+  children:
+  - ImageGen.Tests.Unit.GenerateImageUseCaseTests.DomainException_from_provider_propagates_unchanged
+  - ImageGen.Tests.Unit.GenerateImageUseCaseTests.Invalid_request_throws_ValidationException_before_calling_provider
+  - ImageGen.Tests.Unit.GenerateImageUseCaseTests.Valid_request_delegates_to_provider
+  langs:
+  - csharp
+  - vb
+  name: GenerateImageUseCaseTests
+  nameWithType: GenerateImageUseCaseTests
+  fullName: ImageGen.Tests.Unit.GenerateImageUseCaseTests
+  type: Class
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerateImageUseCaseTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: GenerateImageUseCaseTests
+    path: ImageGen.Tests/Unit/GenerateImageUseCaseTests.cs
+    startLine: 6
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: public sealed class GenerateImageUseCaseTests
+    content.vb: Public NotInheritable Class GenerateImageUseCaseTests
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: ImageGen.Tests.Unit.GenerateImageUseCaseTests.Valid_request_delegates_to_provider
+  commentId: M:ImageGen.Tests.Unit.GenerateImageUseCaseTests.Valid_request_delegates_to_provider
+  id: Valid_request_delegates_to_provider
+  parent: ImageGen.Tests.Unit.GenerateImageUseCaseTests
+  langs:
+  - csharp
+  - vb
+  name: Valid_request_delegates_to_provider()
+  nameWithType: GenerateImageUseCaseTests.Valid_request_delegates_to_provider()
+  fullName: ImageGen.Tests.Unit.GenerateImageUseCaseTests.Valid_request_delegates_to_provider()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerateImageUseCaseTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Valid_request_delegates_to_provider
+    path: ImageGen.Tests/Unit/GenerateImageUseCaseTests.cs
+    startLine: 32
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Valid_request_delegates_to_provider()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Valid_request_delegates_to_provider() As Task
+  overload: ImageGen.Tests.Unit.GenerateImageUseCaseTests.Valid_request_delegates_to_provider*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GenerateImageUseCaseTests.Invalid_request_throws_ValidationException_before_calling_provider
+  commentId: M:ImageGen.Tests.Unit.GenerateImageUseCaseTests.Invalid_request_throws_ValidationException_before_calling_provider
+  id: Invalid_request_throws_ValidationException_before_calling_provider
+  parent: ImageGen.Tests.Unit.GenerateImageUseCaseTests
+  langs:
+  - csharp
+  - vb
+  name: Invalid_request_throws_ValidationException_before_calling_provider()
+  nameWithType: GenerateImageUseCaseTests.Invalid_request_throws_ValidationException_before_calling_provider()
+  fullName: ImageGen.Tests.Unit.GenerateImageUseCaseTests.Invalid_request_throws_ValidationException_before_calling_provider()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerateImageUseCaseTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Invalid_request_throws_ValidationException_before_calling_provider
+    path: ImageGen.Tests/Unit/GenerateImageUseCaseTests.cs
+    startLine: 47
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Invalid_request_throws_ValidationException_before_calling_provider()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Invalid_request_throws_ValidationException_before_calling_provider() As Task
+  overload: ImageGen.Tests.Unit.GenerateImageUseCaseTests.Invalid_request_throws_ValidationException_before_calling_provider*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.GenerateImageUseCaseTests.DomainException_from_provider_propagates_unchanged
+  commentId: M:ImageGen.Tests.Unit.GenerateImageUseCaseTests.DomainException_from_provider_propagates_unchanged
+  id: DomainException_from_provider_propagates_unchanged
+  parent: ImageGen.Tests.Unit.GenerateImageUseCaseTests
+  langs:
+  - csharp
+  - vb
+  name: DomainException_from_provider_propagates_unchanged()
+  nameWithType: GenerateImageUseCaseTests.DomainException_from_provider_propagates_unchanged()
+  fullName: ImageGen.Tests.Unit.GenerateImageUseCaseTests.DomainException_from_provider_propagates_unchanged()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/GenerateImageUseCaseTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: DomainException_from_provider_propagates_unchanged
+    path: ImageGen.Tests/Unit/GenerateImageUseCaseTests.cs
+    startLine: 59
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task DomainException_from_provider_propagates_unchanged()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function DomainException_from_provider_propagates_unchanged() As Task
+  overload: ImageGen.Tests.Unit.GenerateImageUseCaseTests.DomainException_from_provider_propagates_unchanged*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+references:
+- uid: ImageGen.Tests.Unit
+  commentId: N:ImageGen.Tests.Unit
+  href: ImageGen.html
+  name: ImageGen.Tests.Unit
+  nameWithType: ImageGen.Tests.Unit
+  fullName: ImageGen.Tests.Unit
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Tests
+    name: Tests
+    href: ImageGen.Tests.html
+  - name: .
+  - uid: ImageGen.Tests.Unit
+    name: Unit
+    href: ImageGen.Tests.Unit.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Tests
+    name: Tests
+    href: ImageGen.Tests.html
+  - name: .
+  - uid: ImageGen.Tests.Unit
+    name: Unit
+    href: ImageGen.Tests.Unit.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: ImageGen.Tests.Unit.GenerateImageUseCaseTests.Valid_request_delegates_to_provider*
+  commentId: Overload:ImageGen.Tests.Unit.GenerateImageUseCaseTests.Valid_request_delegates_to_provider
+  href: ImageGen.Tests.Unit.GenerateImageUseCaseTests.html#ImageGen_Tests_Unit_GenerateImageUseCaseTests_Valid_request_delegates_to_provider
+  name: Valid_request_delegates_to_provider
+  nameWithType: GenerateImageUseCaseTests.Valid_request_delegates_to_provider
+  fullName: ImageGen.Tests.Unit.GenerateImageUseCaseTests.Valid_request_delegates_to_provider
+- uid: System.Threading.Tasks.Task
+  commentId: T:System.Threading.Tasks.Task
+  parent: System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task
+  name: Task
+  nameWithType: Task
+  fullName: System.Threading.Tasks.Task
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: ImageGen.Tests.Unit.GenerateImageUseCaseTests.Invalid_request_throws_ValidationException_before_calling_provider*
+  commentId: Overload:ImageGen.Tests.Unit.GenerateImageUseCaseTests.Invalid_request_throws_ValidationException_before_calling_provider
+  href: ImageGen.Tests.Unit.GenerateImageUseCaseTests.html#ImageGen_Tests_Unit_GenerateImageUseCaseTests_Invalid_request_throws_ValidationException_before_calling_provider
+  name: Invalid_request_throws_ValidationException_before_calling_provider
+  nameWithType: GenerateImageUseCaseTests.Invalid_request_throws_ValidationException_before_calling_provider
+  fullName: ImageGen.Tests.Unit.GenerateImageUseCaseTests.Invalid_request_throws_ValidationException_before_calling_provider
+- uid: ImageGen.Tests.Unit.GenerateImageUseCaseTests.DomainException_from_provider_propagates_unchanged*
+  commentId: Overload:ImageGen.Tests.Unit.GenerateImageUseCaseTests.DomainException_from_provider_propagates_unchanged
+  href: ImageGen.Tests.Unit.GenerateImageUseCaseTests.html#ImageGen_Tests_Unit_GenerateImageUseCaseTests_DomainException_from_provider_propagates_unchanged
+  name: DomainException_from_provider_propagates_unchanged
+  nameWithType: GenerateImageUseCaseTests.DomainException_from_provider_propagates_unchanged
+  fullName: ImageGen.Tests.Unit.GenerateImageUseCaseTests.DomainException_from_provider_propagates_unchanged

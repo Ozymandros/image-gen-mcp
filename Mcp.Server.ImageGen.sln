@@ -1,0 +1,54 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Documentation", "Documentation\Documentation.csproj", "{98426E0F-B807-B916-F73B-2FDE25FA81C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageGen.Application", "ImageGen.Application\ImageGen.Application.csproj", "{7321B0F3-0DE9-DE66-5CF9-0E7702A38F4B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageGen.Domain", "ImageGen.Domain\ImageGen.Domain.csproj", "{74F0EFB1-A88D-D9E8-2216-DFFF8658F92F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageGen.Infrastructure", "ImageGen.Infrastructure\ImageGen.Infrastructure.csproj", "{174F50EA-2010-F7A9-D999-7E68EF97D0E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageGen.McpHost", "ImageGen.McpHost\ImageGen.McpHost.csproj", "{213D5B98-4EA8-3B2D-6A66-95D567355E41}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageGen.Tests", "ImageGen.Tests\ImageGen.Tests.csproj", "{CB2A5DD7-56A9-D956-E4C5-177AE05CAC8F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{98426E0F-B807-B916-F73B-2FDE25FA81C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98426E0F-B807-B916-F73B-2FDE25FA81C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98426E0F-B807-B916-F73B-2FDE25FA81C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98426E0F-B807-B916-F73B-2FDE25FA81C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7321B0F3-0DE9-DE66-5CF9-0E7702A38F4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7321B0F3-0DE9-DE66-5CF9-0E7702A38F4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7321B0F3-0DE9-DE66-5CF9-0E7702A38F4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7321B0F3-0DE9-DE66-5CF9-0E7702A38F4B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{74F0EFB1-A88D-D9E8-2216-DFFF8658F92F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74F0EFB1-A88D-D9E8-2216-DFFF8658F92F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74F0EFB1-A88D-D9E8-2216-DFFF8658F92F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74F0EFB1-A88D-D9E8-2216-DFFF8658F92F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{174F50EA-2010-F7A9-D999-7E68EF97D0E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{174F50EA-2010-F7A9-D999-7E68EF97D0E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{174F50EA-2010-F7A9-D999-7E68EF97D0E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{174F50EA-2010-F7A9-D999-7E68EF97D0E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{213D5B98-4EA8-3B2D-6A66-95D567355E41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{213D5B98-4EA8-3B2D-6A66-95D567355E41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{213D5B98-4EA8-3B2D-6A66-95D567355E41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{213D5B98-4EA8-3B2D-6A66-95D567355E41}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CB2A5DD7-56A9-D956-E4C5-177AE05CAC8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CB2A5DD7-56A9-D956-E4C5-177AE05CAC8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CB2A5DD7-56A9-D956-E4C5-177AE05CAC8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CB2A5DD7-56A9-D956-E4C5-177AE05CAC8F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4815490F-8C7C-4E92-B144-4517203F4FE0}
+	EndGlobalSection
+EndGlobal

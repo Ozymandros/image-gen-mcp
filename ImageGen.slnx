@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ImageGen.Domain/ImageGen.Domain.csproj" />
+  <Project Path="ImageGen.Application/ImageGen.Application.csproj" />
+  <Project Path="ImageGen.Infrastructure/ImageGen.Infrastructure.csproj" />
+  <Project Path="ImageGen.McpHost/ImageGen.McpHost.csproj" />
+  <Project Path="ImageGen.Tests/ImageGen.Tests.csproj" />
+  <Project Path="Documentation/Documentation.csproj" />
+</Solution>

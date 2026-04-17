@@ -1,0 +1,755 @@
+### YamlMime:ManagedReference
+items:
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests
+  commentId: T:ImageGen.Tests.Unit.ImageFileHelperTests
+  id: ImageFileHelperTests
+  parent: ImageGen.Tests.Unit
+  children:
+  - ImageGen.Tests.Unit.ImageFileHelperTests.Creates_output_directory_if_it_does_not_exist
+  - ImageGen.Tests.Unit.ImageFileHelperTests.Dispose
+  - ImageGen.Tests.Unit.ImageFileHelperTests.File_contains_exactly_the_bytes_provided
+  - ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_provider_id
+  - ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_seed_when_provided
+  - ImageGen.Tests.Unit.ImageFileHelperTests.Filename_does_not_contain_seed_marker_when_seed_is_null
+  - ImageGen.Tests.Unit.ImageFileHelperTests.Filename_uses_requested_format_as_extension
+  - ImageGen.Tests.Unit.ImageFileHelperTests.Returns_absolute_path_to_saved_file
+  - ImageGen.Tests.Unit.ImageFileHelperTests.Two_consecutive_saves_produce_distinct_filenames
+  langs:
+  - csharp
+  - vb
+  name: ImageFileHelperTests
+  nameWithType: ImageFileHelperTests
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests
+  type: Class
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: ImageFileHelperTests
+    path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+    startLine: 4
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: 'public sealed class ImageFileHelperTests : IDisposable'
+    content.vb: Public NotInheritable Class ImageFileHelperTests Implements IDisposable
+  inheritance:
+  - System.Object
+  implements:
+  - System.IDisposable
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Dispose
+  commentId: M:ImageGen.Tests.Unit.ImageFileHelperTests.Dispose
+  id: Dispose
+  parent: ImageGen.Tests.Unit.ImageFileHelperTests
+  langs:
+  - csharp
+  - vb
+  name: Dispose()
+  nameWithType: ImageFileHelperTests.Dispose()
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Dispose()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Dispose
+    path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+    startLine: 8
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  summary: Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
+  example: []
+  syntax:
+    content: public void Dispose()
+    content.vb: Public Sub Dispose()
+  overload: ImageGen.Tests.Unit.ImageFileHelperTests.Dispose*
+  implements:
+  - System.IDisposable.Dispose
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Creates_output_directory_if_it_does_not_exist
+  commentId: M:ImageGen.Tests.Unit.ImageFileHelperTests.Creates_output_directory_if_it_does_not_exist
+  id: Creates_output_directory_if_it_does_not_exist
+  parent: ImageGen.Tests.Unit.ImageFileHelperTests
+  langs:
+  - csharp
+  - vb
+  name: Creates_output_directory_if_it_does_not_exist()
+  nameWithType: ImageFileHelperTests.Creates_output_directory_if_it_does_not_exist()
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Creates_output_directory_if_it_does_not_exist()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Creates_output_directory_if_it_does_not_exist
+    path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+    startLine: 14
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Creates_output_directory_if_it_does_not_exist()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Creates_output_directory_if_it_does_not_exist() As Task
+  overload: ImageGen.Tests.Unit.ImageFileHelperTests.Creates_output_directory_if_it_does_not_exist*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Returns_absolute_path_to_saved_file
+  commentId: M:ImageGen.Tests.Unit.ImageFileHelperTests.Returns_absolute_path_to_saved_file
+  id: Returns_absolute_path_to_saved_file
+  parent: ImageGen.Tests.Unit.ImageFileHelperTests
+  langs:
+  - csharp
+  - vb
+  name: Returns_absolute_path_to_saved_file()
+  nameWithType: ImageFileHelperTests.Returns_absolute_path_to_saved_file()
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Returns_absolute_path_to_saved_file()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Returns_absolute_path_to_saved_file
+    path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+    startLine: 26
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Returns_absolute_path_to_saved_file()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Returns_absolute_path_to_saved_file() As Task
+  overload: ImageGen.Tests.Unit.ImageFileHelperTests.Returns_absolute_path_to_saved_file*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.File_contains_exactly_the_bytes_provided
+  commentId: M:ImageGen.Tests.Unit.ImageFileHelperTests.File_contains_exactly_the_bytes_provided
+  id: File_contains_exactly_the_bytes_provided
+  parent: ImageGen.Tests.Unit.ImageFileHelperTests
+  langs:
+  - csharp
+  - vb
+  name: File_contains_exactly_the_bytes_provided()
+  nameWithType: ImageFileHelperTests.File_contains_exactly_the_bytes_provided()
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.File_contains_exactly_the_bytes_provided()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: File_contains_exactly_the_bytes_provided
+    path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+    startLine: 36
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task File_contains_exactly_the_bytes_provided()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function File_contains_exactly_the_bytes_provided() As Task
+  overload: ImageGen.Tests.Unit.ImageFileHelperTests.File_contains_exactly_the_bytes_provided*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_provider_id
+  commentId: M:ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_provider_id
+  id: Filename_contains_provider_id
+  parent: ImageGen.Tests.Unit.ImageFileHelperTests
+  langs:
+  - csharp
+  - vb
+  name: Filename_contains_provider_id()
+  nameWithType: ImageFileHelperTests.Filename_contains_provider_id()
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_provider_id()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Filename_contains_provider_id
+    path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+    startLine: 46
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Filename_contains_provider_id()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Filename_contains_provider_id() As Task
+  overload: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_provider_id*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_seed_when_provided
+  commentId: M:ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_seed_when_provided
+  id: Filename_contains_seed_when_provided
+  parent: ImageGen.Tests.Unit.ImageFileHelperTests
+  langs:
+  - csharp
+  - vb
+  name: Filename_contains_seed_when_provided()
+  nameWithType: ImageFileHelperTests.Filename_contains_seed_when_provided()
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_seed_when_provided()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Filename_contains_seed_when_provided
+    path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+    startLine: 53
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Filename_contains_seed_when_provided()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Filename_contains_seed_when_provided() As Task
+  overload: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_seed_when_provided*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_does_not_contain_seed_marker_when_seed_is_null
+  commentId: M:ImageGen.Tests.Unit.ImageFileHelperTests.Filename_does_not_contain_seed_marker_when_seed_is_null
+  id: Filename_does_not_contain_seed_marker_when_seed_is_null
+  parent: ImageGen.Tests.Unit.ImageFileHelperTests
+  langs:
+  - csharp
+  - vb
+  name: Filename_does_not_contain_seed_marker_when_seed_is_null()
+  nameWithType: ImageFileHelperTests.Filename_does_not_contain_seed_marker_when_seed_is_null()
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_does_not_contain_seed_marker_when_seed_is_null()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Filename_does_not_contain_seed_marker_when_seed_is_null
+    path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+    startLine: 60
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Filename_does_not_contain_seed_marker_when_seed_is_null()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Filename_does_not_contain_seed_marker_when_seed_is_null() As Task
+  overload: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_does_not_contain_seed_marker_when_seed_is_null*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_uses_requested_format_as_extension
+  commentId: M:ImageGen.Tests.Unit.ImageFileHelperTests.Filename_uses_requested_format_as_extension
+  id: Filename_uses_requested_format_as_extension
+  parent: ImageGen.Tests.Unit.ImageFileHelperTests
+  langs:
+  - csharp
+  - vb
+  name: Filename_uses_requested_format_as_extension()
+  nameWithType: ImageFileHelperTests.Filename_uses_requested_format_as_extension()
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_uses_requested_format_as_extension()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Filename_uses_requested_format_as_extension
+    path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+    startLine: 67
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Filename_uses_requested_format_as_extension()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Filename_uses_requested_format_as_extension() As Task
+  overload: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_uses_requested_format_as_extension*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Two_consecutive_saves_produce_distinct_filenames
+  commentId: M:ImageGen.Tests.Unit.ImageFileHelperTests.Two_consecutive_saves_produce_distinct_filenames
+  id: Two_consecutive_saves_produce_distinct_filenames
+  parent: ImageGen.Tests.Unit.ImageFileHelperTests
+  langs:
+  - csharp
+  - vb
+  name: Two_consecutive_saves_produce_distinct_filenames()
+  nameWithType: ImageFileHelperTests.Two_consecutive_saves_produce_distinct_filenames()
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Two_consecutive_saves_produce_distinct_filenames()
+  type: Method
+  source:
+    remote:
+      path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+      branch: master
+      repo: https://github.com/Ozymandros/GD_MCP-Server.git
+    id: Two_consecutive_saves_produce_distinct_filenames
+    path: ImageGen.Tests/Unit/ImageFileHelperTests.cs
+    startLine: 74
+  assemblies:
+  - ImageGen.Tests
+  namespace: ImageGen.Tests.Unit
+  syntax:
+    content: >-
+      [Fact]
+
+      public Task Two_consecutive_saves_produce_distinct_filenames()
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: >-
+      <Fact>
+
+      Public Function Two_consecutive_saves_produce_distinct_filenames() As Task
+  overload: ImageGen.Tests.Unit.ImageFileHelperTests.Two_consecutive_saves_produce_distinct_filenames*
+  attributes:
+  - type: Xunit.FactAttribute
+    ctor: Xunit.FactAttribute.#ctor
+    arguments: []
+references:
+- uid: ImageGen.Tests.Unit
+  commentId: N:ImageGen.Tests.Unit
+  href: ImageGen.html
+  name: ImageGen.Tests.Unit
+  nameWithType: ImageGen.Tests.Unit
+  fullName: ImageGen.Tests.Unit
+  spec.csharp:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Tests
+    name: Tests
+    href: ImageGen.Tests.html
+  - name: .
+  - uid: ImageGen.Tests.Unit
+    name: Unit
+    href: ImageGen.Tests.Unit.html
+  spec.vb:
+  - uid: ImageGen
+    name: ImageGen
+    href: ImageGen.html
+  - name: .
+  - uid: ImageGen.Tests
+    name: Tests
+    href: ImageGen.Tests.html
+  - name: .
+  - uid: ImageGen.Tests.Unit
+    name: Unit
+    href: ImageGen.Tests.Unit.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IDisposable
+  commentId: T:System.IDisposable
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.idisposable
+  name: IDisposable
+  nameWithType: IDisposable
+  fullName: System.IDisposable
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Dispose*
+  commentId: Overload:ImageGen.Tests.Unit.ImageFileHelperTests.Dispose
+  href: ImageGen.Tests.Unit.ImageFileHelperTests.html#ImageGen_Tests_Unit_ImageFileHelperTests_Dispose
+  name: Dispose
+  nameWithType: ImageFileHelperTests.Dispose
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Dispose
+- uid: System.IDisposable.Dispose
+  commentId: M:System.IDisposable.Dispose
+  parent: System.IDisposable
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.idisposable.dispose
+  name: Dispose()
+  nameWithType: IDisposable.Dispose()
+  fullName: System.IDisposable.Dispose()
+  spec.csharp:
+  - uid: System.IDisposable.Dispose
+    name: Dispose
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.idisposable.dispose
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.IDisposable.Dispose
+    name: Dispose
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.idisposable.dispose
+  - name: (
+  - name: )
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Creates_output_directory_if_it_does_not_exist*
+  commentId: Overload:ImageGen.Tests.Unit.ImageFileHelperTests.Creates_output_directory_if_it_does_not_exist
+  href: ImageGen.Tests.Unit.ImageFileHelperTests.html#ImageGen_Tests_Unit_ImageFileHelperTests_Creates_output_directory_if_it_does_not_exist
+  name: Creates_output_directory_if_it_does_not_exist
+  nameWithType: ImageFileHelperTests.Creates_output_directory_if_it_does_not_exist
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Creates_output_directory_if_it_does_not_exist
+- uid: System.Threading.Tasks.Task
+  commentId: T:System.Threading.Tasks.Task
+  parent: System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task
+  name: Task
+  nameWithType: Task
+  fullName: System.Threading.Tasks.Task
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Returns_absolute_path_to_saved_file*
+  commentId: Overload:ImageGen.Tests.Unit.ImageFileHelperTests.Returns_absolute_path_to_saved_file
+  href: ImageGen.Tests.Unit.ImageFileHelperTests.html#ImageGen_Tests_Unit_ImageFileHelperTests_Returns_absolute_path_to_saved_file
+  name: Returns_absolute_path_to_saved_file
+  nameWithType: ImageFileHelperTests.Returns_absolute_path_to_saved_file
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Returns_absolute_path_to_saved_file
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.File_contains_exactly_the_bytes_provided*
+  commentId: Overload:ImageGen.Tests.Unit.ImageFileHelperTests.File_contains_exactly_the_bytes_provided
+  href: ImageGen.Tests.Unit.ImageFileHelperTests.html#ImageGen_Tests_Unit_ImageFileHelperTests_File_contains_exactly_the_bytes_provided
+  name: File_contains_exactly_the_bytes_provided
+  nameWithType: ImageFileHelperTests.File_contains_exactly_the_bytes_provided
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.File_contains_exactly_the_bytes_provided
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_provider_id*
+  commentId: Overload:ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_provider_id
+  href: ImageGen.Tests.Unit.ImageFileHelperTests.html#ImageGen_Tests_Unit_ImageFileHelperTests_Filename_contains_provider_id
+  name: Filename_contains_provider_id
+  nameWithType: ImageFileHelperTests.Filename_contains_provider_id
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_provider_id
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_seed_when_provided*
+  commentId: Overload:ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_seed_when_provided
+  href: ImageGen.Tests.Unit.ImageFileHelperTests.html#ImageGen_Tests_Unit_ImageFileHelperTests_Filename_contains_seed_when_provided
+  name: Filename_contains_seed_when_provided
+  nameWithType: ImageFileHelperTests.Filename_contains_seed_when_provided
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_contains_seed_when_provided
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_does_not_contain_seed_marker_when_seed_is_null*
+  commentId: Overload:ImageGen.Tests.Unit.ImageFileHelperTests.Filename_does_not_contain_seed_marker_when_seed_is_null
+  href: ImageGen.Tests.Unit.ImageFileHelperTests.html#ImageGen_Tests_Unit_ImageFileHelperTests_Filename_does_not_contain_seed_marker_when_seed_is_null
+  name: Filename_does_not_contain_seed_marker_when_seed_is_null
+  nameWithType: ImageFileHelperTests.Filename_does_not_contain_seed_marker_when_seed_is_null
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_does_not_contain_seed_marker_when_seed_is_null
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_uses_requested_format_as_extension*
+  commentId: Overload:ImageGen.Tests.Unit.ImageFileHelperTests.Filename_uses_requested_format_as_extension
+  href: ImageGen.Tests.Unit.ImageFileHelperTests.html#ImageGen_Tests_Unit_ImageFileHelperTests_Filename_uses_requested_format_as_extension
+  name: Filename_uses_requested_format_as_extension
+  nameWithType: ImageFileHelperTests.Filename_uses_requested_format_as_extension
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Filename_uses_requested_format_as_extension
+- uid: ImageGen.Tests.Unit.ImageFileHelperTests.Two_consecutive_saves_produce_distinct_filenames*
+  commentId: Overload:ImageGen.Tests.Unit.ImageFileHelperTests.Two_consecutive_saves_produce_distinct_filenames
+  href: ImageGen.Tests.Unit.ImageFileHelperTests.html#ImageGen_Tests_Unit_ImageFileHelperTests_Two_consecutive_saves_produce_distinct_filenames
+  name: Two_consecutive_saves_produce_distinct_filenames
+  nameWithType: ImageFileHelperTests.Two_consecutive_saves_produce_distinct_filenames
+  fullName: ImageGen.Tests.Unit.ImageFileHelperTests.Two_consecutive_saves_produce_distinct_filenames

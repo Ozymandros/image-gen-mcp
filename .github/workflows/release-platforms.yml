@@ -21,16 +21,16 @@ jobs:
           dotnet-version: 10.0.x
 
       - name: Restore
-        run: dotnet restore GodotMCP.slnx
+        run: dotnet restore ImageGen.slnx
 
       - name: Format (verify)
-        run: dotnet format GodotMCP.slnx --verify-no-changes --no-restore
+        run: dotnet format ImageGen.slnx --verify-no-changes --no-restore
 
       - name: Build (analyzers)
-        run: dotnet build GodotMCP.slnx -c Release --no-restore -p:RunAnalyzers=true -p:EnforceCodeStyleInBuild=true -warnaserror
+        run: dotnet build ImageGen.slnx -c Release --no-restore -p:RunAnalyzers=true -p:EnforceCodeStyleInBuild=true -warnaserror
 
       - name: Test
-        run: dotnet test GodotMCP.slnx -c Release --no-build
+        run: dotnet test ImageGen.slnx -c Release --no-build
 
   build-and-upload:
     needs: quality-gate
@@ -62,7 +62,7 @@ jobs:
       - name: Publish self-contained single-file
         run: |
           echo "Publishing for ${{ matrix.rid }}"
-          dotnet publish GodotMCP.Server/GodotMCP.Server.csproj -c Release -r ${{ matrix.rid }} -p:PublishSingleFile=true -p:SelfContained=true -o ./out/${{ matrix.rid }}
+          dotnet publish ImageGen.McpHost/ImageGen.McpHost.csproj -c Release -r ${{ matrix.rid }} -p:PublishSingleFile=true -p:SelfContained=true -o ./out/${{ matrix.rid }}
 
       - name: Package artifact (non-Windows)
         if: runner.os != 'Windows'
@@ -70,7 +70,7 @@ jobs:
           mkdir -p dist
           RID=${{ matrix.rid }}
           cd out/${RID}
-          zip -r "${{ github.workspace }}/dist/godot-mcp-${RID}.zip" .
+          zip -r "${{ github.workspace }}/dist/imagegen-mcp-${RID}.zip" .
         shell: bash
 
       - name: Package artifact (Windows)
@@ -78,15 +78,15 @@ jobs:
         run: |
           $RID = "${{ matrix.rid }}"
           New-Item -ItemType Directory -Force -Path dist | Out-Null
-          Compress-Archive -Path "out\$RID\*" -DestinationPath "${{ github.workspace }}\dist\godot-mcp-$RID.zip" -Force
+          Compress-Archive -Path "out\$RID\*" -DestinationPath "${{ github.workspace }}\dist\imagegen-mcp-$RID.zip" -Force
         shell: pwsh
 
       - name: Upload release asset
         uses: actions/upload-release-asset@v1
         with:
           upload_url: ${{ github.event.release.upload_url }}
-          asset_path: ${{ github.workspace }}/dist/godot-mcp-${{ matrix.rid }}.zip
-          asset_name: godot-mcp-${{ matrix.rid }}.zip
+          asset_path: ${{ github.workspace }}/dist/imagegen-mcp-${{ matrix.rid }}.zip
+          asset_name: imagegen-mcp-${{ matrix.rid }}.zip
           asset_content_type: application/zip
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

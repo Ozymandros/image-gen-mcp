@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Testing Guide | ImageGen MCP Server </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Testing Guide | ImageGen MCP Server ">
+      
+      
+      <link rel="icon" href="favicon.ico">
+      <link rel="stylesheet" href="public/docfx.min.css">
+      <link rel="stylesheet" href="public/main.css">
+      <meta name="docfx:navrel" content="toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/your-org/Mcp.Server.ImageGen/blob/main/docs/testing-guide.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="index.html">
+            <img id="logo" class="svg" src="images/logo.svg" alt="ImageGen MCP Server">
+            ImageGen MCP Server
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="testing-guide">Testing Guide</h1>
+
+<h2 id="run-all-tests">Run All Tests</h2>
+<pre><code class="lang-powershell">dotnet test ImageGen.slnx -c Release
+</code></pre>
+<h2 id="coverage-focus">Coverage Focus</h2>
+<ul>
+<li><code>GenerationRequestValidator</code> — prompt length, aspect ratio enum, step range, seed non-negative.</li>
+<li><code>StabilityAdapter</code> — endpoint routing (sd3 vs core), seed pass-through, error mapping (429, 402, 5xx), credits parsing.</li>
+<li><code>GeminiAdapter</code> — aspect ratio fallback mapping, base64 decode + file save, error handling.</li>
+<li><code>ImageFileHelper</code> — filename format, directory creation, byte fidelity.</li>
+<li><code>GenerateImageUseCase</code> — validation rejection before HTTP, result delegation.</li>
+<li><code>ProviderFactory</code> — env var case-insensitivity, unknown provider error, missing key error.</li>
+</ul>
+<h2 id="test-infrastructure">Test Infrastructure</h2>
+<p>All HTTP responses are intercepted by <code>FakeHttpMessageHandler</code> — no real network calls are made. Use the factory methods:</p>
+<ul>
+<li><code>FakeHttpMessageHandler.Json(body, status)</code> — returns a JSON string response.</li>
+<li><code>FakeHttpMessageHandler.Bytes(bytes, status)</code> — returns raw bytes (for image responses).</li>
+<li><code>FakeHttpMessageHandler.Error(status, body)</code> — returns an error response.</li>
+</ul>
+<p><code>HttpClientFactoryHelper.Create(handler)</code> wraps the handler in an <code>IHttpClientFactory</code> via NSubstitute.</p>
+<h2 id="adding-tests">Adding Tests</h2>
+<p>Place new test classes under:</p>
+<ul>
+<li><code>ImageGen.Tests/Unit/</code> — for isolated unit tests (validators, adapters, use cases, helpers).</li>
+<li><code>ImageGen.Tests/Integration/</code> — for tests that wire up multiple components (ProviderFactory, DI).</li>
+</ul>
+<p>Never hit the real Stability AI or Gemini APIs from tests.</p>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/your-org/Mcp.Server.ImageGen/blob/main/docs/testing-guide.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

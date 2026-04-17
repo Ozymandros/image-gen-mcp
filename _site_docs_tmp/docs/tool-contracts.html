@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>MCP Tool Contracts | ImageGen MCP Server </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="MCP Tool Contracts | ImageGen MCP Server ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/your-org/Mcp.Server.ImageGen/blob/main/docs/tool-contracts.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="ImageGen MCP Server">
+            ImageGen MCP Server
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="mcp-tool-contracts">MCP Tool Contracts</h1>
+
+<p>The ImageGen MCP Server exposes three tools, all defined as static methods in <code>ImageGen.Application/Tools/ImageGenTools.cs</code> and decorated with <code>[McpServerTool]</code> and <code>[Description]</code>.</p>
+<h2 id="image_gen_generate"><code>image_gen_generate</code></h2>
+<p>Generates an image from a text prompt using the active provider and saves it to disk.</p>
+<p><strong>Parameters</strong></p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Default</th>
+<th>Constraints</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>prompt</code></td>
+<td>string</td>
+<td>✅</td>
+<td>—</td>
+<td>1–2000 characters</td>
+</tr>
+<tr>
+<td><code>aspect_ratio</code></td>
+<td>string</td>
+<td></td>
+<td><code>&quot;1:1&quot;</code></td>
+<td>One of: <code>1:1</code>, <code>16:9</code>, <code>9:16</code>, <code>4:3</code>, <code>3:4</code>, <code>2:3</code>, <code>3:2</code>, <code>21:9</code>, <code>9:21</code>, <code>4:5</code>, <code>5:4</code></td>
+</tr>
+<tr>
+<td><code>steps</code></td>
+<td>int</td>
+<td></td>
+<td><code>30</code></td>
+<td>1–150</td>
+</tr>
+<tr>
+<td><code>seed</code></td>
+<td>int?</td>
+<td></td>
+<td>null</td>
+<td>≥ 0</td>
+</tr>
+<tr>
+<td><code>model</code></td>
+<td>string?</td>
+<td></td>
+<td>null</td>
+<td>Provider-specific model name</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Returns</strong></p>
+<p>A human-readable string containing the absolute path of the saved image file, the provider used, and the model used. Example:</p>
+<pre><code>Image generated successfully.
+File: C:\images\stability_20260101-120000-123.png
+Provider: stability
+Model: sd3-large
+</code></pre>
+<p><strong>Errors</strong></p>
+<ul>
+<li><code>ValidationException</code> — prompt too long, invalid aspect ratio, steps out of range, or negative seed.</li>
+<li><code>RateLimitExceededException</code> — provider returned HTTP 429.</li>
+<li><code>InsufficientCreditsException</code> — provider returned HTTP 402.</li>
+<li><code>DomainException</code> — any other provider error.</li>
+</ul>
+<hr>
+<h2 id="image_gen_get_credits"><code>image_gen_get_credits</code></h2>
+<p>Returns the remaining credits for the active provider.</p>
+<p><strong>Parameters</strong></p>
+<p>None.</p>
+<p><strong>Returns</strong></p>
+<p>A human-readable string with the provider name and credit balance. For Stability AI this is a decimal credit count; for Gemini it returns a note explaining no credit endpoint is available.</p>
+<p>Example (Stability AI):</p>
+<pre><code>Provider: stability
+Credits: 1234.56 credits
+</code></pre>
+<p>Example (Gemini):</p>
+<pre><code>Provider: gemini
+Credits: N/A
+Note: Gemini Imagen does not expose a credit balance endpoint.
+</code></pre>
+<hr>
+<h2 id="image_gen_info"><code>image_gen_info</code></h2>
+<p>Returns metadata about the running server: active provider, supported models, and output directory.</p>
+<p><strong>Parameters</strong></p>
+<p>None.</p>
+<p><strong>Returns</strong></p>
+<p>A human-readable string. Example:</p>
+<pre><code>ImageGen MCP Server
+Active provider: stability (Stability AI)
+Supported models: sd3-large, core
+Output directory: C:\images
+</code></pre>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/your-org/Mcp.Server.ImageGen/blob/main/docs/tool-contracts.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
